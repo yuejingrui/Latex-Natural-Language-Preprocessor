@@ -11,7 +11,7 @@ import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 PROBES = ["probe_split", "probe_envs", "probe_brace", "probe_part",
-          "probe_audit", "probe_review"]
+          "probe_audit", "probe_review", "probe_select"]
 UNITS = ["test_preservation", "test_split_contract", "test_source_order",
          "test_conditional_acceptance", "test_tex_execution"]
 

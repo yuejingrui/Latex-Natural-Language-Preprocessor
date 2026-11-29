@@ -196,6 +196,41 @@
       "gate": "soft",
       "route": "ledger",
       "note": "one half of a brace pair left in a sentence was stripped"
+    },
+    "select:no-purpose": {
+      "gate": "none",
+      "route": "ledger",
+      "about": "a unit whose environment name the purpose table cannot place; selection_todo.json"
+    },
+    "select:ref-unresolved": {
+      "gate": "none",
+      "route": "ledger",
+      "about": "a \\ref target is not a unit, an item, or a formula label"
+    },
+    "select:paper-pending": {
+      "gate": "none",
+      "route": "ledger",
+      "about": "the whole paper is pending or has fewer than ten sentences; selection skipped"
+    },
+    "select:self-enclosed": {
+      "gate": "none",
+      "route": "ledger",
+      "about": "a sentence's enclosing chain names its own unit; the duplicate is skipped"
+    },
+    "select:role-pending": {
+      "gate": "none",
+      "route": "ledger",
+      "about": "a selected sentence whose wording does not settle its role; selection_role_todo.json asks a model or a person"
+    },
+    "select:llm-pending": {
+      "gate": "none",
+      "route": "ledger",
+      "about": "an LLM question from selection_llm_todo.json is still unanswered"
+    },
+    "select:paragraph-pending": {
+      "route": "ledger",
+      "gate": "none",
+      "about": "A prose paragraph selection never touches has an open paragraph question (kind plus keep)."
     }
   }
 }
