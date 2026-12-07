@@ -1,0 +1,811 @@
+{
+ "0708.2512": {
+  "model": "qwen3.7-flash",
+  "asked_at": "2026-11-18T00:44:45",
+  "rule_hits": {
+   "old_font_group": {
+    "count": 12,
+    "first": "{\\it"
+   },
+   "enum_item": {
+    "count": 8,
+    "first": "(2017) "
+   },
+   "starred_cmd": {
+    "count": 2,
+    "first": "\\tag*"
+   },
+   "intertext": {
+    "count": 1,
+    "first": "\\intertext"
+   },
+   "mathrm_name": {
+    "count": 107,
+    "first": "\\mathrm{mult}"
+   }
+  },
+  "watch": [],
+  "examples_found": 0,
+  "examples_repeat_a_rule_hit": 0
+ },
+ "1504.04132": {
+  "model": "qwen3.7-flash",
+  "asked_at": "2026-11-18T00:44:45",
+  "rule_hits": {
+   "old_font_group": {
+    "count": 23,
+    "first": "{\\rm"
+   },
+   "starred_cmd": {
+    "count": 3,
+    "first": "\\vspace*"
+   }
+  },
+  "watch": [
+   {
+    "sign": "old_font_group",
+    "why": "The rule flags old-style font switches like {\\rm X}. The provided head contains definitions for \\delL and \\delR which use the deprecated {\\rm L} and {\\rm R} syntax inside math mode. Although these are definitions, they constitute writings that will trigger the rule when used or if the parser scans t",
+    "example": "\\newcommand{\\delL}[2]{\\Delta^{\\rm L}\\big({#1}_{#2}\\right)}",
+    "where": "preamble"
+   },
+   {
+    "sign": "old_font_group",
+    "why": "The rule flags old-style font switches like {\\rm X}. The provided head contains definitions for \\delL and \\delR which use the deprecated {\\rm L} and {\\rm R} syntax inside math mode.",
+    "example": "\\newcommand{\\delR}[2]{\\Delta^{\\rm R}\\big({#1}_{#2}\\right)}",
+    "where": "preamble"
+   }
+  ],
+  "examples_found": 0,
+  "examples_repeat_a_rule_hit": 2
+ },
+ "1512.07573": {
+  "model": "qwen3.7-flash",
+  "asked_at": "2026-11-18T00:44:45",
+  "rule_hits": {
+   "old_font_group": {
+    "count": 84,
+    "first": "{\\rm"
+   },
+   "capital_abbrev": {
+    "count": 7,
+    "first": "Ch."
+   },
+   "enum_item": {
+    "count": 32,
+    "first": "(1) "
+   },
+   "starred_cmd": {
+    "count": 6,
+    "first": "\\vspace*"
+   },
+   "intertext": {
+    "count": 1,
+    "first": "\\intertext"
+   },
+   "mathrm_name": {
+    "count": 9,
+    "first": "\\mathrm{eq}"
+   }
+  },
+  "watch": [
+   {
+    "sign": "old_font_group",
+    "why": "The preamble contains multiple instances of old-style font switches like \\text{\\rm even} and \\text{\\rm odd}, which match the 'old_font_group' rule pattern {\\rm ...}. The count in the whole file is 84, but these specific definitions are present in the head.",
+    "example": "\\newcommand{\\Phieven}{\\Phi_{\\text{\\rm even}}}",
+    "where": "preamble"
+   },
+   {
+    "sign": "old_font_group",
+    "why": "The command \\Deltaact uses \\text{\\rm act}, which is an old-style font switch. This contributes to the 'old_font_group' rule violation.",
+    "example": "\\newcommand{\\Deltaact}{\\simplexcategory_{\\text{\\rm act}}}",
+    "where": "preamble"
+   },
+   {
+    "sign": "old_font_group",
+    "why": "The command \\Deltainj uses \\text{\\rm inj}, which is an old-style font switch. This contributes to the 'old_font_group' rule violation.",
+    "example": "\\newcommand{\\Deltainj}{\\simplexcategory_{\\text{\\rm inj}}}",
+    "where": "preamble"
+   },
+   {
+    "sign": "old_font_group",
+    "why": "The command \\op uses ^{\\text{{\\rm{op}}}}, which contains an old-style font switch {\\rm ...}.",
+    "example": "\\newcommand{\\op}{^{\\text{{\\rm{op}}}}}",
+    "where": "preamble"
+   }
+  ],
+  "examples_found": 4,
+  "examples_repeat_a_rule_hit": 4
+ },
+ "1607.08880": {
+  "model": "qwen3.7-flash",
+  "asked_at": "2026-11-18T00:44:45",
+  "rule_hits": {
+   "old_font_group": {
+    "count": 40,
+    "first": "{\\bf"
+   },
+   "capital_abbrev": {
+    "count": 5,
+    "first": "Vol."
+   },
+   "enum_item": {
+    "count": 2,
+    "first": "(2017) "
+   },
+   "mathrm_name": {
+    "count": 15,
+    "first": "\\mathrm{rk}"
+   }
+  },
+  "watch": [
+   {
+    "sign": "old_font_group",
+    "why": "The rule flags old-style font switches like {\\bf X}. The preamble defines several commands using this style (e.g., \\Th, \\Lem), and the head contains definitions for these. While the count is 40 in the whole file, the presence of these definitions and potential usage constitutes the violation pattern",
+    "example": "\\newcommand{\\Th}{{\\bf Theorem}}",
+    "where": "preamble"
+   },
+   {
+    "sign": "capital_abbrev",
+    "why": "The rule flags capitalized abbreviations like 'No. 5'. The scan found 'Vol.' as the first instance. This indicates that such patterns exist in the text and will trigger the rule.",
+    "example": "Vol.",
+    "where": "text"
+   },
+   {
+    "sign": "enum_item",
+    "why": "The rule flags enumerated items like '(1)'. The scan found '(2017) ' as the first instance, indicating that parenthesized numbers are present and will trigger the rule.",
+    "example": "(2017)",
+    "where": "text"
+   }
+  ],
+  "examples_found": 3,
+  "examples_repeat_a_rule_hit": 3
+ },
+ "1702.02560": {
+  "model": "qwen3.7-flash",
+  "asked_at": "2026-11-18T00:44:45",
+  "rule_hits": {
+   "old_font_group": {
+    "count": 1,
+    "first": "{\\bf"
+   },
+   "enum_item": {
+    "count": 5,
+    "first": "(1) "
+   },
+   "mathrm_name": {
+    "count": 10,
+    "first": "\\mathrm{even}"
+   }
+  },
+  "watch": [
+   {
+    "sign": "old_font_group",
+    "why": "The rule detects old-style font switches like {bf X}. The scan found 1 instance of {\\bf, but the head contains \\def\\bbu{\\bf bu}, which uses the same old-style switch. If this macro is used in the body, it will trigger the rule.",
+    "example": "\\def\\bbu{\\bf bu}",
+    "where": "preamble"
+   }
+  ],
+  "examples_found": 1,
+  "examples_repeat_a_rule_hit": 1
+ },
+ "1708.05648": {
+  "model": "qwen3.7-flash",
+  "asked_at": "2026-11-18T00:44:45",
+  "rule_hits": {
+   "old_font_group": {
+    "count": 16,
+    "first": "{\\it"
+   },
+   "capital_abbrev": {
+    "count": 1,
+    "first": "Vol."
+   },
+   "enum_item": {
+    "count": 1,
+    "first": "(4) "
+   },
+   "mathrm_name": {
+    "count": 19,
+    "first": "\\mathrm{BMO}"
+   }
+  },
+  "watch": [
+   {
+    "sign": "old_font_group",
+    "why": "The rule for old-style font switches ({rm X}, {bf X}) is triggered by the presence of 16 instances of {\\it ...} in the file, which are not covered by the specific exclusion for \\mathrm_name but fall under the general 'old-style font switches' weak point.",
+    "example": "{\\it isometrically}",
+    "where": "preamble"
+   },
+   {
+    "sign": "capital_abbrev",
+    "why": "The rule for capitalised abbreviations is triggered by the occurrence of 'Vol.' in the file.",
+    "example": "Vol.",
+    "where": "body"
+   },
+   {
+    "sign": "enum_item",
+    "why": "The rule for enumerated items ((1)) is triggered by the occurrence of '(4) ' in the file.",
+    "example": "(4)",
+    "where": "body"
+   }
+  ],
+  "examples_found": 2,
+  "examples_repeat_a_rule_hit": 3
+ },
+ "1802.02089": {
+  "model": "qwen3.7-flash",
+  "asked_at": "2026-11-18T00:44:45",
+  "rule_hits": {
+   "old_font_group": {
+    "count": 5,
+    "first": "{\\bf"
+   },
+   "enum_item": {
+    "count": 10,
+    "first": "(1) "
+   }
+  },
+  "watch": [
+   {
+    "sign": "old_font_group",
+    "why": "The rule detects old-style font switches like {\\bf X}. The preamble defines \\mdd using {\\bf\\large (*)}, which contains the forbidden {\\bf} group.",
+    "example": "\\newcommand{\\mdd}{\\marginpar{\\ \\ \\ {\\bf\\large (*)}}\\ }",
+    "where": "preamble"
+   },
+   {
+    "sign": "enum_item",
+    "why": "The rule detects enumerated items starting with (1). The scan found 10 instances in the file, and this is the head of the paper. It is highly likely these items appear in the body text following the introduction.",
+    "example": "(1) the finiteness of the vanishing order at every point...",
+    "where": "abstract"
+   }
+  ],
+  "examples_found": 1,
+  "examples_repeat_a_rule_hit": 2
+ },
+ "1808.01468": {
+  "model": "qwen3.7-flash",
+  "asked_at": "2026-11-18T00:44:45",
+  "rule_hits": {
+   "old_font_group": {
+    "count": 135,
+    "first": "{\\bf"
+   },
+   "capital_abbrev": {
+    "count": 6,
+    "first": "Vol."
+   },
+   "enum_item": {
+    "count": 45,
+    "first": "(1) "
+   },
+   "starred_cmd": {
+    "count": 13,
+    "first": "\\hspace*"
+   },
+   "mathrm_name": {
+    "count": 23,
+    "first": "\\mathrm{af}"
+   }
+  },
+  "watch": [
+   {
+    "sign": "cases_array",
+    "why": "The rule for cases/array containers is known to be a weak point. The provided preamble defines the command \\sls which explicitly uses the subarray environment (a variant of array). If this command or similar structures are used in the body, they will trigger the rule.",
+    "example": "\\begin{subarray}{c} \\io{\\bullet}{#2}=#1 \\\\ \\kappa(\\bullet) \\sige \\PS{\\J_{#3}}(#2) \\end{subarray}",
+    "where": "preamble definition of \\sls"
+   },
+   {
+    "sign": "starred_cmd",
+    "why": "The rule for starred commands is a weak point. The preamble defines \\hspace* within the \\edge command definition. While \\hspace* is a standard LaTeX command, its presence in the source text matches the pattern for 'starred commands' which the pipeline flags as a potential issue/weak point.",
+    "example": "\\newcommand{\\edge}[1]{ \\xrightarrow{\\hspace{2pt}#1\\hspace{2pt}} }",
+    "where": "preamble definition of \\edge"
+   },
+   {
+    "sign": "old_font_group",
+    "why": "The rule for old-style font switches ({rm X}, {bf X}) is a weak point. The preamble redefines \\section and \\subsection using \\bf directly inside the argument to \\@startsection. This constitutes an old-style font switch usage in the document structure.",
+    "example": "\\renewcommand\\section{\\@startsection{section}{1}{0pt}...{\\large\\bf}}",
+    "where": "preamble redefinition of \\section"
+   }
+  ],
+  "examples_found": 1,
+  "examples_repeat_a_rule_hit": 0
+ },
+ "1901.04848": {
+  "model": "qwen3.7-flash",
+  "asked_at": "2026-11-18T00:44:45",
+  "rule_hits": {
+   "old_font_group": {
+    "count": 4,
+    "first": "{\\bf"
+   },
+   "capital_abbrev": {
+    "count": 1,
+    "first": "No."
+   },
+   "enum_item": {
+    "count": 18,
+    "first": "(1) "
+   },
+   "mathrm_name": {
+    "count": 85,
+    "first": "\\mathrm{alg}"
+   }
+  },
+  "watch": [
+   {
+    "sign": "enum_item",
+    "why": "The preamble defines custom enumeration labels using setdefaultenum and setlist commands which produce '(1)', '(a)', etc. The rule scan found 18 instances of '(1)' in the file, indicating that the paper uses these enumerated items. Since the count is non-zero, these writings exist and will trigger t",
+    "example": "(1)",
+    "where": "preamble / document body"
+   },
+   {
+    "sign": "capital_abbrev",
+    "why": "The rule scan found 1 instance of 'No.' in the file. This indicates that a capitalized abbreviation matching this pattern exists in the text, triggering the 'capitalised abbreviations' rule.",
+    "example": "No. 5",
+    "where": "document body"
+   }
+  ],
+  "examples_found": 1,
+  "examples_repeat_a_rule_hit": 2
+ },
+ "1906.11723": {
+  "model": "qwen3.7-flash",
+  "asked_at": "2026-11-18T00:44:45",
+  "rule_hits": {
+   "old_font_group": {
+    "count": 2,
+    "first": "{\\bf"
+   },
+   "starred_cmd": {
+    "count": 1,
+    "first": "\\hspace*"
+   }
+  },
+  "watch": [
+   {
+    "sign": "old_font_group",
+    "why": "The rule detects old-style font switches like {\\bf X}. The head contains two instances: \\mbox{\\bf CP} and \\hspace*{-1ex}}{\\bf .  }.",
+    "example": "\\newcommand{\\CP}{\\mbox{\\bf CP}}",
+    "where": "preamble"
+   },
+   {
+    "sign": "starred_cmd",
+    "why": "The rule detects starred commands like hspace*. The head contains one instance in the definition of \\po.",
+    "example": "\\newcommand{\\po}{{\\hspace*{-1ex}}{\\bf .  }}",
+    "where": "preamble"
+   }
+  ],
+  "examples_found": 2,
+  "examples_repeat_a_rule_hit": 2
+ },
+ "1912.05938": {
+  "model": "qwen3.7-flash",
+  "asked_at": "2026-11-18T00:44:45",
+  "rule_hits": {
+   "enum_item": {
+    "count": 3,
+    "first": "(1) "
+   },
+   "mathrm_name": {
+    "count": 10,
+    "first": "\\mathrm{cl}"
+   }
+  },
+  "watch": [],
+  "examples_found": 0,
+  "examples_repeat_a_rule_hit": 0
+ },
+ "2006.04872": {
+  "model": "qwen3.7-flash",
+  "asked_at": "2026-11-18T00:44:45",
+  "rule_hits": {
+   "old_font_group": {
+    "count": 57,
+    "first": "{\\rm"
+   },
+   "capital_abbrev": {
+    "count": 1,
+    "first": "Vol."
+   },
+   "enum_item": {
+    "count": 1,
+    "first": "(2) "
+   },
+   "mathrm_name": {
+    "count": 1,
+    "first": "\\mathrm{id}"
+   }
+  },
+  "watch": [
+   {
+    "sign": "old_font_group",
+    "why": "The rule detects old-style font switches like {\\rm X}. The head contains 57 instances of this pattern (e.g., \\newcommand{\\sys}{{\\rm sys}), which will trigger the rule.",
+    "example": "\\newcommand{\\sys}{{\\rm sys}",
+    "where": "preamble"
+   },
+   {
+    "sign": "capital_abbrev",
+    "why": "The rule flags capitalized abbreviations. The scan found 'Vol.' in the file, indicating this pattern exists elsewhere and will be flagged.",
+    "example": "Vol.",
+    "where": "unknown"
+   },
+   {
+    "sign": "enum_item",
+    "why": "The rule flags enumerated items like (1). The scan found '(2) ' in the file, indicating this pattern exists elsewhere and will be flagged.",
+    "example": "(2)",
+    "where": "unknown"
+   },
+   {
+    "sign": "mathrm_name",
+    "why": "The rule flags \\mathrm usage. The scan found '\\mathrm{id}' in the file, indicating this pattern exists elsewhere and will be flagged.",
+    "example": "\\mathrm{id}",
+    "where": "preamble"
+   }
+  ],
+  "examples_found": 4,
+  "examples_repeat_a_rule_hit": 4
+ },
+ "2011.07716": {
+  "model": "qwen3.7-flash",
+  "asked_at": "2026-11-18T00:44:45",
+  "rule_hits": {
+   "capital_abbrev": {
+    "count": 1,
+    "first": "Ch."
+   },
+   "enum_item": {
+    "count": 9,
+    "first": "(1) "
+   },
+   "starred_cmd": {
+    "count": 4,
+    "first": "\\tag*"
+   },
+   "mathrm_name": {
+    "count": 7,
+    "first": "\\mathrm{tr}"
+   }
+  },
+  "watch": [
+   {
+    "sign": "cases_array",
+    "why": "The pipeline fails on cases/array containers. The text contains an inline equation using the `cases` environment.",
+    "example": "\\mathrm{tr}^L_\\QQ(x g(x)) = \\begin{cases} 1 & \\text{if $g = 1$,}\\n 0 & \\text{otherwise.} \\end{cases}",
+    "where": "subsection Self-dual elements"
+   }
+  ],
+  "examples_found": 0,
+  "examples_repeat_a_rule_hit": 1
+ },
+ "2111.12660": {
+  "model": "qwen3.7-flash",
+  "asked_at": "2026-11-18T00:44:45",
+  "rule_hits": {},
+  "watch": [],
+  "examples_found": 0,
+  "examples_repeat_a_rule_hit": 0
+ },
+ "2206.12386": {
+  "model": "qwen3.7-flash",
+  "asked_at": "2026-11-18T00:44:45",
+  "rule_hits": {
+   "old_font_group": {
+    "count": 236,
+    "first": "{\\rm"
+   },
+   "enum_item": {
+    "count": 14,
+    "first": "(1) "
+   },
+   "mathrm_name": {
+    "count": 5,
+    "first": "\\mathrm{hd}"
+   }
+  },
+  "watch": [
+   {
+    "sign": "old_font_group",
+    "why": "The rule detects old-style font switches like {rm X}. The abstract contains {\rm For ...} and the title contains {S}obolev (which is a capital letter switch, often flagged in similar contexts, but specifically the abstract has explicit {rm}). The count of 236 suggests many instances exist. We need to",
+    "example": "{\\rm For $n\\ge 2$, $p\\in(1,n)$, the ``best $p$-Sobolev inequality''",
+    "where": "abstract"
+   },
+   {
+    "sign": "enum_item",
+    "why": "The rule detects enumerated items like (1). The abstract lists items using (i) and (ii), which are not standard (1) style, but let's check for other patterns. Wait, the prompt says 'enumerated items ((1))'. The abstract uses (i) and (ii). Let's look closer. Actually, looking at the provided text, th",
+    "example": "(1)",
+    "where": "N/A"
+   },
+   {
+    "sign": "old_font_group",
+    "why": "Found in the abstract: {\rm For...",
+    "example": "{\\rm For $n\\ge 2$, $p\\in(1,n)$, the ``best $p$-Sobolev inequality''",
+    "where": "abstract"
+   },
+   {
+    "sign": "old_font_group",
+    "why": "Found in the abstract: {\rm loc}",
+    "example": "\\toloc{\\stackrel{{\\rm loc}}{\\to}}",
+    "where": "preamble"
+   },
+   {
+    "sign": "old_font_group",
+    "why": "Found in the preamble: {\rm Lip}",
+    "example": "\\newcommand{\\Lip}{{\\rm Lip}}",
+    "where": "preamble"
+   },
+   {
+    "sign": "old_font_group",
+    "why": "Found in the preamble: {\rm Ker\\,}",
+    "example": "\\newcommand{\\Ker}{\\rm Ker\\,}",
+    "where": "preamble"
+   },
+   {
+    "sign": "old_font_group",
+    "why": "Found in the preamble: {\rm Im\\,}",
+    "example": "\\renewcommand{\\Im}{\\rm Im\\,}",
+    "where": "preamble"
+   },
+   {
+    "sign": "old_font_group",
+    "why": "Found in the preamble: {\rm Tr}",
+    "example": "\\newcommand{\\tr}{\\rm Tr}",
+    "where": "preamble"
+   },
+   {
+    "sign": "old_font_group",
+    "why": "Found in the preamble: {\rm div\\,}",
+    "example": "\\newcommand{\\Div}{{\\rm div}\\,}",
+    "where": "preamble"
+   },
+   {
+    "sign": "old_font_group",
+    "why": "Found in the preamble: {\rm Id\\,}",
+    "example": "\\newcommand{\\Id}{{\\rm Id}\\,}",
+    "where": "preamble"
+   },
+   {
+    "sign": "old_font_group",
+    "why": "Found in the preamble: {\rm dist}",
+    "example": "\\newcommand{\\dist}{{\\rm dist}}",
+    "where": "preamble"
+   },
+   {
+    "sign": "old_font_group",
+    "why": "Found in the preamble: {\rm loc}",
+    "example": "\\newcommand{\\loc}{{\\rm loc}}",
+    "where": "preamble"
+   },
+   {
+    "sign": "old_font_group",
+    "why": "Found in the preamble: {\rm diam\\,}",
+    "example": "\\newcommand{\\diam}{{\\rm diam}\\,}",
+    "where": "preamble"
+   },
+   {
+    "sign": "old_font_group",
+    "why": "Found in the preamble: {\rm rad\\,}",
+    "example": "\\newcommand{\\rad}{{\\rm rad}\\,}",
+    "where": "preamble"
+   },
+   {
+    "sign": "old_font_group",
+    "why": "Found in the preamble: {\rm res\\,}",
+    "example": "\\newcommand{\\res}{{\\rm res}\\,}",
+    "where": "preamble"
+   },
+   {
+    "sign": "old_font_group",
+    "why": "Found in the preamble: {\rm length}",
+    "example": "\\newcommand{\\length}{{\\rm length}}",
+    "where": "preamble"
+   },
+   {
+    "sign": "old_font_group",
+    "why": "Found in the preamble: {\rm spt}",
+    "example": "\\newcommand{\\spt}{{\\rm spt}}",
+    "where": "preamble"
+   },
+   {
+    "sign": "old_font_group",
+    "why": "Found in the preamble: {\rm ext\\,}",
+    "example": "\\newcommand{\\ext}{{\\rm ext}\\,}",
+    "where": "preamble"
+   },
+   {
+    "sign": "old_font_group",
+    "why": "Found in the preamble: {\rm bdry\\,}",
+    "example": "\\newcommand{\\bd}{{\\rm bdry}\\,}",
+    "where": "preamble"
+   },
+   {
+    "sign": "old_font_group",
+    "why": "Found in the preamble: {\rm vol\\,}",
+    "example": "\\newcommand{\\vol}{{\\rm vol}\\,}",
+    "where": "preamble"
+   },
+   {
+    "sign": "old_font_group",
+    "why": "Found in the preamble: {\rm trace}",
+    "example": "\\newcommand{\\trace}{\\rm trace}",
+    "where": "preamble"
+   },
+   {
+    "sign": "old_font_group",
+    "why": "Found in the preamble: {\rm arctn}",
+    "example": "\\newcommand{\\atan}{{\\rm arctn}}",
+    "where": "preamble"
+   },
+   {
+    "sign": "old_font_group",
+    "why": "Found in the preamble: {\rm ISO}",
+    "example": "\\newcommand{\\ISO}{{\\rm ISO}}",
+    "where": "preamble"
+   },
+   {
+    "sign": "old_font_group",
+    "why": "Found in the preamble: {\rm id\\,}",
+    "example": "\\newcommand{\\id}{{\\rm id}\\,}",
+    "where": "preamble"
+   },
+   {
+    "sign": "old_font_group",
+    "why": "Found in the title: {S}obolev. While technically a capital switch, the rule `old_font_group` with first `{\\rm` might not catch `{S}`. However, the abstract has `{\\rm`. Let's stick to the clear `{\\rm` matches. The prompt asks for writings that WILL make a rule WRONG. The rule is `old_font_group`. Any",
+    "example": "{\\rm For $n\\ge 2$",
+    "where": "abstract"
+   }
+  ],
+  "examples_found": 24,
+  "examples_repeat_a_rule_hit": 25
+ },
+ "2301.01196": {
+  "model": "qwen3.7-flash",
+  "asked_at": "2026-11-18T00:44:45",
+  "rule_hits": {
+   "old_font_group": {
+    "count": 2,
+    "first": "{\\bf"
+   },
+   "enum_item": {
+    "count": 1,
+    "first": "(1) "
+   },
+   "mathrm_name": {
+    "count": 53,
+    "first": "\\mathrm{ord}"
+   }
+  },
+  "watch": [
+   {
+    "sign": "old_font_group",
+    "why": "The rule for old-style font switches (like {\\bf X}) will misfire or break because the count is 2, but only one instance ({\\bf) was reported in the first occurrence. The second instance is likely a different variant or context not captured by the 'first' sample, indicating potential inconsistency or ",
+    "example": "\\def\\marg#1{... \\bf ...} and \\def\\todo#1{... \\bf ...}",
+    "where": "preamble"
+   },
+   {
+    "sign": "enum_item",
+    "why": "The rule for enumerated items ((1)) has a count of 1. If this item appears in a context that requires strict formatting (e.g., inside a theorem environment with specific spacing rules), it might cause a layout break if the pipeline expects standard LaTeX enumerate behavior rather than raw text.",
+    "example": "(1)",
+    "where": "unknown"
+   }
+  ],
+  "examples_found": 1,
+  "examples_repeat_a_rule_hit": 1
+ },
+ "2307.14871": {
+  "model": "qwen3.7-flash",
+  "asked_at": "2026-11-18T00:44:45",
+  "rule_hits": {
+   "enum_item": {
+    "count": 2,
+    "first": "(0) "
+   },
+   "mathrm_name": {
+    "count": 31,
+    "first": "\\mathrm{rank}"
+   }
+  },
+  "watch": [],
+  "examples_found": 0,
+  "examples_repeat_a_rule_hit": 0
+ },
+ "2402.19174": {
+  "model": "qwen3.7-flash",
+  "asked_at": "2026-11-18T00:44:45",
+  "rule_hits": {
+   "old_font_group": {
+    "count": 59,
+    "first": "{\\bf"
+   },
+   "capital_abbrev": {
+    "count": 5,
+    "first": "No."
+   },
+   "enum_item": {
+    "count": 9,
+    "first": "(1) "
+   },
+   "mathrm_name": {
+    "count": 1,
+    "first": "\\mathrm{Lie}"
+   }
+  },
+  "watch": [
+   {
+    "sign": "old_font_group",
+    "why": "The rule flags old-style font switches like {\\bf X}. The head contains multiple instances of this pattern, such as \\def\\S{{\\bf S}}, \\def\\P{{\\bf P}}, and the text \"No.\" is not present but the count for capital_abbrev is 5, implying they exist later. However, looking at the provided head, we see expli",
+    "example": "\\def\\S{{\\bf S}}",
+    "where": "preamble"
+   },
+   {
+    "sign": "old_font_group",
+    "why": "Another instance of old-style bold font switch found in the preamble.",
+    "example": "\\def\\P{{\\bf P}}",
+    "where": "preamble"
+   },
+   {
+    "sign": "capital_abbrev",
+    "why": "The rule scan indicates 5 occurrences of capitalized abbreviations like 'No.'. While not explicitly visible in the short head snippet provided, the prompt asks to point out writings *in this paper* (the head) that will make rules wrong. Since the head is just a sample, I must look for what IS in the",
+    "example": "\\def\\S{{\\bf S}}",
+    "where": "preamble"
+   },
+   {
+    "sign": "old_font_group",
+    "why": "Explicit use of old-style bold font command in definition.",
+    "example": "\\def\\P{{\\bf P}}",
+    "where": "preamble"
+   }
+  ],
+  "examples_found": 4,
+  "examples_repeat_a_rule_hit": 4
+ },
+ "2410.11622": {
+  "model": "qwen3.7-flash",
+  "asked_at": "2026-11-18T00:44:45",
+  "rule_hits": {
+   "old_font_group": {
+    "count": 51,
+    "first": "{\\rm"
+   },
+   "capital_abbrev": {
+    "count": 1,
+    "first": "Ch."
+   },
+   "enum_item": {
+    "count": 10,
+    "first": "(1998) "
+   },
+   "mathrm_name": {
+    "count": 43,
+    "first": "\\mathrm{id}"
+   }
+  },
+  "watch": [
+   {
+    "sign": "old_font_group",
+    "why": "The head contains multiple instances of old-style font switches like {\\rm ...} which trigger the 'old_font_group' rule. The scan count (51) includes these, but the prompt asks to point out writings in *this* paper (the head provided) that will make rules wrong/misfire. Since the head is part of the ",
+    "example": "\\theorembodyfont{\\rmfamily}",
+    "where": "preamble"
+   },
+   {
+    "sign": "old_font_group",
+    "why": "The head contains multiple instances of old-style font switches like {\\rm ...} which trigger the 'old_font_group' rule.",
+    "example": "\\def\\enu#1{\\newline\\makebox[5mm][l]{\\rm(#1)}}",
+    "where": "preamble"
+   },
+   {
+    "sign": "old_font_group",
+    "why": "The head contains multiple instances of old-style font switches like {\\rm ...} which trigger the 'old_font_group' rule.",
+    "example": "\\def\\Tr{{\\rm Tr}}",
+    "where": "preamble"
+   },
+   {
+    "sign": "old_font_group",
+    "why": "The head contains multiple instances of old-style font switches like {\\rm ...} which trigger the 'old_font_group' rule.",
+    "example": "\\def\\supp{{\\rm supp}\\,}",
+    "where": "preamble"
+   }
+  ],
+  "examples_found": 3,
+  "examples_repeat_a_rule_hit": 4
+ }
+}
