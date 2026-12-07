@@ -1,0 +1,35 @@
+{
+  "source": "../reference_dataset_15",
+  "destination": "reference_dataset_15",
+  "directories": {
+    "vendor": {
+      "files": 153550,
+      "bytes": 7630919012,
+      "path_size_sha256": "1fe3d2318335aca88e5c9ad0bcb825fd4bae914f23e57f0656123ba342ea6ebb"
+    },
+    ".lake": {
+      "files": 30,
+      "bytes": 3240378,
+      "path_size_sha256": "59df41e56aff8824d78abb4b21dc9ea442916ec2065d11c92fbff0a1ea8785f2"
+    },
+    "downloads": {
+      "files": 9,
+      "bytes": 29071244,
+      "path_size_sha256": "fc959610c705001cbf95ad7baabc5e59fa01625b56cfc19f11124405946dfb20"
+    }
+  },
+  "verification": "Relative file paths, file counts and byte sizes matched before and after move; not full content hashing",
+  "lean_version": "4.36.0",
+  "checks": [
+    {
+      "command": "lake env lean --version",
+      "exit_code": 0
+    },
+    {
+      "command": "lake env lean ReferenceDataset15.lean",
+      "exit_code": 0
+    }
+  ],
+  "boundary": "Uses existing compiled dependency artifacts; not a fresh compilation of all modules. Explicit sorry remains.",
+  "git_policy": "vendor, .lake and downloads are ignored"
+}

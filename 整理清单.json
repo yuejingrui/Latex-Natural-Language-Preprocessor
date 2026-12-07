@@ -1708,7 +1708,8 @@
   ],
   "final_directory": "nl logic tree",
   "retained_originals": [
-    "../reference_dataset_15: active runtime directory locked",
+    "../reference_dataset_15: duplicate source and historical records only; runtime directories migrated",
     "../逻辑建树: partial rename remainder retained after cleanup command rejected"
-  ]
+  ],
+  "runtime_migration_record": "运行依赖迁移.json"
 }
