@@ -1,0 +1,51 @@
+name = "reference_dataset_15"
+version = "0.1.0"
+defaultTargets = ["ReferenceDataset15"]
+
+[[lean_lib]]
+name = "ReferenceDataset15"
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+path = "vendor/mathlib4-4.36.0"
+
+[[require]]
+name = "plausible"
+scope = "leanprover-community"
+path = "vendor/plausible"
+
+[[require]]
+name = "LeanSearchClient"
+scope = "leanprover-community"
+path = "vendor/LeanSearchClient"
+
+[[require]]
+name = "importGraph"
+scope = "leanprover-community"
+path = "vendor/importGraph"
+
+[[require]]
+name = "proofwidgets"
+scope = "leanprover-community"
+path = "vendor/proofwidgets"
+
+[[require]]
+name = "aesop"
+scope = "leanprover-community"
+path = "vendor/aesop"
+
+[[require]]
+name = "Qq"
+scope = "leanprover-community"
+path = "vendor/Qq"
+
+[[require]]
+name = "batteries"
+scope = "leanprover-community"
+path = "vendor/batteries"
+
+[[require]]
+name = "Cli"
+scope = "leanprover"
+path = "vendor/Cli"

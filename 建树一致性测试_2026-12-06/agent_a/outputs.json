@@ -1,0 +1,559 @@
+[
+  {
+    "id": "p01",
+    "objects": [
+      {"id": "p01-n", "name": "n", "type": "Nat", "scope": {"at": "p01-q1"}}
+    ],
+    "operators": [
+      {"id": "p01-op-add", "symbol": "+", "meaning": "binary addition on Nat: Add(x,y) = x+y, both arguments Nat, result Nat", "basis": "standard", "scope": {"at": "p01"}},
+      {"id": "p01-op-eq", "symbol": "=", "meaning": "equality on Nat: Eq(x,y), both arguments Nat", "basis": "standard", "scope": {"at": "p01"}}
+    ],
+    "tree": {
+      "parameters": [],
+      "definitions": [],
+      "assumptions": [],
+      "conclusion": {"op": "Forall", "id": "p01-q1", "bind": ["p01-n"], "args": [
+        {"op": "p01-op-eq", "args": [
+          {"op": "p01-op-add", "args": ["$p01-n", {"value": "0", "type": "Nat"}]},
+          "$p01-n"
+        ]}
+      ]}
+    },
+    "status": "resolved"
+  },
+  {
+    "id": "p03",
+    "objects": [
+      {"id": "p03-a", "name": "a", "type": "Nat", "scope": {"at": "p03-q1"}},
+      {"id": "p03-b", "name": "b", "type": "Nat", "scope": {"at": "p03-q1"}},
+      {"id": "p03-c", "name": "c", "type": "Nat", "scope": {"at": "p03-q1"}}
+    ],
+    "operators": [
+      {"id": "p03-op-le", "symbol": "≤", "meaning": "non-strict order on Nat: Le(x,y) means x ≤ y, both arguments Nat", "basis": "standard", "scope": {"at": "p03"}}
+    ],
+    "tree": {
+      "parameters": [],
+      "definitions": [],
+      "assumptions": [],
+      "conclusion": {"op": "Forall", "id": "p03-q1", "bind": ["p03-a", "p03-b", "p03-c"], "args": [
+        {"op": "Implies", "args": [
+          {"op": "And", "args": [
+            {"op": "p03-op-le", "args": ["$p03-a", "$p03-b"]},
+            {"op": "p03-op-le", "args": ["$p03-b", "$p03-c"]}
+          ]},
+          {"op": "p03-op-le", "args": ["$p03-a", "$p03-c"]}
+        ]}
+      ]}
+    },
+    "status": "resolved"
+  },
+  {
+    "id": "p04",
+    "objects": [
+      {"id": "p04-m", "name": "m", "type": "Nat", "scope": {"at": "p04-q1"}},
+      {"id": "p04-n", "name": "n", "type": "Nat", "scope": {"at": "p04-q1"}}
+    ],
+    "operators": [
+      {"id": "p04-op-le", "symbol": "≤", "meaning": "non-strict order on Nat: Le(x,y) means x ≤ y, both arguments Nat", "basis": "standard", "scope": {"at": "p04"}},
+      {"id": "p04-op-eq", "symbol": "=", "meaning": "equality on Nat: Eq(x,y), both arguments Nat", "basis": "standard", "scope": {"at": "p04"}}
+    ],
+    "tree": {
+      "parameters": [],
+      "definitions": [],
+      "assumptions": [],
+      "conclusion": {"op": "Forall", "id": "p04-q1", "bind": ["p04-m", "p04-n"], "args": [
+        {"op": "Iff", "args": [
+          {"op": "And", "args": [
+            {"op": "p04-op-le", "args": ["$p04-m", "$p04-n"]},
+            {"op": "p04-op-le", "args": ["$p04-n", "$p04-m"]}
+          ]},
+          {"op": "p04-op-eq", "args": ["$p04-m", "$p04-n"]}
+        ]}
+      ]}
+    },
+    "status": "resolved"
+  },
+  {
+    "id": "p05",
+    "objects": [
+      {"id": "p05-m", "name": "m", "type": "Nat", "scope": {"at": "p05-q1"}},
+      {"id": "p05-n", "name": "n", "type": "Nat", "scope": {"at": "p05-q1"}},
+      {"id": "p05-t", "name": "t", "type": "Nat", "scope": {"at": "p05-d1"}},
+      {"id": "p05-k", "name": "k", "type": "Nat", "scope": {"at": "p05-q2"}}
+    ],
+    "operators": [
+      {"id": "p05-op-add", "symbol": "+", "meaning": "binary addition on Nat: Add(x,y) = x+y, both arguments Nat, result Nat", "basis": "standard", "scope": {"at": "p05"}},
+      {"id": "p05-op-mul", "symbol": "*", "meaning": "binary multiplication on Nat: Mul(x,y) = x*y, both arguments Nat, result Nat", "basis": "standard", "scope": {"at": "p05"}},
+      {"id": "p05-op-eq", "symbol": "=", "meaning": "equality on Nat: Eq(x,y), both arguments Nat", "basis": "standard", "scope": {"at": "p05"}},
+      {"id": "p05-op-even", "symbol": "even", "meaning": "unary predicate on Nat: Even(t) holds iff there exists a natural k with t = 2*k (definition p05-d1)", "basis": "p05-d1", "scope": {"at": "p05-d1"}}
+    ],
+    "tree": {
+      "parameters": [],
+      "definitions": [
+        {"op": "Forall", "id": "p05-d1", "bind": ["p05-t"], "args": [
+          {"op": "Iff", "args": [
+            {"op": "p05-op-even", "args": ["$p05-t"]},
+            {"op": "Exists", "id": "p05-q2", "bind": ["p05-k"], "args": [
+              {"op": "p05-op-eq", "args": [
+                "$p05-t",
+                {"op": "p05-op-mul", "args": [{"value": "2", "type": "Nat"}, "$p05-k"]}
+              ]}
+            ]}
+          ]}
+        ]}
+      ],
+      "assumptions": [],
+      "conclusion": {"op": "Forall", "id": "p05-q1", "bind": ["p05-m", "p05-n"], "args": [
+        {"op": "Implies", "args": [
+          {"op": "And", "args": [
+            {"op": "p05-op-even", "args": ["$p05-m"]},
+            {"op": "p05-op-even", "args": ["$p05-n"]}
+          ]},
+          {"op": "p05-op-even", "args": [
+            {"op": "p05-op-add", "args": ["$p05-m", "$p05-n"]}
+          ]}
+        ]}
+      ]}
+    },
+    "status": "resolved"
+  },
+  {
+    "id": "p07",
+    "objects": [
+      {"id": "p07-n", "name": "n", "type": "Nat", "scope": {"at": "p07-q1"}},
+      {"id": "p07-m", "name": "m", "type": "Nat", "scope": {"at": "p07-q2"}}
+    ],
+    "operators": [
+      {"id": "p07-op-lt", "symbol": "<", "meaning": "strict order on Nat: Lt(x,y) means x < y, both arguments Nat", "basis": "standard", "scope": {"at": "p07"}}
+    ],
+    "tree": {
+      "parameters": [],
+      "definitions": [],
+      "assumptions": [],
+      "conclusion": {"op": "Forall", "id": "p07-q1", "bind": ["p07-n"], "args": [
+        {"op": "Exists", "id": "p07-q2", "bind": ["p07-m"], "args": [
+          {"op": "p07-op-lt", "args": ["$p07-n", "$p07-m"]}
+        ]}
+      ]}
+    },
+    "status": "resolved"
+  },
+  {
+    "id": "p08",
+    "objects": [
+      {"id": "p08-m", "name": "m", "type": "Nat", "scope": {"at": "p08-q1"}},
+      {"id": "p08-n", "name": "n", "type": "Nat", "scope": {"at": "p08-q2"}}
+    ],
+    "operators": [
+      {"id": "p08-op-le", "symbol": "≤", "meaning": "non-strict order on Nat: Le(x,y) means x ≤ y, both arguments Nat", "basis": "standard", "scope": {"at": "p08"}}
+    ],
+    "tree": {
+      "parameters": [],
+      "definitions": [],
+      "assumptions": [],
+      "conclusion": {"op": "Not", "args": [
+        {"op": "Exists", "id": "p08-q1", "bind": ["p08-m"], "args": [
+          {"op": "Forall", "id": "p08-q2", "bind": ["p08-n"], "args": [
+            {"op": "p08-op-le", "args": ["$p08-n", "$p08-m"]}
+          ]}
+        ]}
+      ]}
+    },
+    "status": "resolved"
+  },
+  {
+    "id": "p10",
+    "objects": [
+      {"id": "p10-n", "name": "n", "type": "Nat", "scope": {"at": "p10-q1"}},
+      {"id": "p10-m", "name": "m", "type": "Nat", "scope": {"at": "p10-q2"}}
+    ],
+    "operators": [
+      {"id": "p10-op-add", "symbol": "+", "meaning": "binary addition on Nat: Add(x,y) = x+y, both arguments Nat, result Nat", "basis": "standard", "scope": {"at": "p10"}},
+      {"id": "p10-op-eq", "symbol": "=", "meaning": "equality on Nat: Eq(x,y), both arguments Nat", "basis": "standard", "scope": {"at": "p10"}}
+    ],
+    "tree": {
+      "parameters": [],
+      "definitions": [],
+      "assumptions": [],
+      "conclusion": {"op": "Forall", "id": "p10-q1", "bind": ["p10-n"], "args": [
+        {"op": "ExistsUnique", "id": "p10-q2", "bind": ["p10-m"], "args": [
+          {"op": "p10-op-eq", "args": [
+            "$p10-m",
+            {"op": "p10-op-add", "args": ["$p10-n", {"value": "1", "type": "Nat"}]}
+          ]}
+        ]}
+      ]}
+    },
+    "status": "resolved"
+  },
+  {
+    "id": "p12",
+    "objects": [
+      {"id": "p12-f", "name": "f", "type": "Nat→Nat", "scope": {"at": "p12"}},
+      {"id": "p12-x", "name": "x", "type": "Nat", "scope": {"at": "p12-q1"}},
+      {"id": "p12-y", "name": "y", "type": "Nat", "scope": {"at": "p12-q1"}}
+    ],
+    "operators": [
+      {"id": "p12-op-inj", "symbol": "injective", "meaning": "unary predicate on a function Nat→Nat: Injective(f) means f(a)=f(b) implies a=b for all natural a,b", "basis": "standard", "scope": {"at": "p12"}},
+      {"id": "p12-op-eq", "symbol": "=", "meaning": "equality on Nat: Eq(x,y), both arguments Nat", "basis": "standard", "scope": {"at": "p12"}}
+    ],
+    "tree": {
+      "parameters": ["$p12-f"],
+      "definitions": [],
+      "assumptions": [
+        {"op": "p12-op-inj", "args": ["$p12-f"]}
+      ],
+      "conclusion": {"op": "Forall", "id": "p12-q1", "bind": ["p12-x", "p12-y"], "args": [
+        {"op": "Iff", "args": [
+          {"op": "p12-op-eq", "args": [
+            {"op": "Apply", "args": ["$p12-f", "$p12-x"]},
+            {"op": "Apply", "args": ["$p12-f", "$p12-y"]}
+          ]},
+          {"op": "p12-op-eq", "args": ["$p12-x", "$p12-y"]}
+        ]}
+      ]}
+    },
+    "status": "resolved"
+  },
+  {
+    "id": "p13",
+    "objects": [
+      {"id": "p13-f", "name": "f", "type": "Nat→Nat", "scope": {"at": "p13"}},
+      {"id": "p13-g", "name": "g", "type": "Nat→Nat", "scope": {"at": "p13"}},
+      {"id": "p13-x", "name": "x", "type": "Nat", "scope": {"at": "p13-lam"}}
+    ],
+    "operators": [
+      {"id": "p13-op-inj", "symbol": "injective", "meaning": "unary predicate on a function Nat→Nat: Injective(f) means f(a)=f(b) implies a=b for all natural a,b", "basis": "standard", "scope": {"at": "p13"}},
+      {"id": "p13-op-lambda", "symbol": "↦", "meaning": "function abstraction: Lambda(x,body) denotes the function sending natural x to body; one bound variable, body of type Nat", "basis": "standard", "scope": {"at": "p13"}}
+    ],
+    "tree": {
+      "parameters": ["$p13-f", "$p13-g"],
+      "definitions": [],
+      "assumptions": [
+        {"op": "p13-op-inj", "args": ["$p13-f"]},
+        {"op": "p13-op-inj", "args": ["$p13-g"]}
+      ],
+      "conclusion": {"op": "p13-op-inj", "args": [
+        {"op": "p13-op-lambda", "id": "p13-lam", "bind": ["p13-x"], "args": [
+          {"op": "Apply", "args": [
+            "$p13-g",
+            {"op": "Apply", "args": ["$p13-f", "$p13-x"]}
+          ]}
+        ]}
+      ]}
+    },
+    "status": "resolved"
+  },
+  {
+    "id": "p17",
+    "objects": [
+      {"id": "p17-f", "name": "f", "type": "Nat→Nat", "scope": {"at": "p17"}},
+      {"id": "p17-x1", "name": "x", "type": "Nat", "scope": {"at": "p17-d1"}},
+      {"id": "p17-y1", "name": "y", "type": "Nat", "scope": {"at": "p17-d1"}},
+      {"id": "p17-y", "name": "y", "type": "Nat", "scope": {"at": "p17-q1"}},
+      {"id": "p17-x", "name": "x", "type": "Nat", "scope": {"at": "p17-q2"}}
+    ],
+    "operators": [
+      {"id": "p17-op-inj", "symbol": "injective", "meaning": "unary predicate on a function Nat→Nat: Injective(f) means f(a)=f(b) implies a=b for all natural a,b", "basis": "standard", "scope": {"at": "p17"}},
+      {"id": "p17-op-surj", "symbol": "surjective", "meaning": "unary predicate on a function Nat→Nat: Surjective(f) means every natural y equals f(x) for some natural x", "basis": "standard", "scope": {"at": "p17"}},
+      {"id": "p17-op-preimage", "symbol": "preimage", "meaning": "binary predicate on Nat: Preimage(x,y) holds iff f(x)=y (definition p17-d1)", "basis": "p17-d1", "scope": {"at": "p17-d1"}},
+      {"id": "p17-op-eq", "symbol": "=", "meaning": "equality on Nat: Eq(x,y), both arguments Nat", "basis": "standard", "scope": {"at": "p17"}}
+    ],
+    "tree": {
+      "parameters": ["$p17-f"],
+      "definitions": [
+        {"op": "Forall", "id": "p17-d1", "bind": ["p17-x1", "p17-y1"], "args": [
+          {"op": "Iff", "args": [
+            {"op": "p17-op-preimage", "args": ["$p17-x1", "$p17-y1"]},
+            {"op": "p17-op-eq", "args": [
+              {"op": "Apply", "args": ["$p17-f", "$p17-x1"]},
+              "$p17-y1"
+            ]}
+          ]}
+        ]}
+      ],
+      "assumptions": [],
+      "conclusion": {"op": "Iff", "id": "p17-iff", "args": [
+        {"op": "And", "args": [
+          {"op": "p17-op-inj", "args": ["$p17-f"]},
+          {"op": "p17-op-surj", "args": ["$p17-f"]}
+        ]},
+        {"op": "Forall", "id": "p17-q1", "bind": ["p17-y"], "args": [
+          {"op": "ExistsUnique", "id": "p17-q2", "bind": ["p17-x"], "args": [
+            {"op": "p17-op-preimage", "args": ["$p17-x", "$p17-y"]}
+          ]}
+        ]}
+      ]}
+    },
+    "status": "resolved"
+  },
+  {
+    "id": "p20",
+    "objects": [
+      {"id": "p20-f", "name": "f", "type": "Nat→Nat", "scope": {"at": "p20"}},
+      {"id": "p20-R", "name": "R", "type": "Rel(Nat,Nat)", "scope": {"at": "p20-d1"}},
+      {"id": "p20-x0", "name": "x", "type": "Nat", "scope": {"at": "p20-lam"}},
+      {"id": "p20-y0", "name": "y", "type": "Nat", "scope": {"at": "p20-lam"}},
+      {"id": "p20-a", "name": "x", "type": "Nat", "scope": {"at": "p20-d2q"}},
+      {"id": "p20-x1", "name": "x", "type": "Nat", "scope": {"at": "p20-d3q"}},
+      {"id": "p20-y1", "name": "y", "type": "Nat", "scope": {"at": "p20-d3q"}},
+      {"id": "p20-x2", "name": "x", "type": "Nat", "scope": {"at": "p20-d4q"}},
+      {"id": "p20-y2", "name": "y", "type": "Nat", "scope": {"at": "p20-d4q"}},
+      {"id": "p20-z2", "name": "z", "type": "Nat", "scope": {"at": "p20-d4q"}}
+    ],
+    "operators": [
+      {"id": "p20-op-eq", "symbol": "=", "meaning": "equality on Nat: Eq(x,y), both arguments Nat", "basis": "standard", "scope": {"at": "p20"}},
+      {"id": "p20-op-lambda", "symbol": "↦", "meaning": "predicate abstraction: Lambda(x,y,body) denotes the binary relation on Nat sending (x,y) to body", "basis": "standard", "scope": {"at": "p20"}},
+      {"id": "p20-op-refl", "symbol": "reflexive", "meaning": "unary predicate on a relation on Nat: Reflexive(R) iff R(x,x) for every natural x (definition p20-d2)", "basis": "p20-d2", "scope": {"at": "p20-d2"}},
+      {"id": "p20-op-sym", "symbol": "symmetric", "meaning": "unary predicate on a relation on Nat: Symmetric(R) iff R(x,y) implies R(y,x) for all natural x,y (definition p20-d3)", "basis": "p20-d3", "scope": {"at": "p20-d3"}},
+      {"id": "p20-op-trans", "symbol": "transitive", "meaning": "unary predicate on a relation on Nat: Transitive(R) iff R(x,y) and R(y,z) imply R(x,z) for all natural x,y,z (definition p20-d4)", "basis": "p20-d4", "scope": {"at": "p20-d4"}}
+    ],
+    "tree": {
+      "parameters": ["$p20-f"],
+      "definitions": [
+        {"op": "Let", "id": "p20-d1", "bind": ["p20-R"], "args": [
+          {"op": "p20-op-lambda", "id": "p20-lam", "bind": ["p20-x0", "p20-y0"], "args": [
+            {"op": "Iff", "args": [
+              {"op": "Apply", "args": ["$p20-R", "$p20-x0", "$p20-y0"]},
+              {"op": "p20-op-eq", "args": [
+                {"op": "Apply", "args": ["$p20-f", "$p20-x0"]},
+                {"op": "Apply", "args": ["$p20-f", "$p20-y0"]}
+              ]}
+            ]}
+          ]}
+        ]},
+        {"op": "Iff", "id": "p20-d2", "args": [
+          {"op": "p20-op-refl", "args": ["$p20-R"]},
+          {"op": "Forall", "id": "p20-d2q", "bind": ["p20-a"], "args": [
+            {"op": "Apply", "args": ["$p20-R", "$p20-a", "$p20-a"]}
+          ]}
+        ]},
+        {"op": "Iff", "id": "p20-d3", "args": [
+          {"op": "p20-op-sym", "args": ["$p20-R"]},
+          {"op": "Forall", "id": "p20-d3q", "bind": ["p20-x1", "p20-y1"], "args": [
+            {"op": "Implies", "args": [
+              {"op": "Apply", "args": ["$p20-R", "$p20-x1", "$p20-y1"]},
+              {"op": "Apply", "args": ["$p20-R", "$p20-y1", "$p20-x1"]}
+            ]}
+          ]}
+        ]},
+        {"op": "Iff", "id": "p20-d4", "args": [
+          {"op": "p20-op-trans", "args": ["$p20-R"]},
+          {"op": "Forall", "id": "p20-d4q", "bind": ["p20-x2", "p20-y2", "p20-z2"], "args": [
+            {"op": "Implies", "args": [
+              {"op": "And", "args": [
+                {"op": "Apply", "args": ["$p20-R", "$p20-x2", "$p20-y2"]},
+                {"op": "Apply", "args": ["$p20-R", "$p20-y2", "$p20-z2"]}
+              ]},
+              {"op": "Apply", "args": ["$p20-R", "$p20-x2", "$p20-z2"]}
+            ]}
+          ]}
+        ]}
+      ],
+      "assumptions": [],
+      "conclusion": {"op": "And", "args": [
+        {"op": "p20-op-refl", "args": ["$p20-R"]},
+        {"op": "p20-op-sym", "args": ["$p20-R"]},
+        {"op": "p20-op-trans", "args": ["$p20-R"]}
+      ]}
+    },
+    "status": "resolved"
+  },
+  {
+    "id": "p21",
+    "objects": [
+      {"id": "p21-f", "name": "f", "type": "Nat→Nat", "scope": {"at": "p21"}},
+      {"id": "p21-P", "name": "P", "type": "Pred(Nat)", "scope": {"at": "p21"}},
+      {"id": "p21-Q", "name": "Q", "type": "Pred(Nat)", "scope": {"at": "p21"}},
+      {"id": "p21-y", "name": "y", "type": "Nat", "scope": {"at": "p21-q1"}},
+      {"id": "p21-x", "name": "x", "type": "Nat", "scope": {"at": "p21-q2"}}
+    ],
+    "operators": [
+      {"id": "p21-op-surj", "symbol": "surjective", "meaning": "unary predicate on a function Nat→Nat: Surjective(f) means every natural y equals f(x) for some natural x", "basis": "standard", "scope": {"at": "p21"}}
+    ],
+    "tree": {
+      "parameters": ["$p21-f", "$p21-P", "$p21-Q"],
+      "definitions": [],
+      "assumptions": [
+        {"op": "p21-op-surj", "args": ["$p21-f"]}
+      ],
+      "conclusion": {"op": "Iff", "id": "p21-iff", "args": [
+        {"op": "Forall", "id": "p21-q1", "bind": ["p21-y"], "args": [
+          {"op": "Implies", "args": [
+            {"op": "Apply", "args": ["$p21-P", "$p21-y"]},
+            {"op": "Apply", "args": ["$p21-Q", "$p21-y"]}
+          ]}
+        ]},
+        {"op": "Forall", "id": "p21-q2", "bind": ["p21-x"], "args": [
+          {"op": "Implies", "args": [
+            {"op": "Apply", "args": ["$p21-P", {"op": "Apply", "args": ["$p21-f", "$p21-x"]}]},
+            {"op": "Apply", "args": ["$p21-Q", {"op": "Apply", "args": ["$p21-f", "$p21-x"]}]}
+          ]}
+        ]}
+      ]}
+    },
+    "status": "candidate",
+    "issues": [
+      {"at": "p21-iff", "detail": "Scope of 'for every natural number y': taken as binding only the left operand 'P(y) implies Q(y)' of the iff (so the claim is (forall y)(P(y)->Q(y)) iff (forall x)(P(f(x))->Q(f(x)))). Alternative: the quantifier scopes over the whole iff."}
+    ]
+  },
+  {
+    "id": "p23",
+    "objects": [
+      {"id": "p23-a", "name": "a", "type": "Nat→Nat", "scope": {"at": "p23"}},
+      {"id": "p23-m", "name": "m", "type": "Nat", "scope": {"at": "p23-d1q"}},
+      {"id": "p23-n0", "name": "n", "type": "Nat", "scope": {"at": "p23-d1q"}},
+      {"id": "p23-M1", "name": "M", "type": "Nat", "scope": {"at": "p23-q1"}},
+      {"id": "p23-n1", "name": "n", "type": "Nat", "scope": {"at": "p23-q2"}},
+      {"id": "p23-M2", "name": "M", "type": "Nat", "scope": {"at": "p23-q3"}},
+      {"id": "p23-N", "name": "N", "type": "Nat", "scope": {"at": "p23-q4"}},
+      {"id": "p23-n2", "name": "n", "type": "Nat", "scope": {"at": "p23-q5"}}
+    ],
+    "operators": [
+      {"id": "p23-op-nondecr", "symbol": "nondecreasing", "meaning": "unary predicate on a sequence Nat→Nat: Nondecreasing(a) iff m≤n implies a(m)≤a(n) for all naturals m,n (definition p23-d1)", "basis": "p23-d1", "scope": {"at": "p23-d1"}},
+      {"id": "p23-op-le", "symbol": "≤", "meaning": "non-strict order on Nat: Le(x,y) means x ≤ y, both arguments Nat", "basis": "standard", "scope": {"at": "p23"}},
+      {"id": "p23-op-lt", "symbol": "<", "meaning": "strict order on Nat: Lt(x,y) means x < y, both arguments Nat", "basis": "standard", "scope": {"at": "p23"}},
+      {"id": "p23-op-ge", "symbol": "≥", "meaning": "reversed non-strict order on Nat: Ge(x,y) means x ≥ y, both arguments Nat", "basis": "standard", "scope": {"at": "p23"}}
+    ],
+    "tree": {
+      "parameters": ["$p23-a"],
+      "definitions": [
+        {"op": "Iff", "id": "p23-d1", "args": [
+          {"op": "p23-op-nondecr", "args": ["$p23-a"]},
+          {"op": "Forall", "id": "p23-d1q", "bind": ["p23-m", "p23-n0"], "args": [
+            {"op": "Implies", "args": [
+              {"op": "p23-op-le", "args": ["$p23-m", "$p23-n0"]},
+              {"op": "p23-op-le", "args": [
+                {"op": "Apply", "args": ["$p23-a", "$p23-m"]},
+                {"op": "Apply", "args": ["$p23-a", "$p23-n0"]}
+              ]}
+            ]}
+          ]}
+        ]}
+      ],
+      "assumptions": [
+        {"op": "p23-op-nondecr", "args": ["$p23-a"]}
+      ],
+      "conclusion": {"op": "Iff", "id": "p23-iff", "args": [
+        {"op": "Forall", "id": "p23-q1", "bind": ["p23-M1"], "args": [
+          {"op": "Exists", "id": "p23-q2", "bind": ["p23-n1"], "args": [
+            {"op": "p23-op-lt", "args": [
+              "$p23-M1",
+              {"op": "Apply", "args": ["$p23-a", "$p23-n1"]}
+            ]}
+          ]}
+        ]},
+        {"op": "Forall", "id": "p23-q3", "bind": ["p23-M2"], "args": [
+          {"op": "Exists", "id": "p23-q4", "bind": ["p23-N"], "args": [
+            {"op": "Forall", "id": "p23-q5", "bind": ["p23-n2"], "args": [
+              {"op": "Implies", "args": [
+                {"op": "p23-op-ge", "args": ["$p23-n2", "$p23-N"]},
+                {"op": "p23-op-lt", "args": [
+                  "$p23-M2",
+                  {"op": "Apply", "args": ["$p23-a", "$p23-n2"]}
+                ]}
+              ]}
+            ]}
+          ]}
+        ]}
+      ]}
+    },
+    "status": "resolved"
+  },
+  {
+    "id": "p24",
+    "objects": [
+      {"id": "p24-a", "name": "a", "type": "Nat→Nat", "scope": {"at": "p24"}},
+      {"id": "p24-b", "name": "b", "type": "Nat→Nat", "scope": {"at": "p24"}},
+      {"id": "p24-A", "name": "A", "type": "Nat", "scope": {"at": "p24"}},
+      {"id": "p24-B", "name": "B", "type": "Nat", "scope": {"at": "p24"}},
+      {"id": "p24-N1", "name": "N₁", "type": "Nat", "scope": {"at": "p24-q1"}},
+      {"id": "p24-n3", "name": "n", "type": "Nat", "scope": {"at": "p24-q2"}},
+      {"id": "p24-N2", "name": "N₂", "type": "Nat", "scope": {"at": "p24-q3"}},
+      {"id": "p24-n4", "name": "n", "type": "Nat", "scope": {"at": "p24-q4"}},
+      {"id": "p24-N", "name": "N", "type": "Nat", "scope": {"at": "p24-q5"}},
+      {"id": "p24-n5", "name": "n", "type": "Nat", "scope": {"at": "p24-q6"}}
+    ],
+    "operators": [
+      {"id": "p24-op-le", "symbol": "≤", "meaning": "non-strict order on Nat: Le(x,y) means x ≤ y, both arguments Nat", "basis": "standard", "scope": {"at": "p24"}},
+      {"id": "p24-op-ge", "symbol": "≥", "meaning": "reversed non-strict order on Nat: Ge(x,y) means x ≥ y, both arguments Nat", "basis": "standard", "scope": {"at": "p24"}},
+      {"id": "p24-op-add", "symbol": "+", "meaning": "binary addition on Nat: Add(x,y) = x+y, both arguments Nat, result Nat", "basis": "standard", "scope": {"at": "p24"}}
+    ],
+    "tree": {
+      "parameters": ["$p24-a", "$p24-b", "$p24-A", "$p24-B"],
+      "definitions": [],
+      "assumptions": [
+        {"op": "Exists", "id": "p24-q1", "bind": ["p24-N1"], "args": [
+          {"op": "Forall", "id": "p24-q2", "bind": ["p24-n3"], "args": [
+            {"op": "Implies", "args": [
+              {"op": "p24-op-ge", "args": ["$p24-n3", "$p24-N1"]},
+              {"op": "p24-op-le", "args": [
+                {"op": "Apply", "args": ["$p24-a", "$p24-n3"]},
+                "$p24-A"
+              ]}
+            ]}
+          ]}
+        ]},
+        {"op": "Exists", "id": "p24-q3", "bind": ["p24-N2"], "args": [
+          {"op": "Forall", "id": "p24-q4", "bind": ["p24-n4"], "args": [
+            {"op": "Implies", "args": [
+              {"op": "p24-op-ge", "args": ["$p24-n4", "$p24-N2"]},
+              {"op": "p24-op-le", "args": [
+                {"op": "Apply", "args": ["$p24-b", "$p24-n4"]},
+                "$p24-B"
+              ]}
+            ]}
+          ]}
+        ]}
+      ],
+      "conclusion": {"op": "Exists", "id": "p24-q5", "bind": ["p24-N"], "args": [
+        {"op": "Forall", "id": "p24-q6", "bind": ["p24-n5"], "args": [
+          {"op": "Implies", "args": [
+            {"op": "p24-op-ge", "args": ["$p24-n5", "$p24-N"]},
+            {"op": "p24-op-le", "args": [
+              {"op": "p24-op-add", "args": [
+                {"op": "Apply", "args": ["$p24-a", "$p24-n5"]},
+                {"op": "Apply", "args": ["$p24-b", "$p24-n5"]}
+              ]},
+              {"op": "p24-op-add", "args": ["$p24-A", "$p24-B"]}
+            ]}
+          ]}
+        ]}
+      ]}
+    },
+    "status": "resolved"
+  },
+  {
+    "id": "p25",
+    "objects": [
+      {"id": "p25-a", "name": "a", "type": "Int", "scope": {"at": "p25-q1"}},
+      {"id": "p25-b", "name": "b", "type": "Int", "scope": {"at": "p25-q1"}},
+      {"id": "p25-x", "name": "x", "type": "Int", "scope": {"at": "p25-q2"}}
+    ],
+    "operators": [
+      {"id": "p25-op-add", "symbol": "+", "meaning": "binary addition on Int: Add(x,y) = x+y, both arguments Int, result Int", "basis": "standard", "scope": {"at": "p25"}},
+      {"id": "p25-op-sub", "symbol": "-", "meaning": "binary subtraction on Int: Sub(x,y) = x-y, both arguments Int, result Int", "basis": "standard", "scope": {"at": "p25"}},
+      {"id": "p25-op-eq", "symbol": "=", "meaning": "equality on Int: Eq(x,y), both arguments Int", "basis": "standard", "scope": {"at": "p25"}}
+    ],
+    "tree": {
+      "parameters": [],
+      "definitions": [],
+      "assumptions": [],
+      "conclusion": {"op": "Forall", "id": "p25-q1", "bind": ["p25-a", "p25-b"], "args": [
+        {"op": "ExistsUnique", "id": "p25-q2", "bind": ["p25-x"], "args": [
+          {"op": "And", "args": [
+            {"op": "p25-op-eq", "args": [
+              {"op": "p25-op-add", "args": ["$p25-x", "$p25-a"]},
+              "$p25-b"
+            ]},
+            {"op": "p25-op-eq", "args": [
+              "$p25-x",
+              {"op": "p25-op-sub", "args": ["$p25-b", "$p25-a"]}
+            ]}
+          ]}
+        ]}
+      ]}
+    },
+    "status": "resolved"
+  }
+]

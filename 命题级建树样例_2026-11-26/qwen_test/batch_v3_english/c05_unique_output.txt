@@ -1,0 +1,214 @@
+{
+  "root": "n0",
+  "nodes": [
+    {
+      "node_id": "n0",
+      "kind": "Statement",
+      "children": ["n1"],
+      "source": "s1",
+      "evidence": "explicit_text",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n1",
+      "kind": "Forall",
+      "binder_id": "v1",
+      "type": "Nat",
+      "children": ["n2"],
+      "source": "s1",
+      "evidence": "explicit_text",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n2",
+      "kind": "ExistsUnique",
+      "binder_id": "v2",
+      "type": "Nat",
+      "children": ["n3"],
+      "source": "s1",
+      "evidence": "explicit_text",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n3",
+      "kind": "Opaque",
+      "operator_name": "ExistsUnique",
+      "arguments": [
+        {
+          "node_id": "v2",
+          "kind": "Var",
+          "type": "Nat",
+          "source": "s1",
+          "evidence": "explicit_text",
+          "status": "resolved"
+        },
+        {
+          "node_id": "n4",
+          "kind": "Relation",
+          "operator": "Eq",
+          "arguments": [
+            {
+              "node_id": "v2",
+              "kind": "Var",
+              "type": "Nat",
+              "source": "s1",
+              "evidence": "explicit_text",
+              "status": "resolved"
+            },
+            {
+              "node_id": "n5",
+              "kind": "Application",
+              "function": {
+                "node_id": "v3",
+                "kind": "Var",
+                "type": "Nat",
+                "source": "s1",
+                "evidence": "inferred_object",
+                "status": "resolved"
+              },
+              "arguments": [
+                {
+                  "node_id": "v1",
+                  "kind": "Var",
+                  "type": "Nat",
+                  "source": "s1",
+                  "evidence": "explicit_text",
+                  "status": "resolved"
+                }
+              ],
+              "source": "s1",
+              "evidence": "explicit_text",
+              "status": "resolved"
+            }
+          ],
+          "source": "s1",
+          "evidence": "explicit_text",
+          "status": "resolved"
+        }
+      ],
+      "binders": ["v2"],
+      "type": "ExistsUnique(Nat)",
+      "source": "s1",
+      "evidence": "explicit_text",
+      "status": "resolved"
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "e1",
+      "from": "n0",
+      "to": "n1",
+      "kind": "child",
+      "source": "s1"
+    },
+    {
+      "edge_id": "e2",
+      "from": "n1",
+      "to": "n2",
+      "kind": "child",
+      "source": "s1"
+    },
+    {
+      "edge_id": "e3",
+      "from": "n2",
+      "to": "n3",
+      "kind": "child",
+      "source": "s1"
+    },
+    {
+      "edge_id": "e4",
+      "from": "n1",
+      "to": "v1",
+      "kind": "binds",
+      "source": "s1"
+    },
+    {
+      "edge_id": "e5",
+      "from": "n2",
+      "to": "v2",
+      "kind": "binds",
+      "source": "s1"
+    },
+    {
+      "edge_id": "e6",
+      "from": "n3",
+      "to": "v2",
+      "kind": "arg",
+      "index": 0,
+      "source": "s1"
+    },
+    {
+      "edge_id": "e7",
+      "from": "n3",
+      "to": "n4",
+      "kind": "arg",
+      "index": 1,
+      "source": "s1"
+    },
+    {
+      "edge_id": "e8",
+      "from": "n4",
+      "to": "v2",
+      "kind": "arg",
+      "index": 0,
+      "source": "s1"
+    },
+    {
+      "edge_id": "e9",
+      "from": "n4",
+      "to": "n5",
+      "kind": "arg",
+      "index": 1,
+      "source": "s1"
+    },
+    {
+      "edge_id": "e10",
+      "from": "n5",
+      "to": "v3",
+      "kind": "function",
+      "source": "s1"
+    },
+    {
+      "edge_id": "e11",
+      "from": "n5",
+      "to": "v1",
+      "kind": "arg",
+      "index": 0,
+      "source": "s1"
+    }
+  ],
+  "objects": [
+    {
+      "object_id": "v1",
+      "display_name": "n",
+      "type": "Var",
+      "binder_id": "v1",
+      "scope": "n1..n3",
+      "source": "s1",
+      "status": "resolved"
+    },
+    {
+      "object_id": "v2",
+      "display_name": "m",
+      "type": "Var",
+      "binder_id": "v2",
+      "scope": "n2..n3",
+      "source": "s1",
+      "status": "resolved"
+    },
+    {
+      "object_id": "v3",
+      "display_name": "+",
+      "type": "Func",
+      "binder_id": "unknown",
+      "scope": "global",
+      "source": "s1",
+      "status": "resolved"
+    }
+  ],
+  "status": "resolved",
+  "source": {
+    "s1": "For every natural number n, there exists a unique natural number m such that m=n+1."
+  },
+  "alternatives": []
+}

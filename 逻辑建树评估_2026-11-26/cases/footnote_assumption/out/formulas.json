@@ -1,0 +1,174 @@
+[
+  {
+    "id": "REF1",
+    "raw": "\\footnote{Assume also $x>0$.}",
+    "expanded": "",
+    "kind": "ref",
+    "role": "term",
+    "env": null,
+    "label": null,
+    "affix": null,
+    "trailing_punct": "",
+    "side_conditions": [],
+    "text_slots": [],
+    "top_relation": null,
+    "flags": [],
+    "unit": null,
+    "context_before": "",
+    "context_after": "",
+    "ref_target": "content1",
+    "ref_kind": "content"
+  },
+  {
+    "id": "MATH1",
+    "raw": "x\\in\\mathbb{R}",
+    "expanded": "x\\in\\mathbb{R}",
+    "kind": "inline",
+    "role": "constraint",
+    "env": null,
+    "label": null,
+    "affix": null,
+    "trailing_punct": "",
+    "side_conditions": [],
+    "text_slots": [],
+    "top_relation": {
+      "symbol": "∈",
+      "lhs": "x",
+      "rhs": "\\mathbb{R}"
+    },
+    "flags": [
+      "constraint_from_trigger"
+    ],
+    "unit": "theorem#1",
+    "context_before": "Let",
+    "context_after": "REF1 . Then $x^2>0$.",
+    "ref_target": null,
+    "ref_kind": null,
+    "extracted_top_relation": {
+      "symbol": "∈",
+      "lhs": "x",
+      "rhs": "\\mathbb{R}"
+    },
+    "logical_relations": [
+      {
+        "symbol": "∈",
+        "lhs": "x",
+        "rhs": "\\mathbb{R}"
+      }
+    ],
+    "structure_reviews": {
+      "relation": {
+        "anchor": "402ab01f592c4ece48fba6e7ce5855d3f8f7b461305d800a305b58168d686f61",
+        "proposal": [
+          {
+            "symbol": "∈",
+            "lhs": "x",
+            "rhs": "\\mathbb{R}"
+          }
+        ],
+        "source": "reference",
+        "reason": "核对公式关系和操作数"
+      }
+    }
+  },
+  {
+    "id": "MATH2",
+    "raw": "x^2>0",
+    "expanded": "x^2>0",
+    "kind": "inline",
+    "role": "proposition",
+    "env": null,
+    "label": null,
+    "affix": null,
+    "trailing_punct": "",
+    "side_conditions": [],
+    "text_slots": [],
+    "top_relation": {
+      "symbol": ">",
+      "lhs": "x^2",
+      "rhs": "0"
+    },
+    "flags": [],
+    "unit": "theorem#1",
+    "context_before": "Let MATH1 REF1 . Then",
+    "context_after": ".",
+    "ref_target": null,
+    "ref_kind": null,
+    "extracted_top_relation": {
+      "symbol": ">",
+      "lhs": "x^2",
+      "rhs": "0"
+    },
+    "logical_relations": [
+      {
+        "symbol": ">",
+        "lhs": "x^2",
+        "rhs": "0"
+      }
+    ],
+    "structure_reviews": {
+      "relation": {
+        "anchor": "3cba5b1589a549ddc0fc6f748ed79a2b746a80dec9b7fd23b05b388b1ac73329",
+        "proposal": [
+          {
+            "symbol": ">",
+            "lhs": "x^2",
+            "rhs": "0"
+          }
+        ],
+        "source": "reference",
+        "reason": "核对公式关系和操作数"
+      }
+    }
+  },
+  {
+    "id": "MATH3",
+    "raw": "x>0",
+    "expanded": "x>0",
+    "kind": "inline",
+    "role": "proposition",
+    "env": null,
+    "label": null,
+    "affix": null,
+    "trailing_punct": "",
+    "side_conditions": [],
+    "text_slots": [],
+    "top_relation": {
+      "symbol": ">",
+      "lhs": "x",
+      "rhs": "0"
+    },
+    "flags": [],
+    "unit": "content1",
+    "context_before": "Assume also",
+    "context_after": ".",
+    "ref_target": null,
+    "ref_kind": null,
+    "extracted_top_relation": {
+      "symbol": ">",
+      "lhs": "x",
+      "rhs": "0"
+    },
+    "logical_relations": [
+      {
+        "symbol": ">",
+        "lhs": "x",
+        "rhs": "0"
+      }
+    ],
+    "structure_reviews": {
+      "relation": {
+        "anchor": "4ee54be0e6af7953b8d9f02667fa0a0418ca8bfa92ae1b20c8aa5a593d462546",
+        "proposal": [
+          {
+            "symbol": ">",
+            "lhs": "x",
+            "rhs": "0"
+          }
+        ],
+        "source": "reference",
+        "reason": "核对公式关系和操作数"
+      }
+    }
+  }
+]

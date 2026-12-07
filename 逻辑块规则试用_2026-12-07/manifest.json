@@ -1,0 +1,18 @@
+{
+  "rule_version": "0.7.1",
+  "executor": "Codex main agent; manual per-case segmentation; no independent model experiment",
+  "source": "reference_dataset_15/data/source.jsonl",
+  "source_sha256": "e18875daf4ae8fd51e0725542074cdd63ec4fe15f3187727c0af4b6895580b2e",
+  "rules_sha256": "b30c188d078650ff1457f9aafbed5b1ff747fbbcae4ea689a8cdd2cad3d6fa06",
+  "input_policy": "Preserve source text including typos; no Lean or corrected paraphrase used as segmentation target",
+  "case_count": 15,
+  "rule_changes_applied": false,
+  "outputs_sha256": "b6498f9e143cc4e31b72d719ad7d6929d1422ae01f8b9296d045226ecb01518b",
+  "counts": {
+    "cases": 15,
+    "sentences": 42,
+    "blocks": 63,
+    "undetermined_blocks": 4
+  },
+  "source_and_rules_unchanged_verified": true
+}

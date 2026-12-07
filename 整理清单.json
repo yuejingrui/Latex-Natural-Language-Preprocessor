@@ -1,0 +1,1714 @@
+{
+  "excluded_from_hash_inventory": [
+    ".git",
+    ".lake",
+    "__pycache__",
+    "downloads",
+    "vendor"
+  ],
+  "files": [
+    {
+      "source": "命题级建树样例_2026-11-26/初步建树规则.md",
+      "destination": "命题级建树样例_2026-11-26/初步建树规则.md",
+      "action": "move",
+      "sha256": "a1c5b1f9a85f684c0f1ab568cc3255f3f948722bd5de1586f8844d2062a9e7a0"
+    },
+    {
+      "source": "命题级建树样例_2026-11-26/命题与Lean形式化_15例.lean",
+      "destination": "命题级建树样例_2026-11-26/命题与Lean形式化_15例.lean",
+      "action": "move",
+      "sha256": "9d7dc7f850b2804c832fd0bed070aae8ccabf207b06b9143edabddb31a67bda2"
+    },
+    {
+      "source": "命题级建树样例_2026-11-26/建树规则_使用参考.md",
+      "destination": "命题级建树样例_2026-11-26/建树规则_使用参考.md",
+      "action": "move",
+      "sha256": "3769c5a31d5f681f0f59dc130228313a54d64c35020622e259b97df0617747e9"
+    },
+    {
+      "source": "命题级建树样例_2026-11-26/标准输出_v0.3_初测.json",
+      "destination": "命题级建树样例_2026-11-26/标准输出_v0.3_初测.json",
+      "action": "move",
+      "sha256": "55715325703c843203fcb230cfaa888c6bae59bd240c68c6b180c71d4ee13eb4"
+    },
+    {
+      "source": "命题级建树样例_2026-11-26/标准输出_v0.3_初测问题.md",
+      "destination": "命题级建树样例_2026-11-26/标准输出_v0.3_初测问题.md",
+      "action": "move",
+      "sha256": "bc94610b00d57686cd73dffeb20e3af47cb62d8a3fde6cf986fa5b8fb1dc172f"
+    },
+    {
+      "source": "命题级建树样例_2026-11-26/qwen_test/p03_api.json",
+      "destination": "命题级建树样例_2026-11-26/qwen_test/p03_api.json",
+      "action": "move",
+      "sha256": "c754864308cf82790a61da1c1022a443b1795bce002fe6da3010e94b100ea7cb"
+    },
+    {
+      "source": "命题级建树样例_2026-11-26/qwen_test/p03_output.txt",
+      "destination": "命题级建树样例_2026-11-26/qwen_test/p03_output.txt",
+      "action": "move",
+      "sha256": "ca367e51dccc7da1ea68f8e0d1fc0e391183c4c30eaad361ad9c9b096a791cc2"
+    },
+    {
+      "source": "命题级建树样例_2026-11-26/qwen_test/p05_6144_api.json",
+      "destination": "命题级建树样例_2026-11-26/qwen_test/p05_6144_api.json",
+      "action": "move",
+      "sha256": "5c55155e807319d5063d911be131b4a316cdae07931947c2db7382bb0cf3fdc0"
+    },
+    {
+      "source": "命题级建树样例_2026-11-26/qwen_test/p05_6144_output.txt",
+      "destination": "命题级建树样例_2026-11-26/qwen_test/p05_6144_output.txt",
+      "action": "move",
+      "sha256": "95a3de21c5d631f9f7ec0b51fc0a9ba456657725ca9c25b0fe33a142f98e5555"
+    },
+    {
+      "source": "命题级建树样例_2026-11-26/qwen_test/p05_api.json",
+      "destination": "命题级建树样例_2026-11-26/qwen_test/p05_api.json",
+      "action": "move",
+      "sha256": "ef214390ad74022fc9ca3768801f684b6dc9cf3f4c7afe0a3b61e0c9591f01ff"
+    },
+    {
+      "source": "命题级建树样例_2026-11-26/qwen_test/p05_output.txt",
+      "destination": "命题级建树样例_2026-11-26/qwen_test/p05_output.txt",
+      "action": "move",
+      "sha256": "939bf73f28c29d38e7047daf9d6160ed326f7e829d08258eb2260c4901d1b6ee"
+    },
+    {
+      "source": "命题级建树样例_2026-11-26/qwen_test/p05_retry_api.json",
+      "destination": "命题级建树样例_2026-11-26/qwen_test/p05_retry_api.json",
+      "action": "move",
+      "sha256": "be191fa29d372106759de2e67bea481b9083932680638a1ad75292989b800333"
+    },
+    {
+      "source": "命题级建树样例_2026-11-26/qwen_test/p05_retry_output.txt",
+      "destination": "命题级建树样例_2026-11-26/qwen_test/p05_retry_output.txt",
+      "action": "move",
+      "sha256": "dc986af35cb9b3b76f8a2d7cbba60cf832ef5bc05dfa87c12b550f8f54e19335"
+    },
+    {
+      "source": "命题级建树样例_2026-11-26/qwen_test/p23_6144_api.json",
+      "destination": "命题级建树样例_2026-11-26/qwen_test/p23_6144_api.json",
+      "action": "move",
+      "sha256": "740ec9581fa50fb31f3d6bc04e587af27a854938ac768df367f177576603d10f"
+    },
+    {
+      "source": "命题级建树样例_2026-11-26/qwen_test/p23_6144_output.txt",
+      "destination": "命题级建树样例_2026-11-26/qwen_test/p23_6144_output.txt",
+      "action": "move",
+      "sha256": "a465c70f06b21acbe3e15d9d593643380a72bb69e903c609c547e114d6028fc2"
+    },
+    {
+      "source": "命题级建树样例_2026-11-26/qwen_test/p23_api.json",
+      "destination": "命题级建树样例_2026-11-26/qwen_test/p23_api.json",
+      "action": "move",
+      "sha256": "88b0bdfdc14b5730a20999d407d3325f1aa3f9df013a19740111ff2f01785d17"
+    },
+    {
+      "source": "命题级建树样例_2026-11-26/qwen_test/p23_output.txt",
+      "destination": "命题级建树样例_2026-11-26/qwen_test/p23_output.txt",
+      "action": "move",
+      "sha256": "ae2c314e1f4fd9128d7838fb7d15d48bbabdc79fec3b58e148f68e49da8176bf"
+    },
+    {
+      "source": "命题级建树样例_2026-11-26/qwen_test/p23_retry_api.json",
+      "destination": "命题级建树样例_2026-11-26/qwen_test/p23_retry_api.json",
+      "action": "move",
+      "sha256": "f844bb8729a0354418e8950ffe4fa29bf4189fd956fe00b0eef891e6d7139b81"
+    },
+    {
+      "source": "命题级建树样例_2026-11-26/qwen_test/p23_retry_output.txt",
+      "destination": "命题级建树样例_2026-11-26/qwen_test/p23_retry_output.txt",
+      "action": "move",
+      "sha256": "473ff23f0cd3db5f2bd17956fe440b19ee6b890e7e9bda2cf50dab12c493569c"
+    },
+    {
+      "source": "命题级建树样例_2026-11-26/qwen_test/测试报告.md",
+      "destination": "命题级建树样例_2026-11-26/qwen_test/测试报告.md",
+      "action": "move",
+      "sha256": "fee4aad7e0117e95291df561c2017a932c3ef868f1cf7d1dadc40de0971e7397"
+    },
+    {
+      "source": "命题级建树样例_2026-11-26/qwen_test/batch_v2/c01_no_var_api.json",
+      "destination": "命题级建树样例_2026-11-26/qwen_test/batch_v2/c01_no_var_api.json",
+      "action": "move",
+      "sha256": "1111751a236efb085ff052c5b3ac141ba6428f079c6ac412f1ce7f5e9f15f202"
+    },
+    {
+      "source": "命题级建树样例_2026-11-26/qwen_test/batch_v2/c01_no_var_output.txt",
+      "destination": "命题级建树样例_2026-11-26/qwen_test/batch_v2/c01_no_var_output.txt",
+      "action": "move",
+      "sha256": "16633912b71da88ae8a9bbf34afaa9b2f848c4dd1e46a0d730dd54c4cca3251c"
+    },
+    {
+      "source": "命题级建树样例_2026-11-26/qwen_test/batch_v2/c02_iff_api.json",
+      "destination": "命题级建树样例_2026-11-26/qwen_test/batch_v2/c02_iff_api.json",
+      "action": "move",
+      "sha256": "17eb864c9690b673376c8922da3e33114917706b186eac60fcf933c54b253d9c"
+    },
+    {
+      "source": "命题级建树样例_2026-11-26/qwen_test/batch_v2/c02_iff_output.txt",
+      "destination": "命题级建树样例_2026-11-26/qwen_test/batch_v2/c02_iff_output.txt",
+      "action": "move",
+      "sha256": "04ea623cc18647d368d61d2d5fd7c39595693aec29d458cd85d939c6c54827e7"
+    },
+    {
+      "source": "命题级建树样例_2026-11-26/qwen_test/batch_v2/c03_forall_exists_api.json",
+      "destination": "命题级建树样例_2026-11-26/qwen_test/batch_v2/c03_forall_exists_api.json",
+      "action": "move",
+      "sha256": "c3b6a5632d9e1b4a85f73015cfa3cc465df8afcc6cbbc45de651f5f88ba56ba1"
+    },
+    {
+      "source": "命题级建树样例_2026-11-26/qwen_test/batch_v2/c03_forall_exists_output.txt",
+      "destination": "命题级建树样例_2026-11-26/qwen_test/batch_v2/c03_forall_exists_output.txt",
+      "action": "move",
+      "sha256": "8a3b0c5020d5ad3c26025d3ae45d645f7dd067f90306bc356abd99931e764227"
+    },
+    {
+      "source": "命题级建树样例_2026-11-26/qwen_test/batch_v2/c04_negation_api.json",
+      "destination": "命题级建树样例_2026-11-26/qwen_test/batch_v2/c04_negation_api.json",
+      "action": "move",
+      "sha256": "ad2b4afbc50709c687bec51e77d2f53326351bb44d491723135a6ed25dae5c86"
+    },
+    {
+      "source": "命题级建树样例_2026-11-26/qwen_test/batch_v2/c04_negation_output.txt",
+      "destination": "命题级建树样例_2026-11-26/qwen_test/batch_v2/c04_negation_output.txt",
+      "action": "move",
+      "sha256": "e3b04926e9a94cd1aec2ce53284c6833f3a54e1f13f70b0e8001c2f0c86306a1"
+    },
+    {
+      "source": "命题级建树样例_2026-11-26/qwen_test/batch_v2/c05_unique_api.json",
+      "destination": "命题级建树样例_2026-11-26/qwen_test/batch_v2/c05_unique_api.json",
+      "action": "move",
+      "sha256": "dc39aa3a9171fa76d998ac474484a149119a281043c106b5ca6344cc4fdee68f"
+    },
+    {
+      "source": "命题级建树样例_2026-11-26/qwen_test/batch_v2/c05_unique_output.txt",
+      "destination": "命题级建树样例_2026-11-26/qwen_test/batch_v2/c05_unique_output.txt",
+      "action": "move",
+      "sha256": "53756442074e1d7234f6d09124db359c975f94c17dfe35c232dcd7346bc2acc8"
+    },
+    {
+      "source": "命题级建树样例_2026-11-26/qwen_test/batch_v2/c06_functions_api.json",
+      "destination": "命题级建树样例_2026-11-26/qwen_test/batch_v2/c06_functions_api.json",
+      "action": "move",
+      "sha256": "b119951285f8049c41393843d2ef79328ce0cbfd26079d3ba77d53cdcfea1498"
+    },
+    {
+      "source": "命题级建树样例_2026-11-26/qwen_test/batch_v2/c06_functions_output.txt",
+      "destination": "命题级建树样例_2026-11-26/qwen_test/batch_v2/c06_functions_output.txt",
+      "action": "move",
+      "sha256": "f91e17ce5342c2c5e6600e95e27cbffcea4c314690c400583e0ec58fb889e006"
+    },
+    {
+      "source": "命题级建树样例_2026-11-26/qwen_test/batch_v2/c07_relation_let_api.json",
+      "destination": "命题级建树样例_2026-11-26/qwen_test/batch_v2/c07_relation_let_api.json",
+      "action": "move",
+      "sha256": "96d2771446023006c3dc02c46da8b5ea87d175cc148fa03291a371e8a10ba3da"
+    },
+    {
+      "source": "命题级建树样例_2026-11-26/qwen_test/batch_v2/c07_relation_let_output.txt",
+      "destination": "命题级建树样例_2026-11-26/qwen_test/batch_v2/c07_relation_let_output.txt",
+      "action": "move",
+      "sha256": "0a21faae5d4f6d039914e3321e73bd4096491b8280f3dc675f56bfdad5cbeb8d"
+    },
+    {
+      "source": "命题级建树样例_2026-11-26/qwen_test/batch_v2/c08_complex_operator_api.json",
+      "destination": "命题级建树样例_2026-11-26/qwen_test/batch_v2/c08_complex_operator_api.json",
+      "action": "move",
+      "sha256": "a256d621dbf5daa404183fd7eb649370df5947be2527767264c80abdf58fb132"
+    },
+    {
+      "source": "命题级建树样例_2026-11-26/qwen_test/batch_v2/c08_complex_operator_output.txt",
+      "destination": "命题级建树样例_2026-11-26/qwen_test/batch_v2/c08_complex_operator_output.txt",
+      "action": "move",
+      "sha256": "5d59ecf37505203de629cb0563cc4481fee206d7f53efea76f1d9b55b32c9fbd"
+    },
+    {
+      "source": "命题级建树样例_2026-11-26/qwen_test/batch_v2/测试报告.md",
+      "destination": "命题级建树样例_2026-11-26/qwen_test/batch_v2/测试报告.md",
+      "action": "move",
+      "sha256": "78bcc4657da83a694f8a9ac7b5e3e79d345a7eed361593f2dd380653449bf419"
+    },
+    {
+      "source": "命题级建树样例_2026-11-26/qwen_test/batch_v3_english/c01_no_var_api.json",
+      "destination": "命题级建树样例_2026-11-26/qwen_test/batch_v3_english/c01_no_var_api.json",
+      "action": "move",
+      "sha256": "3c2f1568389472fa70d09fdc52b77ca1cec3a39dc86ff4267c9e4b86ac657a33"
+    },
+    {
+      "source": "命题级建树样例_2026-11-26/qwen_test/batch_v3_english/c01_no_var_output.txt",
+      "destination": "命题级建树样例_2026-11-26/qwen_test/batch_v3_english/c01_no_var_output.txt",
+      "action": "move",
+      "sha256": "cb8083f40e5dfe72bc40336968d7437e338422e2f83cf0c3ed58852a7674097a"
+    },
+    {
+      "source": "命题级建树样例_2026-11-26/qwen_test/batch_v3_english/c02_iff_api.json",
+      "destination": "命题级建树样例_2026-11-26/qwen_test/batch_v3_english/c02_iff_api.json",
+      "action": "move",
+      "sha256": "4bc29935dcfc0e079c4b84b72da6e16a67bba45c01564446b9a9fb62a0cd2915"
+    },
+    {
+      "source": "命题级建树样例_2026-11-26/qwen_test/batch_v3_english/c02_iff_output.txt",
+      "destination": "命题级建树样例_2026-11-26/qwen_test/batch_v3_english/c02_iff_output.txt",
+      "action": "move",
+      "sha256": "c4c5a73a45232b5bf818c5bc4f75c70f878d8aac3ad3f5d36da2b0589c7d8454"
+    },
+    {
+      "source": "命题级建树样例_2026-11-26/qwen_test/batch_v3_english/c03_forall_exists_api.json",
+      "destination": "命题级建树样例_2026-11-26/qwen_test/batch_v3_english/c03_forall_exists_api.json",
+      "action": "move",
+      "sha256": "6b62c3e21888f1dcdbde44f96b2f11947eacb4661e1e8119a15a7f023024be23"
+    },
+    {
+      "source": "命题级建树样例_2026-11-26/qwen_test/batch_v3_english/c03_forall_exists_output.txt",
+      "destination": "命题级建树样例_2026-11-26/qwen_test/batch_v3_english/c03_forall_exists_output.txt",
+      "action": "move",
+      "sha256": "ccbf68ed9e075a41bf0c79d8fd8180ae0f31f30ad3b730c95e75d9e7a5d87294"
+    },
+    {
+      "source": "命题级建树样例_2026-11-26/qwen_test/batch_v3_english/c04_negation_api.json",
+      "destination": "命题级建树样例_2026-11-26/qwen_test/batch_v3_english/c04_negation_api.json",
+      "action": "move",
+      "sha256": "18e638b1448db2e2892fddc37879008ecc2b4781abf92e32d437887169b2a1e2"
+    },
+    {
+      "source": "命题级建树样例_2026-11-26/qwen_test/batch_v3_english/c04_negation_output.txt",
+      "destination": "命题级建树样例_2026-11-26/qwen_test/batch_v3_english/c04_negation_output.txt",
+      "action": "move",
+      "sha256": "b57dd93f031d6ce78dec3429ec6f75206a241d08ef11f945947df232492ec16a"
+    },
+    {
+      "source": "命题级建树样例_2026-11-26/qwen_test/batch_v3_english/c05_unique_api.json",
+      "destination": "命题级建树样例_2026-11-26/qwen_test/batch_v3_english/c05_unique_api.json",
+      "action": "move",
+      "sha256": "f60450b54295854f68ae073a0dfa8f257f67b7428b228aaeaf25d87334e32d73"
+    },
+    {
+      "source": "命题级建树样例_2026-11-26/qwen_test/batch_v3_english/c05_unique_output.txt",
+      "destination": "命题级建树样例_2026-11-26/qwen_test/batch_v3_english/c05_unique_output.txt",
+      "action": "move",
+      "sha256": "839871d87329b947e4f26fa11c63538928f2f315253aa198d8357266bb701e3e"
+    },
+    {
+      "source": "命题级建树样例_2026-11-26/qwen_test/batch_v3_english/c06_functions_api.json",
+      "destination": "命题级建树样例_2026-11-26/qwen_test/batch_v3_english/c06_functions_api.json",
+      "action": "move",
+      "sha256": "359d6b0ea8e24ee36e909fcea3c7c9c27ff5e1104d5e3810140d764d334cebbe"
+    },
+    {
+      "source": "命题级建树样例_2026-11-26/qwen_test/batch_v3_english/c06_functions_output.txt",
+      "destination": "命题级建树样例_2026-11-26/qwen_test/batch_v3_english/c06_functions_output.txt",
+      "action": "move",
+      "sha256": "5e965dfa5cc5af40a77f7254d446a8a113c93af91626485029f0e53392c1873d"
+    },
+    {
+      "source": "命题级建树样例_2026-11-26/qwen_test/batch_v3_english/c07_relation_let_api.json",
+      "destination": "命题级建树样例_2026-11-26/qwen_test/batch_v3_english/c07_relation_let_api.json",
+      "action": "move",
+      "sha256": "f88f2fc5dfd9decc43407360c448091fabb4d1001fd8152f7f793592fa99b3f9"
+    },
+    {
+      "source": "命题级建树样例_2026-11-26/qwen_test/batch_v3_english/c07_relation_let_output.txt",
+      "destination": "命题级建树样例_2026-11-26/qwen_test/batch_v3_english/c07_relation_let_output.txt",
+      "action": "move",
+      "sha256": "b9786fd86e68b69faf50aabf110d5638ebd5abcb8b1d48d3a864cfde55cc0b2b"
+    },
+    {
+      "source": "命题级建树样例_2026-11-26/qwen_test/batch_v3_english/c08_complex_operator_api.json",
+      "destination": "命题级建树样例_2026-11-26/qwen_test/batch_v3_english/c08_complex_operator_api.json",
+      "action": "move",
+      "sha256": "8c4d0145c91e9c3908a87525cb72a569f7d6e50c6108f1ac38ba8179d23e715f"
+    },
+    {
+      "source": "命题级建树样例_2026-11-26/qwen_test/batch_v3_english/c08_complex_operator_output.txt",
+      "destination": "命题级建树样例_2026-11-26/qwen_test/batch_v3_english/c08_complex_operator_output.txt",
+      "action": "move",
+      "sha256": "03970d54c5bfa2132a2f2fb8f9a8f3f4d3183541bd239620aefe6e1f95affcd3"
+    },
+    {
+      "source": "命题级建树样例_2026-11-26/qwen_test/batch_v3_english/测试报告.md",
+      "destination": "命题级建树样例_2026-11-26/qwen_test/batch_v3_english/测试报告.md",
+      "action": "move",
+      "sha256": "5070c9b430389fb5a6143c44b754f7010e03d3eec404ccc4566ab8115fb15577"
+    },
+    {
+      "source": "命题级建树样例_2026-11-26/规则历史/v0.5/初步建树规则.md",
+      "destination": "命题级建树样例_2026-11-26/规则历史/v0.5/初步建树规则.md",
+      "action": "move",
+      "sha256": "bf42f47f11e518af8ce0f41c38d0a51c93be26e631943bec5461624a7a5a1e6d"
+    },
+    {
+      "source": "命题级建树样例_2026-11-26/规则历史/v0.5/建树规则_使用参考.md",
+      "destination": "命题级建树样例_2026-11-26/规则历史/v0.5/建树规则_使用参考.md",
+      "action": "move",
+      "sha256": "9ef34b2503e7b504a5791492320dd17d34ae9744c2de8c5d8d641affd928e74a"
+    },
+    {
+      "source": "命题级建树样例_2026-11-26/规则历史/v0.6/初步建树规则.md",
+      "destination": "命题级建树样例_2026-11-26/规则历史/v0.6/初步建树规则.md",
+      "action": "move",
+      "sha256": "daa8a6a8b0f7c73a39e7d8b40bcbf729fe770ef518582a66682573432a8aba4d"
+    },
+    {
+      "source": "命题级建树样例_2026-11-26/规则历史/v0.6/建树规则_使用参考.md",
+      "destination": "命题级建树样例_2026-11-26/规则历史/v0.6/建树规则_使用参考.md",
+      "action": "move",
+      "sha256": "b066f40cc098ca70a89b319b3cec67d5c25992a0ec2cd889f18964c61b70d781"
+    },
+    {
+      "source": "命题级建树样例_2026-11-26/规则历史/v0.7/初步建树规则.md",
+      "destination": "命题级建树样例_2026-11-26/规则历史/v0.7/初步建树规则.md",
+      "action": "move",
+      "sha256": "bd307cd32c32d4cddf52c7f5207bf22d21e4160acfbcc7efc241b960b9f6416c"
+    },
+    {
+      "source": "命题级建树样例_2026-11-26/规则历史/v0.7.1/初步建树规则.md",
+      "destination": "命题级建树样例_2026-11-26/规则历史/v0.7.1/初步建树规则.md",
+      "action": "move",
+      "sha256": "b30c188d078650ff1457f9aafbed5b1ff747fbbcae4ea689a8cdd2cad3d6fa06"
+    },
+    {
+      "source": "命题级建树样例_2026-11-26/规则历史/v0.7.1/建树规则_使用参考.md",
+      "destination": "命题级建树样例_2026-11-26/规则历史/v0.7.1/建树规则_使用参考.md",
+      "action": "move",
+      "sha256": "4d0227fb14837bd2d90bf02a362b8732cc5b4e402d2b0a37f4267d858234d534"
+    },
+    {
+      "source": "建树一致性测试_2026-12-06/agent_task.txt",
+      "destination": "建树一致性测试_2026-12-06/agent_task.txt",
+      "action": "move",
+      "sha256": "c84d38d7f52d721a5bd2f2107979118dcaae3c4999636b3c4f39ddda1a8987b0"
+    },
+    {
+      "source": "建树一致性测试_2026-12-06/compare.py",
+      "destination": "建树一致性测试_2026-12-06/compare.py",
+      "action": "move",
+      "sha256": "69afc0917f55f035d2d14c63bcf972e2485afe698eeb24d3221c415c2eb81806"
+    },
+    {
+      "source": "建树一致性测试_2026-12-06/comparison.json",
+      "destination": "建树一致性测试_2026-12-06/comparison.json",
+      "action": "move",
+      "sha256": "de9a41ddcc6d0573585c7b3870fd07502a89c84754faefc3cbd3b909d604060e"
+    },
+    {
+      "source": "建树一致性测试_2026-12-06/manifest.json",
+      "destination": "建树一致性测试_2026-12-06/manifest.json",
+      "action": "move",
+      "sha256": "56db71d5a88a298e1960b5c20de00096945ee6552043e1372bf7b52bfc99cbba"
+    },
+    {
+      "source": "建树一致性测试_2026-12-06/structure_a.json",
+      "destination": "建树一致性测试_2026-12-06/structure_a.json",
+      "action": "move",
+      "sha256": "143fbf6ed123060bad24d5eab92c50b3315de115e5dcf2c64c387c8930ef2487"
+    },
+    {
+      "source": "建树一致性测试_2026-12-06/structure_b.json",
+      "destination": "建树一致性测试_2026-12-06/structure_b.json",
+      "action": "move",
+      "sha256": "d7f4e72e756ecc8e7eda1ae577394b6db606c9db0b694657e7bdceba03c7b2b0"
+    },
+    {
+      "source": "建树一致性测试_2026-12-06/测试报告.md",
+      "destination": "建树一致性测试_2026-12-06/测试报告.md",
+      "action": "move",
+      "sha256": "2fbf6df4c22c248b1f101fe6eba628c1e88142f86dcb83ad9e963329580d2393"
+    },
+    {
+      "source": "建树一致性测试_2026-12-06/agent_a/cases.json",
+      "destination": "建树一致性测试_2026-12-06/agent_a/cases.json",
+      "action": "move",
+      "sha256": "520133c628ae8beb20e6cd4ef2d9d4481646318e442d685671b65c4d36e14ef0"
+    },
+    {
+      "source": "建树一致性测试_2026-12-06/agent_a/notes.md",
+      "destination": "建树一致性测试_2026-12-06/agent_a/notes.md",
+      "action": "move",
+      "sha256": "6eba49d893dd1cd1dde0899c95809accbcb40271fe09b06ab63b5eb01a9c675e"
+    },
+    {
+      "source": "建树一致性测试_2026-12-06/agent_a/outputs.json",
+      "destination": "建树一致性测试_2026-12-06/agent_a/outputs.json",
+      "action": "move",
+      "sha256": "8df6cc77ff28be246caa7a36a54b863796e87c3c1592163d3db5c6de2470309d"
+    },
+    {
+      "source": "建树一致性测试_2026-12-06/agent_a/rules.md",
+      "destination": "建树一致性测试_2026-12-06/agent_a/rules.md",
+      "action": "move",
+      "sha256": "bf42f47f11e518af8ce0f41c38d0a51c93be26e631943bec5461624a7a5a1e6d"
+    },
+    {
+      "source": "建树一致性测试_2026-12-06/agent_a/_check/check.py",
+      "destination": "建树一致性测试_2026-12-06/agent_a/_check/check.py",
+      "action": "move",
+      "sha256": "afbae37789c9e14d8bc8084bc71bbd643864b92943b3d81aaa2c7a9ef479dc87"
+    },
+    {
+      "source": "建树一致性测试_2026-12-06/agent_b/cases.json",
+      "destination": "建树一致性测试_2026-12-06/agent_b/cases.json",
+      "action": "move",
+      "sha256": "520133c628ae8beb20e6cd4ef2d9d4481646318e442d685671b65c4d36e14ef0"
+    },
+    {
+      "source": "建树一致性测试_2026-12-06/agent_b/notes.md",
+      "destination": "建树一致性测试_2026-12-06/agent_b/notes.md",
+      "action": "move",
+      "sha256": "0bed852aa68fd82760c26921b8cc2afd1962b7f03479d1ef9f9f06e14e344245"
+    },
+    {
+      "source": "建树一致性测试_2026-12-06/agent_b/outputs.json",
+      "destination": "建树一致性测试_2026-12-06/agent_b/outputs.json",
+      "action": "move",
+      "sha256": "5a372bd8b08be0db2a10126623be20624c7f0c61cf5a445ed16e21cdbacf508a"
+    },
+    {
+      "source": "建树一致性测试_2026-12-06/agent_b/rules.md",
+      "destination": "建树一致性测试_2026-12-06/agent_b/rules.md",
+      "action": "move",
+      "sha256": "bf42f47f11e518af8ce0f41c38d0a51c93be26e631943bec5461624a7a5a1e6d"
+    },
+    {
+      "source": "逻辑块规则试用_2026-12-07/manifest.json",
+      "destination": "逻辑块规则试用_2026-12-07/manifest.json",
+      "action": "move",
+      "sha256": "70b12b5724d5ead841e23963de80b0ac44900bd255b8a46f15d3607f2d0c3ea3"
+    },
+    {
+      "source": "逻辑块规则试用_2026-12-07/materialize.py",
+      "destination": "逻辑块规则试用_2026-12-07/materialize.py",
+      "action": "move",
+      "sha256": "239f1cf86baa4fe8eb6e60cfc1bb1a1ba1c39ff02545abe1a1df5487eefb7e2b"
+    },
+    {
+      "source": "逻辑块规则试用_2026-12-07/outputs.json",
+      "destination": "逻辑块规则试用_2026-12-07/outputs.json",
+      "action": "move",
+      "sha256": "b6498f9e143cc4e31b72d719ad7d6929d1422ae01f8b9296d045226ecb01518b"
+    },
+    {
+      "source": "逻辑块规则试用_2026-12-07/rules_v0.7.1.md",
+      "destination": "逻辑块规则试用_2026-12-07/rules_v0.7.1.md",
+      "action": "move",
+      "sha256": "b30c188d078650ff1457f9aafbed5b1ff747fbbcae4ea689a8cdd2cad3d6fa06"
+    },
+    {
+      "source": "逻辑块规则试用_2026-12-07/source.jsonl",
+      "destination": "逻辑块规则试用_2026-12-07/source.jsonl",
+      "action": "move",
+      "sha256": "e18875daf4ae8fd51e0725542074cdd63ec4fe15f3187727c0af4b6895580b2e"
+    },
+    {
+      "source": "逻辑块规则试用_2026-12-07/validate.py",
+      "destination": "逻辑块规则试用_2026-12-07/validate.py",
+      "action": "move",
+      "sha256": "d903965c916e288af90e654d654292d927299035cb5d6cc2c357466ad4802360"
+    },
+    {
+      "source": "逻辑块规则试用_2026-12-07/validation.json",
+      "destination": "逻辑块规则试用_2026-12-07/validation.json",
+      "action": "move",
+      "sha256": "61bf33106f1d45c26f06d2ade0143b857d6512486808f6f455977403dc78edf4"
+    },
+    {
+      "source": "逻辑块规则试用_2026-12-07/试用总结与规则修改建议.md",
+      "destination": "逻辑块规则试用_2026-12-07/试用总结与规则修改建议.md",
+      "action": "move",
+      "sha256": "836c327798d886b8a340907c7a624aa75af47b08a6b1aca0ab4a560d6940400f"
+    },
+    {
+      "source": "逻辑块规则试用_2026-12-07/逐条试切.md",
+      "destination": "逻辑块规则试用_2026-12-07/逐条试切.md",
+      "action": "move",
+      "sha256": "35f4c32d5a17caa888d7afabc3ec0e7033c23b08bd56b34828da4db7c55949be"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/inspect_readiness.py",
+      "destination": "逻辑建树评估_2026-11-26/inspect_readiness.py",
+      "action": "move",
+      "sha256": "73dc120592d6a1e893bcdffba03358810cb06f907798ee65024268101e8964ab"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/results.json",
+      "destination": "逻辑建树评估_2026-11-26/results.json",
+      "action": "move",
+      "sha256": "2ccf55010886a9dfd69aeaf27ad354b7437f763a3a14d5ddc44348688cd8c338"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/当前模块与逻辑标注树衔接评估.md",
+      "destination": "逻辑建树评估_2026-11-26/当前模块与逻辑标注树衔接评估.md",
+      "action": "move",
+      "sha256": "ed3cdbf1c6599be7e0fff593bcee45384a6ee89c122a644a7a02568702ac0516"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/cases/cross_sentence/input.tex",
+      "destination": "逻辑建树评估_2026-11-26/cases/cross_sentence/input.tex",
+      "action": "move",
+      "sha256": "ee686546eccac3253c3c65d6f2850470b55536730e6c5ef871179187f68a8f64"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/cases/cross_sentence/out/construction_questions.json",
+      "destination": "逻辑建树评估_2026-11-26/cases/cross_sentence/out/construction_questions.json",
+      "action": "move",
+      "sha256": "d4f5ee402c185802bd3abc6212faac307e269743dec796a6467e275e205f1c32"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/cases/cross_sentence/out/content_blocks.json",
+      "destination": "逻辑建树评估_2026-11-26/cases/cross_sentence/out/content_blocks.json",
+      "action": "move",
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/cases/cross_sentence/out/execution.json",
+      "destination": "逻辑建树评估_2026-11-26/cases/cross_sentence/out/execution.json",
+      "action": "move",
+      "sha256": "765f2b700c0bec2b82da572bf3a8c98c507bd9b9490e0ca35ab064aceb8dac20"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/cases/cross_sentence/out/formulas.json",
+      "destination": "逻辑建树评估_2026-11-26/cases/cross_sentence/out/formulas.json",
+      "action": "move",
+      "sha256": "612261b93971bae51b158a9647cda2872f10e041d03e1e92410eddd4db594a0f"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/cases/cross_sentence/out/formula_diagnostics.json",
+      "destination": "逻辑建树评估_2026-11-26/cases/cross_sentence/out/formula_diagnostics.json",
+      "action": "move",
+      "sha256": "4e25d51b96594c690de9387e9e502c4cdc7b8fb35f87bfb8f3af7b0c82228624"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/cases/cross_sentence/out/issues.json",
+      "destination": "逻辑建树评估_2026-11-26/cases/cross_sentence/out/issues.json",
+      "action": "move",
+      "sha256": "c32eace8f2b449e306588e1fc1dc61d892bcd980f154993438180e9664bbc223"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/cases/cross_sentence/out/issues_latex2nl.json",
+      "destination": "逻辑建树评估_2026-11-26/cases/cross_sentence/out/issues_latex2nl.json",
+      "action": "move",
+      "sha256": "a3aaac8a6a0d435c300ebf0224c815c214607db9063b8903f1ce98c3f2112df5"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/cases/cross_sentence/out/issues_normalize.json",
+      "destination": "逻辑建树评估_2026-11-26/cases/cross_sentence/out/issues_normalize.json",
+      "action": "move",
+      "sha256": "a3aaac8a6a0d435c300ebf0224c815c214607db9063b8903f1ce98c3f2112df5"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/cases/cross_sentence/out/normalize-stats.json",
+      "destination": "逻辑建树评估_2026-11-26/cases/cross_sentence/out/normalize-stats.json",
+      "action": "move",
+      "sha256": "e9086047bd27fb5c93e6f9d37e1d7498af4646856f71e353c6e951bb0bfb38a5"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/cases/cross_sentence/out/normalized.tex",
+      "destination": "逻辑建树评估_2026-11-26/cases/cross_sentence/out/normalized.tex",
+      "action": "move",
+      "sha256": "b9543943fd02b4d3b7c079eebc3083e1fdca76deb5fe2da2b85651cd0e95003a"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/cases/cross_sentence/out/output_checks.txt",
+      "destination": "逻辑建树评估_2026-11-26/cases/cross_sentence/out/output_checks.txt",
+      "action": "move",
+      "sha256": "c97762adadbb6f0ceb726ba6edc9e515081e5f61c25e5c80ae0ac147e99cdfcc"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/cases/cross_sentence/out/paper_lexicon.json",
+      "destination": "逻辑建树评估_2026-11-26/cases/cross_sentence/out/paper_lexicon.json",
+      "action": "move",
+      "sha256": "efa89b4fe674aac99ba1c2bc311e095e4ed8264a6de04cec02b3d7d91bc030be"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/cases/cross_sentence/out/roles.json",
+      "destination": "逻辑建树评估_2026-11-26/cases/cross_sentence/out/roles.json",
+      "action": "move",
+      "sha256": "816350f97cc2e69bc7e5d35f78931c59c3a6838f4726bffd8064fc39689f0a8c"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/cases/cross_sentence/out/role_questions.json",
+      "destination": "逻辑建树评估_2026-11-26/cases/cross_sentence/out/role_questions.json",
+      "action": "move",
+      "sha256": "a0d1c918052e64fee20a36cb2e1db5fe6f22e5f1993139907b4d2d83ddc954a9"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/cases/cross_sentence/out/role_todo.json",
+      "destination": "逻辑建树评估_2026-11-26/cases/cross_sentence/out/role_todo.json",
+      "action": "move",
+      "sha256": "a0d1c918052e64fee20a36cb2e1db5fe6f22e5f1993139907b4d2d83ddc954a9"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/cases/cross_sentence/out/rule_reviews.json",
+      "destination": "逻辑建树评估_2026-11-26/cases/cross_sentence/out/rule_reviews.json",
+      "action": "move",
+      "sha256": "8b04685f9aa082fb693dc2c04bb566ad81a117be365d4e4e4d2f2c10f19a6a05"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/cases/cross_sentence/out/sentences.jsonl",
+      "destination": "逻辑建树评估_2026-11-26/cases/cross_sentence/out/sentences.jsonl",
+      "action": "move",
+      "sha256": "51a3caaeea276b667afba8544fe2bbc3130da7a1cb054ac9dacbe2b8ddfbce38"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/cases/cross_sentence/out/sentences.tok.txt",
+      "destination": "逻辑建树评估_2026-11-26/cases/cross_sentence/out/sentences.tok.txt",
+      "action": "move",
+      "sha256": "2810b1471f6967bc3513d5e8c522fb1e34901866b90b25cef1fe8f9bde6fb47c"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/cases/cross_sentence/out/sentences.txt",
+      "destination": "逻辑建树评估_2026-11-26/cases/cross_sentence/out/sentences.txt",
+      "action": "move",
+      "sha256": "a158d9cb79fafa1fb18f2d368d07f6210fe434a997e151775872c4cd78a3d1a7"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/cases/cross_sentence/out/source_evidence.json",
+      "destination": "逻辑建树评估_2026-11-26/cases/cross_sentence/out/source_evidence.json",
+      "action": "move",
+      "sha256": "8dc4a1d48648830e59de5e37ba1f45e0c47cf414fa5dd097fba3a460772ab90e"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/cases/cross_sentence/out/split_status.json",
+      "destination": "逻辑建树评估_2026-11-26/cases/cross_sentence/out/split_status.json",
+      "action": "move",
+      "sha256": "96ca6f8f797170387079e130e3391c3eb207add89a8280ae3344c8e84e24d60f"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/cases/cross_sentence/out/unresolved.log",
+      "destination": "逻辑建树评估_2026-11-26/cases/cross_sentence/out/unresolved.log",
+      "action": "move",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/cases/footnote_assumption/input.tex",
+      "destination": "逻辑建树评估_2026-11-26/cases/footnote_assumption/input.tex",
+      "action": "move",
+      "sha256": "bc7e4c35fdff179d81cf342c49b8cb79b7651ffecfb0d53b9b1d5b2d2aecdd7f"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/cases/footnote_assumption/out/construction_questions.json",
+      "destination": "逻辑建树评估_2026-11-26/cases/footnote_assumption/out/construction_questions.json",
+      "action": "move",
+      "sha256": "6d3c79fd6317ff816fed395d49e220945253a06ad7db16816da84fa1094338e9"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/cases/footnote_assumption/out/content_blocks.json",
+      "destination": "逻辑建树评估_2026-11-26/cases/footnote_assumption/out/content_blocks.json",
+      "action": "move",
+      "sha256": "8c11d42e6ced7cdb18bce814b516bdfb47a554e40e3a0e46e924addfd3e4e942"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/cases/footnote_assumption/out/execution.json",
+      "destination": "逻辑建树评估_2026-11-26/cases/footnote_assumption/out/execution.json",
+      "action": "move",
+      "sha256": "68fcc96a166a3df587783da16ab26b33af9fafc8f58d114430fd7301d215fc39"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/cases/footnote_assumption/out/formulas.json",
+      "destination": "逻辑建树评估_2026-11-26/cases/footnote_assumption/out/formulas.json",
+      "action": "move",
+      "sha256": "e7378398d213fb71008b783777150a6aae8d8cbe38577acf68c672f16d164ff7"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/cases/footnote_assumption/out/formula_diagnostics.json",
+      "destination": "逻辑建树评估_2026-11-26/cases/footnote_assumption/out/formula_diagnostics.json",
+      "action": "move",
+      "sha256": "4e25d51b96594c690de9387e9e502c4cdc7b8fb35f87bfb8f3af7b0c82228624"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/cases/footnote_assumption/out/issues.json",
+      "destination": "逻辑建树评估_2026-11-26/cases/footnote_assumption/out/issues.json",
+      "action": "move",
+      "sha256": "c32eace8f2b449e306588e1fc1dc61d892bcd980f154993438180e9664bbc223"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/cases/footnote_assumption/out/issues_latex2nl.json",
+      "destination": "逻辑建树评估_2026-11-26/cases/footnote_assumption/out/issues_latex2nl.json",
+      "action": "move",
+      "sha256": "a3aaac8a6a0d435c300ebf0224c815c214607db9063b8903f1ce98c3f2112df5"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/cases/footnote_assumption/out/issues_normalize.json",
+      "destination": "逻辑建树评估_2026-11-26/cases/footnote_assumption/out/issues_normalize.json",
+      "action": "move",
+      "sha256": "a3aaac8a6a0d435c300ebf0224c815c214607db9063b8903f1ce98c3f2112df5"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/cases/footnote_assumption/out/normalize-stats.json",
+      "destination": "逻辑建树评估_2026-11-26/cases/footnote_assumption/out/normalize-stats.json",
+      "action": "move",
+      "sha256": "f6469dcd2097b7ae58e0674f3e26995bbfcd0335d15638e35e3fd673fcbb0675"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/cases/footnote_assumption/out/normalized.tex",
+      "destination": "逻辑建树评估_2026-11-26/cases/footnote_assumption/out/normalized.tex",
+      "action": "move",
+      "sha256": "7e2166c0995b92ca24776fe477105c29ee805ae36d810beabd0e8eb90171151d"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/cases/footnote_assumption/out/output_checks.txt",
+      "destination": "逻辑建树评估_2026-11-26/cases/footnote_assumption/out/output_checks.txt",
+      "action": "move",
+      "sha256": "57b9ad4cdd537f287952e04de29473967a0937ca098edff861277df155cf1c29"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/cases/footnote_assumption/out/paper_lexicon.json",
+      "destination": "逻辑建树评估_2026-11-26/cases/footnote_assumption/out/paper_lexicon.json",
+      "action": "move",
+      "sha256": "7bf5f125ac0cd16c3565153f9f3499754a35e64d2610e42d792d001eff941408"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/cases/footnote_assumption/out/roles.json",
+      "destination": "逻辑建树评估_2026-11-26/cases/footnote_assumption/out/roles.json",
+      "action": "move",
+      "sha256": "e35c1d8825f6fb682f7fe1edb745ea66723df5950a0fb5b8c34297b6de34e722"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/cases/footnote_assumption/out/role_questions.json",
+      "destination": "逻辑建树评估_2026-11-26/cases/footnote_assumption/out/role_questions.json",
+      "action": "move",
+      "sha256": "04f52744bb87b7db0b910340ff505bafc5055db158cc7e16eca5594ab57882c1"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/cases/footnote_assumption/out/role_todo.json",
+      "destination": "逻辑建树评估_2026-11-26/cases/footnote_assumption/out/role_todo.json",
+      "action": "move",
+      "sha256": "04f52744bb87b7db0b910340ff505bafc5055db158cc7e16eca5594ab57882c1"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/cases/footnote_assumption/out/rule_reviews.json",
+      "destination": "逻辑建树评估_2026-11-26/cases/footnote_assumption/out/rule_reviews.json",
+      "action": "move",
+      "sha256": "8b04685f9aa082fb693dc2c04bb566ad81a117be365d4e4e4d2f2c10f19a6a05"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/cases/footnote_assumption/out/sentences.jsonl",
+      "destination": "逻辑建树评估_2026-11-26/cases/footnote_assumption/out/sentences.jsonl",
+      "action": "move",
+      "sha256": "2b9251614b3b859fac261b99179dcb846855950640a1413316a1bea8f945fd49"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/cases/footnote_assumption/out/sentences.tok.txt",
+      "destination": "逻辑建树评估_2026-11-26/cases/footnote_assumption/out/sentences.tok.txt",
+      "action": "move",
+      "sha256": "98867f07a6ce4a81ba666e36f04751ca8f561b2e8fb1ad6e90a6d79244147a99"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/cases/footnote_assumption/out/sentences.txt",
+      "destination": "逻辑建树评估_2026-11-26/cases/footnote_assumption/out/sentences.txt",
+      "action": "move",
+      "sha256": "ecb5cc882402d756654c0ea317cb47fcf3391584c7f92262b1e47973c2228b55"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/cases/footnote_assumption/out/source_evidence.json",
+      "destination": "逻辑建树评估_2026-11-26/cases/footnote_assumption/out/source_evidence.json",
+      "action": "move",
+      "sha256": "aa57bf3d3803684a6e57048f1540c71e058a50b8bb94a7d4bec1d13f0b0a6f4f"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/cases/footnote_assumption/out/split_status.json",
+      "destination": "逻辑建树评估_2026-11-26/cases/footnote_assumption/out/split_status.json",
+      "action": "move",
+      "sha256": "5cf468018e60b8181513c227a7da8c50b17ac17f01fa1be3094f89edccbd1c4e"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/cases/footnote_assumption/out/unresolved.log",
+      "destination": "逻辑建树评估_2026-11-26/cases/footnote_assumption/out/unresolved.log",
+      "action": "move",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/cases/quantifier_each_exists/input.tex",
+      "destination": "逻辑建树评估_2026-11-26/cases/quantifier_each_exists/input.tex",
+      "action": "move",
+      "sha256": "98908153f781f526ff15cdf79ebc47f336fc3d6eeb176ae65fbda189931f840e"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/cases/quantifier_each_exists/out/construction_questions.json",
+      "destination": "逻辑建树评估_2026-11-26/cases/quantifier_each_exists/out/construction_questions.json",
+      "action": "move",
+      "sha256": "ad2c63d7f389affee7a124b3252e9b9ce7f0de25f068ceaaf3eff104cffe018b"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/cases/quantifier_each_exists/out/content_blocks.json",
+      "destination": "逻辑建树评估_2026-11-26/cases/quantifier_each_exists/out/content_blocks.json",
+      "action": "move",
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/cases/quantifier_each_exists/out/execution.json",
+      "destination": "逻辑建树评估_2026-11-26/cases/quantifier_each_exists/out/execution.json",
+      "action": "move",
+      "sha256": "56425476521f470d037336a827f620b44e295cbe0a093de646e87b95d0812bab"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/cases/quantifier_each_exists/out/formulas.json",
+      "destination": "逻辑建树评估_2026-11-26/cases/quantifier_each_exists/out/formulas.json",
+      "action": "move",
+      "sha256": "334342c481fb44fedf8a441d276f29e29be3ff17fb090a69d23f5f18138b6894"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/cases/quantifier_each_exists/out/formula_diagnostics.json",
+      "destination": "逻辑建树评估_2026-11-26/cases/quantifier_each_exists/out/formula_diagnostics.json",
+      "action": "move",
+      "sha256": "4e25d51b96594c690de9387e9e502c4cdc7b8fb35f87bfb8f3af7b0c82228624"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/cases/quantifier_each_exists/out/issues.json",
+      "destination": "逻辑建树评估_2026-11-26/cases/quantifier_each_exists/out/issues.json",
+      "action": "move",
+      "sha256": "c32eace8f2b449e306588e1fc1dc61d892bcd980f154993438180e9664bbc223"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/cases/quantifier_each_exists/out/issues_latex2nl.json",
+      "destination": "逻辑建树评估_2026-11-26/cases/quantifier_each_exists/out/issues_latex2nl.json",
+      "action": "move",
+      "sha256": "a3aaac8a6a0d435c300ebf0224c815c214607db9063b8903f1ce98c3f2112df5"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/cases/quantifier_each_exists/out/issues_normalize.json",
+      "destination": "逻辑建树评估_2026-11-26/cases/quantifier_each_exists/out/issues_normalize.json",
+      "action": "move",
+      "sha256": "a3aaac8a6a0d435c300ebf0224c815c214607db9063b8903f1ce98c3f2112df5"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/cases/quantifier_each_exists/out/normalize-stats.json",
+      "destination": "逻辑建树评估_2026-11-26/cases/quantifier_each_exists/out/normalize-stats.json",
+      "action": "move",
+      "sha256": "f3ad34e23e80d163880a92eb30e5b04c0fcc0aa042abcb1233468b7e790a3d22"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/cases/quantifier_each_exists/out/normalized.tex",
+      "destination": "逻辑建树评估_2026-11-26/cases/quantifier_each_exists/out/normalized.tex",
+      "action": "move",
+      "sha256": "7afd41286f6f21fa7642cf87cc4cf2d304c68991011b9f00ce895d554d8de5c7"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/cases/quantifier_each_exists/out/output_checks.txt",
+      "destination": "逻辑建树评估_2026-11-26/cases/quantifier_each_exists/out/output_checks.txt",
+      "action": "move",
+      "sha256": "dc406ba0b91cb074c91dd3c4f0b06b4c5a346fa0bdf1cb3f899a46714fce732c"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/cases/quantifier_each_exists/out/paper_lexicon.json",
+      "destination": "逻辑建树评估_2026-11-26/cases/quantifier_each_exists/out/paper_lexicon.json",
+      "action": "move",
+      "sha256": "844d86085b536c75506aa6f428a81c7e72ac17feed6c870984db68df188bf25d"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/cases/quantifier_each_exists/out/roles.json",
+      "destination": "逻辑建树评估_2026-11-26/cases/quantifier_each_exists/out/roles.json",
+      "action": "move",
+      "sha256": "88571f4e54f3172d97f0bd92595715d4c7ac9229fbe8cc9175b955911f03ca58"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/cases/quantifier_each_exists/out/rule_reviews.json",
+      "destination": "逻辑建树评估_2026-11-26/cases/quantifier_each_exists/out/rule_reviews.json",
+      "action": "move",
+      "sha256": "8b04685f9aa082fb693dc2c04bb566ad81a117be365d4e4e4d2f2c10f19a6a05"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/cases/quantifier_each_exists/out/sentences.jsonl",
+      "destination": "逻辑建树评估_2026-11-26/cases/quantifier_each_exists/out/sentences.jsonl",
+      "action": "move",
+      "sha256": "899a0a9d8e0a0f5dc5b3628d42f659d6e72ecc81f7d210dcb3678253c69e31d2"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/cases/quantifier_each_exists/out/sentences.tok.txt",
+      "destination": "逻辑建树评估_2026-11-26/cases/quantifier_each_exists/out/sentences.tok.txt",
+      "action": "move",
+      "sha256": "37377587707b264e00ba4bbe0b2b42063eed2c635696f0dc3ccc5315297287bc"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/cases/quantifier_each_exists/out/sentences.txt",
+      "destination": "逻辑建树评估_2026-11-26/cases/quantifier_each_exists/out/sentences.txt",
+      "action": "move",
+      "sha256": "6564e306386f25b7c60e72d8ca06ffaf1c480a995004ef7348189e8ab5db6e5a"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/cases/quantifier_each_exists/out/source_evidence.json",
+      "destination": "逻辑建树评估_2026-11-26/cases/quantifier_each_exists/out/source_evidence.json",
+      "action": "move",
+      "sha256": "b3c80fbe82ae7b63ae06a86f959f9a4401f2b480be68aa673061c98fc820432c"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/cases/quantifier_each_exists/out/split_status.json",
+      "destination": "逻辑建树评估_2026-11-26/cases/quantifier_each_exists/out/split_status.json",
+      "action": "move",
+      "sha256": "abf67794c6f9973f38c44afb75ae00812cd34262b561dd902da1c6c9e57ca2a5"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/cases/quantifier_each_exists/out/unresolved.log",
+      "destination": "逻辑建树评估_2026-11-26/cases/quantifier_each_exists/out/unresolved.log",
+      "action": "move",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/cases/quantifier_exists_each/input.tex",
+      "destination": "逻辑建树评估_2026-11-26/cases/quantifier_exists_each/input.tex",
+      "action": "move",
+      "sha256": "343d1aa875e976ee2d11a1a99883d68d53ca2e28d87e001b3c34787bd3cdea54"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/cases/quantifier_exists_each/out/construction_questions.json",
+      "destination": "逻辑建树评估_2026-11-26/cases/quantifier_exists_each/out/construction_questions.json",
+      "action": "move",
+      "sha256": "88d95bfcb565e04f662145aa7671cde5ee4fbea7515658aa42dba4f9b3ac2bb1"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/cases/quantifier_exists_each/out/content_blocks.json",
+      "destination": "逻辑建树评估_2026-11-26/cases/quantifier_exists_each/out/content_blocks.json",
+      "action": "move",
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/cases/quantifier_exists_each/out/execution.json",
+      "destination": "逻辑建树评估_2026-11-26/cases/quantifier_exists_each/out/execution.json",
+      "action": "move",
+      "sha256": "557966140f110a7efafbb39c89962629920b3e4737d5cf0c466a9728f2d095c0"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/cases/quantifier_exists_each/out/formulas.json",
+      "destination": "逻辑建树评估_2026-11-26/cases/quantifier_exists_each/out/formulas.json",
+      "action": "move",
+      "sha256": "5c937aebe790940d903eb422918f4f070d4cec71c8d6d350cbbe247f5c1fa2a5"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/cases/quantifier_exists_each/out/formula_diagnostics.json",
+      "destination": "逻辑建树评估_2026-11-26/cases/quantifier_exists_each/out/formula_diagnostics.json",
+      "action": "move",
+      "sha256": "4e25d51b96594c690de9387e9e502c4cdc7b8fb35f87bfb8f3af7b0c82228624"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/cases/quantifier_exists_each/out/issues.json",
+      "destination": "逻辑建树评估_2026-11-26/cases/quantifier_exists_each/out/issues.json",
+      "action": "move",
+      "sha256": "c32eace8f2b449e306588e1fc1dc61d892bcd980f154993438180e9664bbc223"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/cases/quantifier_exists_each/out/issues_latex2nl.json",
+      "destination": "逻辑建树评估_2026-11-26/cases/quantifier_exists_each/out/issues_latex2nl.json",
+      "action": "move",
+      "sha256": "a3aaac8a6a0d435c300ebf0224c815c214607db9063b8903f1ce98c3f2112df5"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/cases/quantifier_exists_each/out/issues_normalize.json",
+      "destination": "逻辑建树评估_2026-11-26/cases/quantifier_exists_each/out/issues_normalize.json",
+      "action": "move",
+      "sha256": "a3aaac8a6a0d435c300ebf0224c815c214607db9063b8903f1ce98c3f2112df5"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/cases/quantifier_exists_each/out/normalize-stats.json",
+      "destination": "逻辑建树评估_2026-11-26/cases/quantifier_exists_each/out/normalize-stats.json",
+      "action": "move",
+      "sha256": "124267588b0b76a22d1746757dc21633b80453c652981ba7f7027ae7746fee24"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/cases/quantifier_exists_each/out/normalized.tex",
+      "destination": "逻辑建树评估_2026-11-26/cases/quantifier_exists_each/out/normalized.tex",
+      "action": "move",
+      "sha256": "c992650a798af217f333e6e5da6547be9f3cd0a78ef81d1a246efa951e91cdb8"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/cases/quantifier_exists_each/out/output_checks.txt",
+      "destination": "逻辑建树评估_2026-11-26/cases/quantifier_exists_each/out/output_checks.txt",
+      "action": "move",
+      "sha256": "072298c591974b343af6b1b871136bf9ed27d3c4ecfb477e252688d048af09b0"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/cases/quantifier_exists_each/out/paper_lexicon.json",
+      "destination": "逻辑建树评估_2026-11-26/cases/quantifier_exists_each/out/paper_lexicon.json",
+      "action": "move",
+      "sha256": "8d6b3ddbfc20bcf43392e937a30766106f0936e8ac9861137442088eb66e3407"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/cases/quantifier_exists_each/out/roles.json",
+      "destination": "逻辑建树评估_2026-11-26/cases/quantifier_exists_each/out/roles.json",
+      "action": "move",
+      "sha256": "20f3038bef2eeb9eae713f0b7b1d987be9e84c63181c6682756debb33b80ffec"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/cases/quantifier_exists_each/out/rule_reviews.json",
+      "destination": "逻辑建树评估_2026-11-26/cases/quantifier_exists_each/out/rule_reviews.json",
+      "action": "move",
+      "sha256": "8b04685f9aa082fb693dc2c04bb566ad81a117be365d4e4e4d2f2c10f19a6a05"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/cases/quantifier_exists_each/out/sentences.jsonl",
+      "destination": "逻辑建树评估_2026-11-26/cases/quantifier_exists_each/out/sentences.jsonl",
+      "action": "move",
+      "sha256": "e6e45b6fb6fbec187428e8b2e1e5ef8a4d7836dadac96593730d0de28d4ca925"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/cases/quantifier_exists_each/out/sentences.tok.txt",
+      "destination": "逻辑建树评估_2026-11-26/cases/quantifier_exists_each/out/sentences.tok.txt",
+      "action": "move",
+      "sha256": "1924aeb74323f8ca552c1eff66d1224e0400ed2080f8fa352410671748263fb4"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/cases/quantifier_exists_each/out/sentences.txt",
+      "destination": "逻辑建树评估_2026-11-26/cases/quantifier_exists_each/out/sentences.txt",
+      "action": "move",
+      "sha256": "3193b8b3f69e20d75231d344b8ec81f85850f913c9f1626fb0935bac4b4ac14a"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/cases/quantifier_exists_each/out/source_evidence.json",
+      "destination": "逻辑建树评估_2026-11-26/cases/quantifier_exists_each/out/source_evidence.json",
+      "action": "move",
+      "sha256": "408784f6df6315db435dc8577829e548ab85cc4de42c021f1d192b13eb3eae60"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/cases/quantifier_exists_each/out/split_status.json",
+      "destination": "逻辑建树评估_2026-11-26/cases/quantifier_exists_each/out/split_status.json",
+      "action": "move",
+      "sha256": "1fca2c7b022daafcd6292b2719b7d6344ab015f395ab70724c68dc04cabe22cb"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/cases/quantifier_exists_each/out/unresolved.log",
+      "destination": "逻辑建树评估_2026-11-26/cases/quantifier_exists_each/out/unresolved.log",
+      "action": "move",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/example_checked/content_blocks.json",
+      "destination": "逻辑建树评估_2026-11-26/example_checked/content_blocks.json",
+      "action": "move",
+      "sha256": "0830a514165f6b2925529dfa8f221df038e7326b856436f7585364b39e5c5b4a"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/example_checked/content_todo.json",
+      "destination": "逻辑建树评估_2026-11-26/example_checked/content_todo.json",
+      "action": "move",
+      "sha256": "ad0e6d6a9d33c67598e665faabc52add2656701903b4bb339adb66bb376e6a51"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/example_checked/formulas.json",
+      "destination": "逻辑建树评估_2026-11-26/example_checked/formulas.json",
+      "action": "move",
+      "sha256": "d737ba42ec336c481155aeacfa6c4066107cc9d02817c009e26f958b7353f52d"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/example_checked/formula_diagnostics.json",
+      "destination": "逻辑建树评估_2026-11-26/example_checked/formula_diagnostics.json",
+      "action": "move",
+      "sha256": "bc46ba512d3010932e6282d7d62ca7a86d4b88722f0cb7dad0d04f67ef9ff906"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/example_checked/issues.json",
+      "destination": "逻辑建树评估_2026-11-26/example_checked/issues.json",
+      "action": "move",
+      "sha256": "4260dad03fc9851f594a8b0f75de6a1c4a4597edbf6b6d40810aa23df247e39c"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/example_checked/issues_latex2nl.json",
+      "destination": "逻辑建树评估_2026-11-26/example_checked/issues_latex2nl.json",
+      "action": "move",
+      "sha256": "c6f1b24932f65b1b73aeba5962a9748b8da0c87b30dcb0960aa82a99feb519ad"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/example_checked/issues_normalize.json",
+      "destination": "逻辑建树评估_2026-11-26/example_checked/issues_normalize.json",
+      "action": "move",
+      "sha256": "b59173b3c1b9853efff7a8b634b339afbf4ec4c2239d0d4670b74e5366672f0b"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/example_checked/normalize-stats.json",
+      "destination": "逻辑建树评估_2026-11-26/example_checked/normalize-stats.json",
+      "action": "move",
+      "sha256": "04c005cd3fab7e6568d03f72bc8a98e44d6c5f811ed70ce254924aa02f61a1cc"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/example_checked/normalized.tex",
+      "destination": "逻辑建树评估_2026-11-26/example_checked/normalized.tex",
+      "action": "move",
+      "sha256": "e81c0f2424ce76d833568d311cc53c2b6a126ae6ef1bac78d927397fb128b439"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/example_checked/sentences.jsonl",
+      "destination": "逻辑建树评估_2026-11-26/example_checked/sentences.jsonl",
+      "action": "move",
+      "sha256": "5fb25946d21bd444e62b0d2ddaab4c1477c6078e652b8e376779381833adbb03"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/example_checked/sentences.tok.txt",
+      "destination": "逻辑建树评估_2026-11-26/example_checked/sentences.tok.txt",
+      "action": "move",
+      "sha256": "b896efc19a4c88eb210be28cfb32d1d83c784f15315e67886d20cf4af32864ec"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/example_checked/sentences.txt",
+      "destination": "逻辑建树评估_2026-11-26/example_checked/sentences.txt",
+      "action": "move",
+      "sha256": "bf8956d840bb2aa29d584e2f92701d61efd638117bbbef47a25a366a927623d3"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/example_checked/slot_todo.json",
+      "destination": "逻辑建树评估_2026-11-26/example_checked/slot_todo.json",
+      "action": "move",
+      "sha256": "ae741b9f8a413349e24e5a2ceb14a72c217432154759f8c04f52e50be5b85194"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/example_checked/split_status.json",
+      "destination": "逻辑建树评估_2026-11-26/example_checked/split_status.json",
+      "action": "move",
+      "sha256": "6354b4a04ced236ad3a53cbf20626b4f7495a6bb8781eec582c9b6ee7ebcf2c7"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/example_checked/unresolved.log",
+      "destination": "逻辑建树评估_2026-11-26/example_checked/unresolved.log",
+      "action": "move",
+      "sha256": "c846023918924be03869f50ab06f049b732b87dff6b476e3c87a91d69d1f876d"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/example_replayed/content_blocks.json",
+      "destination": "逻辑建树评估_2026-11-26/example_replayed/content_blocks.json",
+      "action": "move",
+      "sha256": "4796f928f39f9b5ca304f5ba668a422b0ccf78782bf634e20bb85db7625b7155"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/example_replayed/content_todo.json",
+      "destination": "逻辑建树评估_2026-11-26/example_replayed/content_todo.json",
+      "action": "move",
+      "sha256": "b7f150764120bf7716602e3b00d00a1db5275dafd2a0cc6e3adaa726c566b91d"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/example_replayed/formulas.json",
+      "destination": "逻辑建树评估_2026-11-26/example_replayed/formulas.json",
+      "action": "move",
+      "sha256": "802091f992d418272ff9077ef001a197c67951545d10015a25c102a763298aa5"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/example_replayed/formula_diagnostics.json",
+      "destination": "逻辑建树评估_2026-11-26/example_replayed/formula_diagnostics.json",
+      "action": "move",
+      "sha256": "0319d818d200fd27c06449468a6923be04323d49c57c47908bbf363172634d28"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/example_replayed/issues.json",
+      "destination": "逻辑建树评估_2026-11-26/example_replayed/issues.json",
+      "action": "move",
+      "sha256": "b811488b0f425dee3973b535861f4a20b03c61e536d09f3c8c7c411d33e21914"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/example_replayed/issues_latex2nl.json",
+      "destination": "逻辑建树评估_2026-11-26/example_replayed/issues_latex2nl.json",
+      "action": "move",
+      "sha256": "8a1ea5810873790f5cd29359089d10c1e58face28612c682ba678ee68ebc0dc7"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/example_replayed/issues_normalize.json",
+      "destination": "逻辑建树评估_2026-11-26/example_replayed/issues_normalize.json",
+      "action": "move",
+      "sha256": "b59173b3c1b9853efff7a8b634b339afbf4ec4c2239d0d4670b74e5366672f0b"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/example_replayed/normalize-stats.json",
+      "destination": "逻辑建树评估_2026-11-26/example_replayed/normalize-stats.json",
+      "action": "move",
+      "sha256": "04c005cd3fab7e6568d03f72bc8a98e44d6c5f811ed70ce254924aa02f61a1cc"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/example_replayed/normalized.tex",
+      "destination": "逻辑建树评估_2026-11-26/example_replayed/normalized.tex",
+      "action": "move",
+      "sha256": "e81c0f2424ce76d833568d311cc53c2b6a126ae6ef1bac78d927397fb128b439"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/example_replayed/sentences.jsonl",
+      "destination": "逻辑建树评估_2026-11-26/example_replayed/sentences.jsonl",
+      "action": "move",
+      "sha256": "a1ccd83b9c429e451a2ddf68412e2fa241ca37179fb261ac2e104e9a4892d228"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/example_replayed/sentences.tok.txt",
+      "destination": "逻辑建树评估_2026-11-26/example_replayed/sentences.tok.txt",
+      "action": "move",
+      "sha256": "2ab4811ac3bac91029080a9bdf6ab740d2f7ee2d1cc1034bd8ce077d921423df"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/example_replayed/sentences.txt",
+      "destination": "逻辑建树评估_2026-11-26/example_replayed/sentences.txt",
+      "action": "move",
+      "sha256": "5ccff2eecb513eece6483d2027fa8a707fc72dbecfd3878952344922528efafe"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/example_replayed/slot_questions.json",
+      "destination": "逻辑建树评估_2026-11-26/example_replayed/slot_questions.json",
+      "action": "move",
+      "sha256": "71c2ca2ffc5b5e96820405d8702ed2d00e84cd46815cac86ce8ccfdd12ce34fb"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/example_replayed/slot_todo.json",
+      "destination": "逻辑建树评估_2026-11-26/example_replayed/slot_todo.json",
+      "action": "move",
+      "sha256": "aa0683129df2889b48f50973c7f063c2fbde7c3d3912aba514fce76a2fb3cf2f"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/example_replayed/split_status.json",
+      "destination": "逻辑建树评估_2026-11-26/example_replayed/split_status.json",
+      "action": "move",
+      "sha256": "adefa73d9378abded9c590f9f5c3d69a57cbaff505e1e73d9768e51ca9cd4966"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/example_replayed/unresolved.log",
+      "destination": "逻辑建树评估_2026-11-26/example_replayed/unresolved.log",
+      "action": "move",
+      "sha256": "a2074fbc49701c947e35b200d1206b5a4ee8cd37708525e01d0d5ee934c0207b"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/input_comparison/content_blocks.json",
+      "destination": "逻辑建树评估_2026-11-26/input_comparison/content_blocks.json",
+      "action": "move",
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/input_comparison/formulas.json",
+      "destination": "逻辑建树评估_2026-11-26/input_comparison/formulas.json",
+      "action": "move",
+      "sha256": "11f155ef95edcb0c2156efe050f92ccb54a33d09baba5fd662757a070967c095"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/input_comparison/formula_diagnostics.json",
+      "destination": "逻辑建树评估_2026-11-26/input_comparison/formula_diagnostics.json",
+      "action": "move",
+      "sha256": "4e25d51b96594c690de9387e9e502c4cdc7b8fb35f87bfb8f3af7b0c82228624"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/input_comparison/input.tex",
+      "destination": "逻辑建树评估_2026-11-26/input_comparison/input.tex",
+      "action": "move",
+      "sha256": "91264b1fbcde4b128fe6f1be10176f197edcd5869d40a5b9c6dbc0ffbe814c57"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/input_comparison/issues_latex2nl.json",
+      "destination": "逻辑建树评估_2026-11-26/input_comparison/issues_latex2nl.json",
+      "action": "move",
+      "sha256": "a3aaac8a6a0d435c300ebf0224c815c214607db9063b8903f1ce98c3f2112df5"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/input_comparison/issues_normalize.json",
+      "destination": "逻辑建树评估_2026-11-26/input_comparison/issues_normalize.json",
+      "action": "move",
+      "sha256": "a3aaac8a6a0d435c300ebf0224c815c214607db9063b8903f1ce98c3f2112df5"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/input_comparison/normalize-stats.json",
+      "destination": "逻辑建树评估_2026-11-26/input_comparison/normalize-stats.json",
+      "action": "move",
+      "sha256": "83fbdb32f1c96ca2dd7efeff8fcccba6a8ac44db600d2fa31a363f821f0828af"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/input_comparison/normalized.tex",
+      "destination": "逻辑建树评估_2026-11-26/input_comparison/normalized.tex",
+      "action": "move",
+      "sha256": "21eb755e7f4a56df280be85601a03782f4b50bdc8b6851943fd37e37961a7e2a"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/input_comparison/sentences.jsonl",
+      "destination": "逻辑建树评估_2026-11-26/input_comparison/sentences.jsonl",
+      "action": "move",
+      "sha256": "0371ab77b7a83dd6d666a1b82b2a7f32ed486f6e10b13e650016a131e580edee"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/input_comparison/sentences.tok.txt",
+      "destination": "逻辑建树评估_2026-11-26/input_comparison/sentences.tok.txt",
+      "action": "move",
+      "sha256": "34467e2c261e2ae37e09e6254622c57bf9a2b2d99fa6467ba024163bdd2cd57c"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/input_comparison/sentences.txt",
+      "destination": "逻辑建树评估_2026-11-26/input_comparison/sentences.txt",
+      "action": "move",
+      "sha256": "266fdac9fcd200d823dd64a87911f288738169d6248344de350c51446f57710c"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/input_comparison/source_evidence.json",
+      "destination": "逻辑建树评估_2026-11-26/input_comparison/source_evidence.json",
+      "action": "move",
+      "sha256": "4f7fc7fadfad5ce54d7de52a8356958b0ca7b72ae8fb673207d2047ed0023594"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/input_comparison/split_status.json",
+      "destination": "逻辑建树评估_2026-11-26/input_comparison/split_status.json",
+      "action": "move",
+      "sha256": "4e3a9128ea1620069c3870f6a9343c748882e74fe8eecef8af5b426a7b3dd3ba"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/input_comparison/unresolved.log",
+      "destination": "逻辑建树评估_2026-11-26/input_comparison/unresolved.log",
+      "action": "move",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/logs/cross_sentence.log",
+      "destination": "逻辑建树评估_2026-11-26/logs/cross_sentence.log",
+      "action": "move",
+      "sha256": "5d63c310584c897d801fb13f74011b95ac5a5ec101983b604d5831a2e4b464dd"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/logs/example_replayed_split.log",
+      "destination": "逻辑建树评估_2026-11-26/logs/example_replayed_split.log",
+      "action": "move",
+      "sha256": "2fecc07d4c0410588208384fbc0434712753018ee165cdcf9674653163c23aae"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/logs/example_replayed_verify.log",
+      "destination": "逻辑建树评估_2026-11-26/logs/example_replayed_verify.log",
+      "action": "move",
+      "sha256": "5002101af6ef79f6e7bf362cac3cfa81a465355623880e19ee8c94eb81313e38"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/logs/example_verify.log",
+      "destination": "逻辑建树评估_2026-11-26/logs/example_verify.log",
+      "action": "move",
+      "sha256": "98741cd96f9c89ba8e4815940161451d10b13b94943fbefbc3e579c0bc37e42f"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/logs/footnote_assumption.log",
+      "destination": "逻辑建树评估_2026-11-26/logs/footnote_assumption.log",
+      "action": "move",
+      "sha256": "ec9eebdab3b0ef1d10bb57da06da7174b7ac2bbf74182e5e30cd382d6cdc14f1"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/logs/pipeline_tests.log",
+      "destination": "逻辑建树评估_2026-11-26/logs/pipeline_tests.log",
+      "action": "move",
+      "sha256": "9e0a22ab9f94862da9665c711d96ef0d7e49f2e47f6d4e306e50d966f23705c8"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/logs/quantifier_each_exists.log",
+      "destination": "逻辑建树评估_2026-11-26/logs/quantifier_each_exists.log",
+      "action": "move",
+      "sha256": "fb62063d06359026520290fbc7a4d401c675cdbb2f366e1db033b7c9d36a51b6"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/logs/quantifier_exists_each.log",
+      "destination": "逻辑建树评估_2026-11-26/logs/quantifier_exists_each.log",
+      "action": "move",
+      "sha256": "2feb0f5e9dd8645735c87e521dcbb1863b2b2f4c2e2d8f068701bd51ec4c764b"
+    },
+    {
+      "source": "逻辑建树评估_2026-11-26/logs/split_tests.log",
+      "destination": "逻辑建树评估_2026-11-26/logs/split_tests.log",
+      "action": "move",
+      "sha256": "f273a7c9597d4cf01978397a967660980c29647d96af2889d162eca6c907f997"
+    },
+    {
+      "source": "reference_dataset_15/.gitignore",
+      "destination": "reference_dataset_15/.gitignore",
+      "action": "copy",
+      "sha256": "8878c7cdc4822450692dc533cb1036f31651996fec30ce65fc3f1f88b1b46293",
+      "reason": "Source directory locked by an existing process; original runtime workspace preserved"
+    },
+    {
+      "source": "reference_dataset_15/bootstrap.ps1",
+      "destination": "reference_dataset_15/bootstrap.ps1",
+      "action": "copy",
+      "sha256": "37bc6d73111bfe109a707e3bc53507ff9d76daaebfb24b527d856b06f3fb8cba",
+      "reason": "Source directory locked by an existing process; original runtime workspace preserved"
+    },
+    {
+      "source": "reference_dataset_15/export_dataset.py",
+      "destination": "reference_dataset_15/export_dataset.py",
+      "action": "copy",
+      "sha256": "fd466ea09e572c1b91d404a2d05a631093cc4b23c469dd5a6ad977e0e03c2801",
+      "reason": "Source directory locked by an existing process; original runtime workspace preserved"
+    },
+    {
+      "source": "reference_dataset_15/lake-manifest.json",
+      "destination": "reference_dataset_15/lake-manifest.json",
+      "action": "copy",
+      "sha256": "79a78206cba7a32a32f4d332055bb392ecf06fa5f667d077769029038451fa91",
+      "reason": "Source directory locked by an existing process; original runtime workspace preserved"
+    },
+    {
+      "source": "reference_dataset_15/lakefile.toml",
+      "destination": "reference_dataset_15/lakefile.toml",
+      "action": "copy",
+      "sha256": "09863bea865b8f865be08a04038ec15b1788586a74dac62563573c13d5685ec5",
+      "reason": "Source directory locked by an existing process; original runtime workspace preserved"
+    },
+    {
+      "source": "reference_dataset_15/lean-toolchain",
+      "destination": "reference_dataset_15/lean-toolchain",
+      "action": "copy",
+      "sha256": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a",
+      "reason": "Source directory locked by an existing process; original runtime workspace preserved"
+    },
+    {
+      "source": "reference_dataset_15/README.md",
+      "destination": "reference_dataset_15/README.md",
+      "action": "copy",
+      "sha256": "ab870eef84531d599d59fc82fce31d9374f1e952b60f3249524ac4f61e07dbdb",
+      "reason": "Source directory locked by an existing process; original runtime workspace preserved"
+    },
+    {
+      "source": "reference_dataset_15/ReferenceDataset15.lean",
+      "destination": "reference_dataset_15/ReferenceDataset15.lean",
+      "action": "copy",
+      "sha256": "0cb3612b17022ccadf6aa4f2e6d702ab94e3a29cfb3e1e58ecafd83c151adc79",
+      "reason": "Source directory locked by an existing process; original runtime workspace preserved"
+    },
+    {
+      "source": "reference_dataset_15/semantic_notes.json",
+      "destination": "reference_dataset_15/semantic_notes.json",
+      "action": "copy",
+      "sha256": "b5951d65ddbbe8b46e4a00474b8f3850feb8605cfca1cad6f9b277718e387a64",
+      "reason": "Source directory locked by an existing process; original runtime workspace preserved"
+    },
+    {
+      "source": "reference_dataset_15/verify.ps1",
+      "destination": "reference_dataset_15/verify.ps1",
+      "action": "copy",
+      "sha256": "5b9d23e077c9acb5bae042f4e580a4258a44a772288830d17c542742fd337636",
+      "reason": "Source directory locked by an existing process; original runtime workspace preserved"
+    },
+    {
+      "source": "reference_dataset_15/参考数据集_15条_2026-12-07.zip",
+      "destination": "reference_dataset_15/参考数据集_15条_2026-12-07.zip",
+      "action": "copy",
+      "sha256": "321f36d81de15b059427b4ead8951f5c03d44163b5cd1582a03276bb54708a1a",
+      "reason": "Source directory locked by an existing process; original runtime workspace preserved"
+    },
+    {
+      "source": "reference_dataset_15/命题与Lean形式化_15条.md",
+      "destination": "reference_dataset_15/命题与Lean形式化_15条.md",
+      "action": "copy",
+      "sha256": "08628b41e029aafeb5d63d366ec2d81058f105227d736de2e58b94815e75993c",
+      "reason": "Source directory locked by an existing process; original runtime workspace preserved"
+    },
+    {
+      "source": "reference_dataset_15/审校约定.md",
+      "destination": "reference_dataset_15/审校约定.md",
+      "action": "copy",
+      "sha256": "df04aafbb02073b0d040b3c26a42e35e388a062e3a49f3cc156ce06910115ccb",
+      "reason": "Source directory locked by an existing process; original runtime workspace preserved"
+    },
+    {
+      "source": "reference_dataset_15/验证报告.md",
+      "destination": "reference_dataset_15/验证报告.md",
+      "action": "copy",
+      "sha256": "e26bf17ac7a7daeae47769c3a83f97c8910b0039e21c9cf71e502aaf90ec2778",
+      "reason": "Source directory locked by an existing process; original runtime workspace preserved"
+    },
+    {
+      "source": "reference_dataset_15/data/dataset.jsonl",
+      "destination": "reference_dataset_15/data/dataset.jsonl",
+      "action": "copy",
+      "sha256": "0cc4a5083f2c9fa297a4297e24732d31e47d99ba15126c4b70c91ac719b0011f",
+      "reason": "Source directory locked by an existing process; original runtime workspace preserved"
+    },
+    {
+      "source": "reference_dataset_15/data/source.jsonl",
+      "destination": "reference_dataset_15/data/source.jsonl",
+      "action": "copy",
+      "sha256": "e18875daf4ae8fd51e0725542074cdd63ec4fe15f3187727c0af4b6895580b2e",
+      "reason": "Source directory locked by an existing process; original runtime workspace preserved"
+    },
+    {
+      "source": "reference_dataset_15/ReferenceDataset15/Algebra.lean",
+      "destination": "reference_dataset_15/ReferenceDataset15/Algebra.lean",
+      "action": "copy",
+      "sha256": "5c9412f157c44eff46a0a6f851f83c64889b61d63ea75201b96c884ff88124ab",
+      "reason": "Source directory locked by an existing process; original runtime workspace preserved"
+    },
+    {
+      "source": "reference_dataset_15/ReferenceDataset15/Analysis.lean",
+      "destination": "reference_dataset_15/ReferenceDataset15/Analysis.lean",
+      "action": "copy",
+      "sha256": "347af36d1f2ae1998ae1528a80a3774c11ee4b432e1255e2ec560b2f0a967b37",
+      "reason": "Source directory locked by an existing process; original runtime workspace preserved"
+    },
+    {
+      "source": "reference_dataset_15/ReferenceDataset15/Forms.lean",
+      "destination": "reference_dataset_15/ReferenceDataset15/Forms.lean",
+      "action": "copy",
+      "sha256": "a36bc7d1fa38e9b7883fab35a9d11f5b9cc8ea6ae829683ff68039d1a28da655",
+      "reason": "Source directory locked by an existing process; original runtime workspace preserved"
+    },
+    {
+      "source": "reference_dataset_15/ReferenceDataset15/Geometry.lean",
+      "destination": "reference_dataset_15/ReferenceDataset15/Geometry.lean",
+      "action": "copy",
+      "sha256": "9c727d10708bed3a35a3e8732465e01af0a9248393eeefedd25a55c60d90eb90",
+      "reason": "Source directory locked by an existing process; original runtime workspace preserved"
+    },
+    {
+      "source": "reference_dataset_15/ReferenceDataset15/Quantum.lean",
+      "destination": "reference_dataset_15/ReferenceDataset15/Quantum.lean",
+      "action": "copy",
+      "sha256": "f196084b813fb9865acf872d87562a8b87e161efea7e16b4fa5aaeb0f1910403",
+      "reason": "Source directory locked by an existing process; original runtime workspace preserved"
+    },
+    {
+      "source": "reference_dataset_15/ReferenceDataset15/Tor.lean",
+      "destination": "reference_dataset_15/ReferenceDataset15/Tor.lean",
+      "action": "copy",
+      "sha256": "2de0aafe86c09cfef593320b83ae3a34848134f8d9c877f4ac39ce16ed04af65",
+      "reason": "Source directory locked by an existing process; original runtime workspace preserved"
+    },
+    {
+      "source": "reference_dataset_15/validation/Algebra.log",
+      "destination": "reference_dataset_15/validation/Algebra.log",
+      "action": "copy",
+      "sha256": "feef8582cdb408492ce79aa4e8ae461acaed79aef0e99500290ba18dfdc4b629",
+      "reason": "Source directory locked by an existing process; original runtime workspace preserved"
+    },
+    {
+      "source": "reference_dataset_15/validation/All.log",
+      "destination": "reference_dataset_15/validation/All.log",
+      "action": "copy",
+      "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "reason": "Source directory locked by an existing process; original runtime workspace preserved"
+    },
+    {
+      "source": "reference_dataset_15/validation/Analysis.log",
+      "destination": "reference_dataset_15/validation/Analysis.log",
+      "action": "copy",
+      "sha256": "03f5732875b68d66512472fd7eb2f06a5298ed3b915b1534bac245919973c163",
+      "reason": "Source directory locked by an existing process; original runtime workspace preserved"
+    },
+    {
+      "source": "reference_dataset_15/validation/archive_hashes.json",
+      "destination": "reference_dataset_15/validation/archive_hashes.json",
+      "action": "copy",
+      "sha256": "b0d0cab4fc60843e428f8605fa9b76d6325d0ccc49e93f44de609960a1a7d4b4",
+      "reason": "Source directory locked by an existing process; original runtime workspace preserved"
+    },
+    {
+      "source": "reference_dataset_15/validation/axioms.json",
+      "destination": "reference_dataset_15/validation/axioms.json",
+      "action": "copy",
+      "sha256": "e20b4d2101e90914e7d9a9e20213b6d78db695372c6e55052daaea131ee11563",
+      "reason": "Source directory locked by an existing process; original runtime workspace preserved"
+    },
+    {
+      "source": "reference_dataset_15/validation/Axioms.lean",
+      "destination": "reference_dataset_15/validation/Axioms.lean",
+      "action": "copy",
+      "sha256": "1a75194bc9c021335461b11bc6a083c1108465a6f2bd8c2e96ec404d2ace9817",
+      "reason": "Source directory locked by an existing process; original runtime workspace preserved"
+    },
+    {
+      "source": "reference_dataset_15/validation/Axioms.log",
+      "destination": "reference_dataset_15/validation/Axioms.log",
+      "action": "copy",
+      "sha256": "8ba877144369b4c5e17a7ed91dc173c06e9587e3264723861e6961e85906c915",
+      "reason": "Source directory locked by an existing process; original runtime workspace preserved"
+    },
+    {
+      "source": "reference_dataset_15/validation/dataset_checks.json",
+      "destination": "reference_dataset_15/validation/dataset_checks.json",
+      "action": "copy",
+      "sha256": "a83da7a1c02e522b0c5bc1c6051444a8d261435aa70e1fe9384f8c6d06220462",
+      "reason": "Source directory locked by an existing process; original runtime workspace preserved"
+    },
+    {
+      "source": "reference_dataset_15/validation/Forms.log",
+      "destination": "reference_dataset_15/validation/Forms.log",
+      "action": "copy",
+      "sha256": "a150acf42b052fb01bef901edc838af1941d0f8f19a7ea16700326733bab82d5",
+      "reason": "Source directory locked by an existing process; original runtime workspace preserved"
+    },
+    {
+      "source": "reference_dataset_15/validation/Geometry.log",
+      "destination": "reference_dataset_15/validation/Geometry.log",
+      "action": "copy",
+      "sha256": "b8e220616ad4f952954c8e048a18a973d707d7cb52173de19d9ec307aa0d90d9",
+      "reason": "Source directory locked by an existing process; original runtime workspace preserved"
+    },
+    {
+      "source": "reference_dataset_15/validation/independent_reviews.json",
+      "destination": "reference_dataset_15/validation/independent_reviews.json",
+      "action": "copy",
+      "sha256": "cc1465eee8036899d48fa2e2cb99ca28acb626d2ba4bf883c1f641870f480433",
+      "reason": "Source directory locked by an existing process; original runtime workspace preserved"
+    },
+    {
+      "source": "reference_dataset_15/validation/Quantum.log",
+      "destination": "reference_dataset_15/validation/Quantum.log",
+      "action": "copy",
+      "sha256": "ca219d704e85f3739049bb361635960b7e0b1ba0094df1bfada1b1a1d16d92ac",
+      "reason": "Source directory locked by an existing process; original runtime workspace preserved"
+    },
+    {
+      "source": "reference_dataset_15/validation/results.json",
+      "destination": "reference_dataset_15/validation/results.json",
+      "action": "copy",
+      "sha256": "67f5d42787d8b516796a34d662121c22f5505f6619d4978784ebbd0936e20f1f",
+      "reason": "Source directory locked by an existing process; original runtime workspace preserved"
+    },
+    {
+      "source": "reference_dataset_15/validation/source_hashes.json",
+      "destination": "reference_dataset_15/validation/source_hashes.json",
+      "action": "copy",
+      "sha256": "41db1e308bab2e6f0f4e157b59839982243b751b45271f94f93c328e62f6b7ae",
+      "reason": "Source directory locked by an existing process; original runtime workspace preserved"
+    },
+    {
+      "source": "reference_dataset_15/validation/Tor.log",
+      "destination": "reference_dataset_15/validation/Tor.log",
+      "action": "copy",
+      "sha256": "d74941d7e2605ec1d8586a949ee06bcfa34902bf9f3b4f2cfb4abc51bb4f2810",
+      "reason": "Source directory locked by an existing process; original runtime workspace preserved"
+    },
+    {
+      "source": "开题/nl_syntax_tree_algorithm.md",
+      "destination": "早期设计/nl_syntax_tree_algorithm.md",
+      "action": "move",
+      "sha256": "c48e0bfb99d28c58b40a2fe1d640e7c36e8ff3311858d12948ce179012b4f39c"
+    },
+    {
+      "source": "开题/nl_syntax_tree_demo.md",
+      "destination": "早期设计/nl_syntax_tree_demo.md",
+      "action": "move",
+      "sha256": "60e111b10210bee477462610243326ec5d19efebd0cdeec175d8dcb54d9555df"
+    },
+    {
+      "source": "开题/nl_syntax_tree_method.md",
+      "destination": "早期设计/nl_syntax_tree_method.md",
+      "action": "move",
+      "sha256": "4a0c7f689e654e7ef91b09cf3b114de253b4a60ff2793e6b8d87633a87196e1c"
+    },
+    {
+      "source": "项目背景与续接笔记.md",
+      "destination": "背景材料/项目背景与续接笔记.md",
+      "action": "copy",
+      "sha256": "65c8ae44b3a5ecd6be8b14e587081a152308f9f5c28ab0be08aa8f92c2d4e23e"
+    },
+    {
+      "source": "项目审阅_2026-11-22/合作者成果分析与语法树后续工作.md",
+      "destination": "背景材料/合作者成果分析与语法树后续工作.md",
+      "action": "copy",
+      "sha256": "bdf27bbad283eaab33beb8df553b74e1e03a457cd81941e07b30a61a1c993ea4"
+    },
+    {
+      "source": "开题/自然语言数学结构化与等价判明_10篇文献总结与方法意义.md",
+      "destination": "背景材料/自然语言数学结构化与等价判明_10篇文献总结与方法意义.md",
+      "action": "copy",
+      "sha256": "b434f3caeddc0c1478200a6a8e38ef8edb45fda5b70aee30448ce984f2e4fc8e"
+    },
+    {
+      "source": "2026年秋季_保真度判定_文献进展补充.md",
+      "destination": "背景材料/2026年秋季_保真度判定_文献进展补充.md",
+      "action": "copy",
+      "sha256": "8f2215cf6da4353e79448fb8401516728c22b062ac4b1628282522d1b8593c92"
+    },
+    {
+      "source": "2026年秋季_保真度判定_文献进展补充.pdf",
+      "destination": "背景材料/2026年秋季_保真度判定_文献进展补充.pdf",
+      "action": "copy",
+      "sha256": "c53a9c61cbd950fb88e16d229cbd3733d6d83869e84568f0480accbd16ce69e8"
+    }
+  ],
+  "verified_before_path_adjustments": true,
+  "path_adjustments_after_collection": [
+    "逻辑建树评估_2026-11-26/inspect_readiness.py",
+    "reference_dataset_15/README.md"
+  ],
+  "final_directory": "nl logic tree",
+  "retained_originals": [
+    "../reference_dataset_15: active runtime directory locked",
+    "../逻辑建树: partial rename remainder retained after cleanup command rejected"
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "schema": "nlprep-execution-1",
+  "engine": "pdflatex",
+  "main": "input.tex",
+  "status": "observed",
+  "stage": "complete",
+  "sources": {
+    "input.tex": "62b735d5bfe0439a6342384415e0acef18482827ea1b4997a825596ae84a8e68"
+  },
+  "sites": [
+    {
+      "id": 1,
+      "kind": "file",
+      "file": "input.tex",
+      "line": 1,
+      "start": 0,
+      "end": 0
+    },
+    {
+      "id": 2,
+      "kind": "begin",
+      "file": "input.tex",
+      "line": 4,
+      "start": 90,
+      "end": 106
+    },
+    {
+      "id": 3,
+      "kind": "end",
+      "file": "input.tex",
+      "line": 9,
+      "start": 202,
+      "end": 216
+    }
+  ],
+  "events": [
+    {
+      "site": 1,
+      "event": "enter"
+    },
+    {
+      "site": 2,
+      "event": "begin"
+    },
+    {
+      "site": 3,
+      "event": "end"
+    }
+  ],
+  "recorder_inputs": [
+    "input.tex"
+  ],
+  "reference_passes": 1,
+  "label_numbers": {},
+  "observed_passes": 1,
+  "visible_inline": [],
+  "pdf_text_sha256": "a2a1abb01e2cf646fc2c87fe4209fb2353e9b3143ec469da40899dc38acacb9d",
+  "local_dependency_sha256": {
+    "input.tex": "bc7e4c35fdff179d81cf342c49b8cb79b7651ffecfb0d53b9b1d5b2d2aecdd7f"
+  },
+  "pending_sites": [],
+  "selected_source_sha256": "c825930655df543a3a8413201a067b41477e122a1ada2c0dd21ea07ea5448224"
+}

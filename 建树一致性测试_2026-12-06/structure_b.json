@@ -1,0 +1,1212 @@
+[
+  {
+    "id": "p01",
+    "tree": {
+      "parameters": [],
+      "definitions": [],
+      "assumptions": [],
+      "conclusion": {
+        "bind": [
+          "v0"
+        ],
+        "op": "Forall",
+        "args": [
+          {
+            "op": "=",
+            "args": [
+              {
+                "op": "+",
+                "args": [
+                  "$v0",
+                  {
+                    "value": "0",
+                    "type": "Nat"
+                  }
+                ]
+              },
+              "$v0"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "p03",
+    "tree": {
+      "parameters": [],
+      "definitions": [],
+      "assumptions": [],
+      "conclusion": {
+        "bind": [
+          "v0",
+          "v1",
+          "v2"
+        ],
+        "op": "Forall",
+        "args": [
+          {
+            "op": "Implies",
+            "args": [
+              {
+                "op": "And",
+                "args": [
+                  {
+                    "op": "≤",
+                    "args": [
+                      "$v0",
+                      "$v1"
+                    ]
+                  },
+                  {
+                    "op": "≤",
+                    "args": [
+                      "$v1",
+                      "$v2"
+                    ]
+                  }
+                ]
+              },
+              {
+                "op": "≤",
+                "args": [
+                  "$v0",
+                  "$v2"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "p04",
+    "tree": {
+      "parameters": [],
+      "definitions": [],
+      "assumptions": [],
+      "conclusion": {
+        "bind": [
+          "v0",
+          "v1"
+        ],
+        "op": "Forall",
+        "args": [
+          {
+            "op": "Iff",
+            "args": [
+              {
+                "op": "And",
+                "args": [
+                  {
+                    "op": "≤",
+                    "args": [
+                      "$v0",
+                      "$v1"
+                    ]
+                  },
+                  {
+                    "op": "≤",
+                    "args": [
+                      "$v1",
+                      "$v0"
+                    ]
+                  }
+                ]
+              },
+              {
+                "op": "=",
+                "args": [
+                  "$v0",
+                  "$v1"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "p05",
+    "tree": {
+      "parameters": [],
+      "definitions": [
+        {
+          "bind": [
+            "v0"
+          ],
+          "op": "Forall",
+          "args": [
+            {
+              "op": "Iff",
+              "args": [
+                {
+                  "op": "even",
+                  "args": [
+                    "$v0"
+                  ]
+                },
+                {
+                  "bind": [
+                    "v1"
+                  ],
+                  "op": "Exists",
+                  "args": [
+                    {
+                      "op": "=",
+                      "args": [
+                        "$v0",
+                        {
+                          "op": "*",
+                          "args": [
+                            {
+                              "value": "2",
+                              "type": "Nat"
+                            },
+                            "$v1"
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "assumptions": [],
+      "conclusion": {
+        "bind": [
+          "v2",
+          "v3"
+        ],
+        "op": "Forall",
+        "args": [
+          {
+            "op": "Implies",
+            "args": [
+              {
+                "op": "And",
+                "args": [
+                  {
+                    "op": "even",
+                    "args": [
+                      "$v2"
+                    ]
+                  },
+                  {
+                    "op": "even",
+                    "args": [
+                      "$v3"
+                    ]
+                  }
+                ]
+              },
+              {
+                "op": "even",
+                "args": [
+                  {
+                    "op": "+",
+                    "args": [
+                      "$v2",
+                      "$v3"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "p07",
+    "tree": {
+      "parameters": [],
+      "definitions": [],
+      "assumptions": [],
+      "conclusion": {
+        "bind": [
+          "v0"
+        ],
+        "op": "Forall",
+        "args": [
+          {
+            "bind": [
+              "v1"
+            ],
+            "op": "Exists",
+            "args": [
+              {
+                "op": "<",
+                "args": [
+                  "$v0",
+                  "$v1"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "p08",
+    "tree": {
+      "parameters": [],
+      "definitions": [],
+      "assumptions": [],
+      "conclusion": {
+        "op": "Not",
+        "args": [
+          {
+            "bind": [
+              "v0"
+            ],
+            "op": "Exists",
+            "args": [
+              {
+                "bind": [
+                  "v1"
+                ],
+                "op": "Forall",
+                "args": [
+                  {
+                    "op": "≤",
+                    "args": [
+                      "$v1",
+                      "$v0"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "p10",
+    "tree": {
+      "parameters": [],
+      "definitions": [],
+      "assumptions": [],
+      "conclusion": {
+        "bind": [
+          "v0"
+        ],
+        "op": "Forall",
+        "args": [
+          {
+            "bind": [
+              "v1"
+            ],
+            "op": "ExistsUnique",
+            "args": [
+              {
+                "op": "=",
+                "args": [
+                  "$v1",
+                  {
+                    "op": "+",
+                    "args": [
+                      "$v0",
+                      {
+                        "value": "1",
+                        "type": "Nat"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "p12",
+    "tree": {
+      "parameters": [
+        "$v0"
+      ],
+      "definitions": [],
+      "assumptions": [
+        {
+          "op": "injective",
+          "args": [
+            "$v0"
+          ]
+        }
+      ],
+      "conclusion": {
+        "bind": [
+          "v1",
+          "v2"
+        ],
+        "op": "Forall",
+        "args": [
+          {
+            "op": "Iff",
+            "args": [
+              {
+                "op": "=",
+                "args": [
+                  {
+                    "op": "Apply",
+                    "args": [
+                      "$v0",
+                      "$v1"
+                    ]
+                  },
+                  {
+                    "op": "Apply",
+                    "args": [
+                      "$v0",
+                      "$v2"
+                    ]
+                  }
+                ]
+              },
+              {
+                "op": "=",
+                "args": [
+                  "$v1",
+                  "$v2"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "p13",
+    "tree": {
+      "parameters": [
+        "$v0",
+        "$v1"
+      ],
+      "definitions": [],
+      "assumptions": [
+        {
+          "op": "And",
+          "args": [
+            {
+              "op": "injective",
+              "args": [
+                "$v0"
+              ]
+            },
+            {
+              "op": "injective",
+              "args": [
+                "$v1"
+              ]
+            }
+          ]
+        }
+      ],
+      "conclusion": {
+        "op": "injective",
+        "args": [
+          {
+            "bind": [
+              "v2"
+            ],
+            "op": "Lambda",
+            "args": [
+              {
+                "op": "Apply",
+                "args": [
+                  "$v1",
+                  {
+                    "op": "Apply",
+                    "args": [
+                      "$v0",
+                      "$v2"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "p17",
+    "tree": {
+      "parameters": [
+        "$v0"
+      ],
+      "definitions": [
+        {
+          "bind": [
+            "v1",
+            "v2"
+          ],
+          "op": "Forall",
+          "args": [
+            {
+              "op": "Iff",
+              "args": [
+                {
+                  "op": "preimage",
+                  "args": [
+                    "$v1",
+                    "$v2"
+                  ]
+                },
+                {
+                  "op": "=",
+                  "args": [
+                    {
+                      "op": "Apply",
+                      "args": [
+                        "$v0",
+                        "$v1"
+                      ]
+                    },
+                    "$v2"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "assumptions": [],
+      "conclusion": {
+        "op": "Iff",
+        "args": [
+          {
+            "op": "And",
+            "args": [
+              {
+                "op": "injective",
+                "args": [
+                  "$v0"
+                ]
+              },
+              {
+                "op": "surjective",
+                "args": [
+                  "$v0"
+                ]
+              }
+            ]
+          },
+          {
+            "bind": [
+              "v3"
+            ],
+            "op": "Forall",
+            "args": [
+              {
+                "bind": [
+                  "v4"
+                ],
+                "op": "ExistsUnique",
+                "args": [
+                  {
+                    "op": "preimage",
+                    "args": [
+                      "$v4",
+                      "$v3"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "p20",
+    "tree": {
+      "parameters": [
+        "$v0"
+      ],
+      "definitions": [
+        {
+          "bind": [
+            "v1",
+            "v2"
+          ],
+          "op": "Forall",
+          "args": [
+            {
+              "op": "Iff",
+              "args": [
+                {
+                  "op": "Apply",
+                  "args": [
+                    "$v3",
+                    "$v1",
+                    "$v2"
+                  ]
+                },
+                {
+                  "op": "=",
+                  "args": [
+                    {
+                      "op": "Apply",
+                      "args": [
+                        "$v0",
+                        "$v1"
+                      ]
+                    },
+                    {
+                      "op": "Apply",
+                      "args": [
+                        "$v0",
+                        "$v2"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "op": "Iff",
+          "args": [
+            {
+              "op": "reflexive",
+              "args": [
+                "$v3"
+              ]
+            },
+            {
+              "bind": [
+                "v4"
+              ],
+              "op": "Forall",
+              "args": [
+                {
+                  "op": "Apply",
+                  "args": [
+                    "$v3",
+                    "$v4",
+                    "$v4"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "op": "Iff",
+          "args": [
+            {
+              "op": "symmetric",
+              "args": [
+                "$v3"
+              ]
+            },
+            {
+              "bind": [
+                "v5",
+                "v6"
+              ],
+              "op": "Forall",
+              "args": [
+                {
+                  "op": "Implies",
+                  "args": [
+                    {
+                      "op": "Apply",
+                      "args": [
+                        "$v3",
+                        "$v5",
+                        "$v6"
+                      ]
+                    },
+                    {
+                      "op": "Apply",
+                      "args": [
+                        "$v3",
+                        "$v6",
+                        "$v5"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "op": "Iff",
+          "args": [
+            {
+              "op": "transitive",
+              "args": [
+                "$v3"
+              ]
+            },
+            {
+              "bind": [
+                "v7",
+                "v8",
+                "v9"
+              ],
+              "op": "Forall",
+              "args": [
+                {
+                  "op": "Implies",
+                  "args": [
+                    {
+                      "op": "And",
+                      "args": [
+                        {
+                          "op": "Apply",
+                          "args": [
+                            "$v3",
+                            "$v7",
+                            "$v8"
+                          ]
+                        },
+                        {
+                          "op": "Apply",
+                          "args": [
+                            "$v3",
+                            "$v8",
+                            "$v9"
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "op": "Apply",
+                      "args": [
+                        "$v3",
+                        "$v7",
+                        "$v9"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "assumptions": [],
+      "conclusion": {
+        "op": "And",
+        "args": [
+          {
+            "op": "reflexive",
+            "args": [
+              "$v3"
+            ]
+          },
+          {
+            "op": "symmetric",
+            "args": [
+              "$v3"
+            ]
+          },
+          {
+            "op": "transitive",
+            "args": [
+              "$v3"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "p21",
+    "tree": {
+      "parameters": [
+        "$v0",
+        "$v1",
+        "$v2"
+      ],
+      "definitions": [],
+      "assumptions": [
+        {
+          "op": "surjective",
+          "args": [
+            "$v0"
+          ]
+        }
+      ],
+      "conclusion": {
+        "op": "Iff",
+        "args": [
+          {
+            "bind": [
+              "v3"
+            ],
+            "op": "Forall",
+            "args": [
+              {
+                "op": "Implies",
+                "args": [
+                  {
+                    "op": "Apply",
+                    "args": [
+                      "$v1",
+                      "$v3"
+                    ]
+                  },
+                  {
+                    "op": "Apply",
+                    "args": [
+                      "$v2",
+                      "$v3"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bind": [
+              "v4"
+            ],
+            "op": "Forall",
+            "args": [
+              {
+                "op": "Implies",
+                "args": [
+                  {
+                    "op": "Apply",
+                    "args": [
+                      "$v1",
+                      {
+                        "op": "Apply",
+                        "args": [
+                          "$v0",
+                          "$v4"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "op": "Apply",
+                    "args": [
+                      "$v2",
+                      {
+                        "op": "Apply",
+                        "args": [
+                          "$v0",
+                          "$v4"
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "p23",
+    "tree": {
+      "parameters": [
+        "$v0"
+      ],
+      "definitions": [
+        {
+          "op": "Iff",
+          "args": [
+            {
+              "op": "nondecreasing",
+              "args": [
+                "$v0"
+              ]
+            },
+            {
+              "bind": [
+                "v1",
+                "v2"
+              ],
+              "op": "Forall",
+              "args": [
+                {
+                  "op": "Implies",
+                  "args": [
+                    {
+                      "op": "≤",
+                      "args": [
+                        "$v1",
+                        "$v2"
+                      ]
+                    },
+                    {
+                      "op": "≤",
+                      "args": [
+                        {
+                          "op": "Apply",
+                          "args": [
+                            "$v0",
+                            "$v1"
+                          ]
+                        },
+                        {
+                          "op": "Apply",
+                          "args": [
+                            "$v0",
+                            "$v2"
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "assumptions": [
+        {
+          "op": "nondecreasing",
+          "args": [
+            "$v0"
+          ]
+        }
+      ],
+      "conclusion": {
+        "op": "Iff",
+        "args": [
+          {
+            "bind": [
+              "v3"
+            ],
+            "op": "Forall",
+            "args": [
+              {
+                "bind": [
+                  "v4"
+                ],
+                "op": "Exists",
+                "args": [
+                  {
+                    "op": "<",
+                    "args": [
+                      "$v3",
+                      {
+                        "op": "Apply",
+                        "args": [
+                          "$v0",
+                          "$v4"
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "bind": [
+              "v5"
+            ],
+            "op": "Forall",
+            "args": [
+              {
+                "bind": [
+                  "v6"
+                ],
+                "op": "Exists",
+                "args": [
+                  {
+                    "bind": [
+                      "v7"
+                    ],
+                    "op": "Forall",
+                    "args": [
+                      {
+                        "op": "Implies",
+                        "args": [
+                          {
+                            "op": "≤",
+                            "args": [
+                              "$v6",
+                              "$v7"
+                            ]
+                          },
+                          {
+                            "op": "<",
+                            "args": [
+                              "$v5",
+                              {
+                                "op": "Apply",
+                                "args": [
+                                  "$v0",
+                                  "$v7"
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "p24",
+    "tree": {
+      "parameters": [
+        "$v0",
+        "$v1",
+        "$v2",
+        "$v3"
+      ],
+      "definitions": [],
+      "assumptions": [
+        {
+          "bind": [
+            "v4"
+          ],
+          "op": "Exists",
+          "args": [
+            {
+              "bind": [
+                "v5"
+              ],
+              "op": "Forall",
+              "args": [
+                {
+                  "op": "Implies",
+                  "args": [
+                    {
+                      "op": "≤",
+                      "args": [
+                        "$v4",
+                        "$v5"
+                      ]
+                    },
+                    {
+                      "op": "≤",
+                      "args": [
+                        {
+                          "op": "Apply",
+                          "args": [
+                            "$v0",
+                            "$v5"
+                          ]
+                        },
+                        "$v2"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "bind": [
+            "v6"
+          ],
+          "op": "Exists",
+          "args": [
+            {
+              "bind": [
+                "v7"
+              ],
+              "op": "Forall",
+              "args": [
+                {
+                  "op": "Implies",
+                  "args": [
+                    {
+                      "op": "≤",
+                      "args": [
+                        "$v6",
+                        "$v7"
+                      ]
+                    },
+                    {
+                      "op": "≤",
+                      "args": [
+                        {
+                          "op": "Apply",
+                          "args": [
+                            "$v1",
+                            "$v7"
+                          ]
+                        },
+                        "$v3"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "conclusion": {
+        "bind": [
+          "v8"
+        ],
+        "op": "Exists",
+        "args": [
+          {
+            "bind": [
+              "v9"
+            ],
+            "op": "Forall",
+            "args": [
+              {
+                "op": "Implies",
+                "args": [
+                  {
+                    "op": "≤",
+                    "args": [
+                      "$v8",
+                      "$v9"
+                    ]
+                  },
+                  {
+                    "op": "≤",
+                    "args": [
+                      {
+                        "op": "+",
+                        "args": [
+                          {
+                            "op": "Apply",
+                            "args": [
+                              "$v0",
+                              "$v9"
+                            ]
+                          },
+                          {
+                            "op": "Apply",
+                            "args": [
+                              "$v1",
+                              "$v9"
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "op": "+",
+                        "args": [
+                          "$v2",
+                          "$v3"
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "p25",
+    "tree": {
+      "parameters": [],
+      "definitions": [],
+      "assumptions": [],
+      "conclusion": {
+        "bind": [
+          "v0",
+          "v1"
+        ],
+        "op": "Forall",
+        "args": [
+          {
+            "op": "And",
+            "args": [
+              {
+                "bind": [
+                  "v2"
+                ],
+                "op": "ExistsUnique",
+                "args": [
+                  {
+                    "op": "=",
+                    "args": [
+                      {
+                        "op": "+",
+                        "args": [
+                          "$v2",
+                          "$v0"
+                        ]
+                      },
+                      "$v1"
+                    ]
+                  }
+                ]
+              },
+              {
+                "bind": [
+                  "v3"
+                ],
+                "op": "Forall",
+                "args": [
+                  {
+                    "op": "Implies",
+                    "args": [
+                      {
+                        "op": "=",
+                        "args": [
+                          {
+                            "op": "+",
+                            "args": [
+                              "$v3",
+                              "$v0"
+                            ]
+                          },
+                          "$v1"
+                        ]
+                      },
+                      {
+                        "op": "=",
+                        "args": [
+                          "$v3",
+                          {
+                            "op": "-",
+                            "args": [
+                              "$v1",
+                              "$v0"
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  }
+]

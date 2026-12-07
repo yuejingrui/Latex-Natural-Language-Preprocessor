@@ -1,0 +1,192 @@
+{
+  "root": "n0",
+  "nodes": [
+    {
+      "node_id": "n0",
+      "kind": "Statement",
+      "children": ["n1", "n2"],
+      "source": "s1",
+      "evidence": "explicit_text",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n1",
+      "kind": "Let",
+      "children": ["n3", "n4"],
+      "source": "s1",
+      "evidence": "explicit_text",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n2",
+      "kind": "Implies",
+      "children": ["n5", "n6"],
+      "source": "s2",
+      "evidence": "explicit_text",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n3",
+      "kind": "Parameter",
+      "object_id": "obj_f",
+      "display_name": "f",
+      "type": "Func(Nat, Nat)",
+      "source": "s1",
+      "evidence": "explicit_text",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n4",
+      "kind": "Parameter",
+      "object_id": "obj_g",
+      "display_name": "g",
+      "type": "Func(Nat, Nat)",
+      "source": "s1",
+      "evidence": "explicit_text",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n5",
+      "kind": "And",
+      "children": ["n7", "n8"],
+      "source": "s2",
+      "evidence": "explicit_text",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n6",
+      "kind": "Opaque",
+      "raw": "x↦g(f(x)) is injective",
+      "source": "s2",
+      "evidence": "explicit_text",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n7",
+      "kind": "Property",
+      "operator": "Injective",
+      "arguments": ["obj_f"],
+      "source": "s2",
+      "evidence": "explicit_text",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n8",
+      "kind": "Property",
+      "operator": "Injective",
+      "arguments": ["obj_g"],
+      "source": "s2",
+      "evidence": "explicit_text",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n9",
+      "kind": "Property",
+      "operator": "Injective",
+      "arguments": ["obj_comp"],
+      "source": "s2",
+      "evidence": "explicit_text",
+      "status": "resolved"
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "e1",
+      "from": "n0",
+      "to": "n1",
+      "kind": "assumption",
+      "source": "s1"
+    },
+    {
+      "edge_id": "e2",
+      "from": "n0",
+      "to": "n2",
+      "kind": "conclusion",
+      "source": "s2"
+    },
+    {
+      "edge_id": "e3",
+      "from": "n1",
+      "to": "obj_f",
+      "kind": "binds",
+      "source": "s1"
+    },
+    {
+      "edge_id": "e4",
+      "from": "n1",
+      "to": "obj_g",
+      "kind": "binds",
+      "source": "s1"
+    },
+    {
+      "edge_id": "e5",
+      "from": "n2",
+      "to": "n5",
+      "kind": "antecedent",
+      "source": "s2"
+    },
+    {
+      "edge_id": "e6",
+      "from": "n2",
+      "to": "n6",
+      "kind": "consequent",
+      "source": "s2"
+    },
+    {
+      "edge_id": "e7",
+      "from": "n5",
+      "to": "n7",
+      "kind": "conjunct",
+      "source": "s2"
+    },
+    {
+      "edge_id": "e8",
+      "from": "n5",
+      "to": "n8",
+      "kind": "conjunct",
+      "source": "s2"
+    },
+    {
+      "edge_id": "e9",
+      "from": "n9",
+      "to": "obj_comp",
+      "kind": "property_of",
+      "source": "s2"
+    }
+  ],
+  "objects": [
+    {
+      "object_id": "obj_f",
+      "display_name": "f",
+      "type": "Func(Nat, Nat)",
+      "binder_id": "b1",
+      "scope": "s1",
+      "source": "s1",
+      "status": "resolved"
+    },
+    {
+      "object_id": "obj_g",
+      "display_name": "g",
+      "type": "Func(Nat, Nat)",
+      "binder_id": "b2",
+      "scope": "s1",
+      "source": "s1",
+      "status": "resolved"
+    },
+    {
+      "object_id": "obj_comp",
+      "display_name": "g∘f",
+      "type": "Func(Nat, Nat)",
+      "binder_id": "unknown",
+      "scope": "s2",
+      "source": "s2",
+      "status": "resolved"
+    }
+  ],
+  "status": "resolved",
+  "source": {
+    "s1": "Let f and g be functions from natural numbers to natural numbers.",
+    "s2": "If f and g are both injective, then x↦g(f(x)) is injective."
+  },
+  "alternatives": []
+}

@@ -1,0 +1,152 @@
+[
+  {
+    "declaration": "p01_frobenius",
+    "axioms": [
+      "propext",
+      "sorryAx",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "proof_complete": false
+  },
+  {
+    "declaration": "p02_lie_bracket_related",
+    "axioms": [
+      "propext",
+      "sorryAx",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "proof_complete": false
+  },
+  {
+    "declaration": "p03_smooth_vector_field_criteria",
+    "axioms": [
+      "propext",
+      "sorryAx",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "proof_complete": false
+  },
+  {
+    "declaration": "p04_regular_fiber",
+    "axioms": [
+      "propext",
+      "sorryAx",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "proof_complete": false
+  },
+  {
+    "declaration": "p05_unique_exterior_differential",
+    "axioms": [
+      "propext",
+      "sorryAx",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "proof_complete": false
+  },
+  {
+    "declaration": "p06_unique_lie_subgroup",
+    "axioms": [
+      "propext",
+      "sorryAx",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "proof_complete": false
+  },
+  {
+    "declaration": "p07_orientability_criteria",
+    "axioms": [
+      "propext",
+      "sorryAx",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "proof_complete": false
+  },
+  {
+    "declaration": "p08_poincare_homotopy",
+    "axioms": [
+      "propext",
+      "sorryAx",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "proof_complete": false
+  },
+  {
+    "declaration": "p09_clifford_strong_simulation",
+    "axioms": [
+      "propext",
+      "sorryAx",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "proof_complete": false
+  },
+  {
+    "declaration": "p10_finite_flat_local",
+    "axioms": [
+      "propext",
+      "sorryAx",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "proof_complete": false
+  },
+  {
+    "declaration": "p11_flat_iff_Tor_vanishes",
+    "axioms": [
+      "propext",
+      "sorryAx",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "proof_complete": false
+  },
+  {
+    "declaration": "p12_semisimple_density",
+    "axioms": [
+      "propext",
+      "sorryAx",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "proof_complete": false
+  },
+  {
+    "declaration": "p13_semisimple_ring_decomposition",
+    "axioms": [
+      "propext",
+      "sorryAx",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "proof_complete": false
+  },
+  {
+    "declaration": "p14_lebesgue_criterion",
+    "axioms": [
+      "propext",
+      "sorryAx",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "proof_complete": false
+  },
+  {
+    "declaration": "p15_compact_iff_weak_to_strong",
+    "axioms": [
+      "propext",
+      "sorryAx",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "proof_complete": false
+  }
+]

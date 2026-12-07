@@ -1,0 +1,11 @@
+{
+  "paper": "sha256-42e2f6990cd647d9788096234d591e843291f6a5a459a4632f0e2727f2b24a89",
+  "selected": "\\documentclass{article}\n\\usepackage{amsmath,amssymb,amsthm}\n\\newtheorem{theorem}{Theorem}\n\\begin{document}\n\\begin{theorem}\nThere exists $y\\in\\mathbb{R}$ such that for every $x\\in\\mathbb{R}$, $y>x$.\n\\end{theorem}\n\\end{document}",
+  "files": {
+    "D:\\FuDan\\fdurop\\逻辑建树评估_2026-11-26\\cases\\quantifier_exists_each\\input.tex": "\\documentclass{article}\n\\usepackage{amsmath,amssymb,amsthm}\n\\newtheorem{theorem}{Theorem}\n\\begin{document}\n\\begin{theorem}\nThere exists $y\\in\\mathbb{R}$ such that for every $x\\in\\mathbb{R}$, $y>x$.\n\\end{theorem}\n\\end{document}\n"
+  },
+  "labels": {},
+  "groups": {},
+  "incomplete_groups": [],
+  "normalized_sha256": "23ef497f27051815d09de2c878ff774e1ed56b9c7f873af78b9ee106f9e66dfc"
+}

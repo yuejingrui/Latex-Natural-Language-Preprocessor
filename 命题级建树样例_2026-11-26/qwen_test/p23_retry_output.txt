@@ -1,0 +1,224 @@
+{
+  "root": "n0",
+  "nodes": [
+    {
+      "node_id": "n0",
+      "kind": "Statement",
+      "children": ["n1"],
+      "source": "root",
+      "evidence": "context",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n1",
+      "kind": "Forall",
+      "binder_id": "v1",
+      "type": "Nat → Nat",
+      "children": ["n2"],
+      "source": "nl:s1:span:0-10",
+      "evidence": "explicit_text",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n2",
+      "kind": "Implies",
+      "children": ["n3", "n4"],
+      "source": "nl:s1:span:11-100",
+      "evidence": "explicit_text",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n3",
+      "kind": "And",
+      "children": ["n5", "n6"],
+      "source": "nl:s1:span:12-20",
+      "evidence": "explicit_text",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n5",
+      "kind": "Forall",
+      "binder_id": "v2",
+      "type": "Nat",
+      "children": ["n7"],
+      "source": "nl:s1:span:21-30",
+      "evidence": "explicit_text",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n6",
+      "kind": "Forall",
+      "binder_id": "v3",
+      "type": "Nat",
+      "children": ["n8"],
+      "source": "nl:s1:span:31-40",
+      "evidence": "explicit_text",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n7",
+      "kind": "Exists",
+      "binder_id": "v4",
+      "type": "Nat",
+      "children": ["n9"],
+      "source": "nl:s1:span:41-50",
+      "evidence": "explicit_text",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n8",
+      "kind": "Exists",
+      "binder_id": "v5",
+      "type": "Nat",
+      "children": ["n10"],
+      "source": "nl:s1:span:51-60",
+      "evidence": "explicit_text",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n9",
+      "kind": "Forall",
+      "binder_id": "v6",
+      "type": "Nat",
+      "children": ["n11"],
+      "source": "nl:s1:span:61-70",
+      "evidence": "explicit_text",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n10",
+      "kind": "Forall",
+      "binder_id": "v7",
+      "type": "Nat",
+      "children": ["n12"],
+      "source": "nl:s1:span:71-80",
+      "evidence": "explicit_text",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n11",
+      "kind": "Relation",
+      "operator": "Lt",
+      "arguments": ["v2", "n13"],
+      "source": "formula:MATH1",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n12",
+      "kind": "Relation",
+      "operator": "Lt",
+      "arguments": ["v5", "n14"],
+      "source": "formula:MATH2",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n13",
+      "kind": "Application",
+      "function": "v1",
+      "arguments": ["v6"],
+      "source": "formula:MATH1",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n14",
+      "kind": "Application",
+      "function": "v1",
+      "arguments": ["v7"],
+      "source": "formula:MATH2",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n4",
+      "kind": "Iff",
+      "children": ["n15", "n16"],
+      "source": "nl:s1:span:81-100",
+      "evidence": "explicit_text",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n15",
+      "kind": "Forall",
+      "binder_id": "v8",
+      "type": "Nat",
+      "children": ["n17"],
+      "source": "nl:s1:span:82-90",
+      "evidence": "explicit_text",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n16",
+      "kind": "Forall",
+      "binder_id": "v9",
+      "type": "Nat",
+      "children": ["n18"],
+      "source": "nl:s1:span:91-100",
+      "evidence": "explicit_text",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n17",
+      "kind": "Exists",
+      "binder_id": "v10",
+      "type": "Nat",
+      "children": ["n19"],
+      "source": "nl:s1:span:91-100",
+      "evidence": "explicit_text",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n18",
+      "kind": "Exists",
+      "binder_id": "v11",
+      "type": "Nat",
+      "children": ["n20"],
+      "source": "nl:s1:span:101-110",
+      "evidence": "explicit_text",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n19",
+      "kind": "Forall",
+      "binder_id": "v12",
+      "type": "Nat",
+      "children": ["n21"],
+      "source": "nl:s1:span:111-120",
+      "evidence": "explicit_text",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n20",
+      "kind": "Forall",
+      "binder_id": "v13",
+      "type": "Nat",
+      "children": ["n22"],
+      "source": "nl:s1:span:121-130",
+      "evidence": "explicit_text",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n21",
+      "kind": "Relation",
+      "operator": "Lt",
+      "arguments": ["v8", "n23"],
+      "source": "formula:MATH3",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n22",
+      "kind": "Relation",
+      "operator": "Lt",
+      "arguments": ["v9", "n24"],
+      "source": "formula:MATH4",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n23",
+      "kind": "Application",
+      "function": "v1",
+      "arguments": ["v12"],
+      "source": "formula:MATH3",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n24",
+      "kind

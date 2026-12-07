@@ -1,0 +1,320 @@
+{
+  "root": "n0",
+  "nodes": [
+    {
+      "node_id": "n0",
+      "kind": "Statement",
+      "children": ["n1"],
+      "source": "unknown",
+      "evidence": "context",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n1",
+      "kind": "Forall",
+      "binder_id": "v1",
+      "type": "Nat → Nat",
+      "children": ["n2"],
+      "source": "unknown",
+      "evidence": "explicit_text",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n2",
+      "kind": "Implies",
+      "children": ["n3", "n4"],
+      "source": "unknown",
+      "evidence": "explicit_text",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n3",
+      "kind": "And",
+      "children": ["n5", "n6"],
+      "source": "unknown",
+      "evidence": "explicit_text",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n5",
+      "kind": "Forall",
+      "binder_id": "v2",
+      "type": "Nat",
+      "children": ["n7"],
+      "source": "unknown",
+      "evidence": "explicit_text",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n6",
+      "kind": "Forall",
+      "binder_id": "v3",
+      "type": "Nat",
+      "children": ["n8"],
+      "source": "unknown",
+      "evidence": "explicit_text",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n7",
+      "kind": "Exists",
+      "binder_id": "v4",
+      "type": "Nat",
+      "children": ["n9"],
+      "source": "unknown",
+      "evidence": "explicit_text",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n8",
+      "kind": "Exists",
+      "binder_id": "v5",
+      "type": "Nat",
+      "children": ["n10"],
+      "source": "unknown",
+      "evidence": "explicit_text",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n9",
+      "kind": "Relation",
+      "operator": "Lt",
+      "arguments": ["v2", "n11"],
+      "source": "formula:MATH1",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n10",
+      "kind": "Forall",
+      "binder_id": "v6",
+      "type": "Nat",
+      "children": ["n12"],
+      "source": "unknown",
+      "evidence": "explicit_text",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n11",
+      "kind": "Application",
+      "function": "v1",
+      "arguments": ["v4"],
+      "source": "formula:MATH1",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n12",
+      "kind": "Implies",
+      "children": ["n13", "n14"],
+      "source": "unknown",
+      "evidence": "explicit_text",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n13",
+      "kind": "Relation",
+      "operator": "Le",
+      "arguments": ["v5", "v6"],
+      "source": "formula:MATH2",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n14",
+      "kind": "Relation",
+      "operator": "Lt",
+      "arguments": ["v2", "n15"],
+      "source": "formula:MATH2",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n15",
+      "kind": "Application",
+      "function": "v1",
+      "arguments": ["v6"],
+      "source": "formula:MATH2",
+      "status": "resolved"
+    }
+  ],
+  "edges": [
+    {
+      "node_id": "n1",
+      "kind": "binds",
+      "target": "v1",
+      "source": "binder:B1",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n2",
+      "kind": "binds",
+      "target": "v2",
+      "source": "binder:B2",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n2",
+      "kind": "binds",
+      "target": "v3",
+      "source": "binder:B3",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n5",
+      "kind": "binds",
+      "target": "v2",
+      "source": "binder:B4",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n6",
+      "kind": "binds",
+      "target": "v3",
+      "source": "binder:B5",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n7",
+      "kind": "binds",
+      "target": "v4",
+      "source": "binder:B6",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n8",
+      "kind": "binds",
+      "target": "v5",
+      "source": "binder:B7",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n10",
+      "kind": "binds",
+      "target": "v6",
+      "source": "binder:B8",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n1",
+      "kind": "uses",
+      "target": "v1",
+      "source": "formula:MATH1",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n9",
+      "kind": "arg",
+      "target": "v2",
+      "source": "formula:MATH1",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n9",
+      "kind": "arg",
+      "target": "n11",
+      "source": "formula:MATH1",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n13",
+      "kind": "arg",
+      "target": "v5",
+      "source": "formula:MATH2",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n13",
+      "kind": "arg",
+      "target": "v6",
+      "source": "formula:MATH2",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n14",
+      "kind": "arg",
+      "target": "v2",
+      "source": "formula:MATH2",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n14",
+      "kind": "arg",
+      "target": "n15",
+      "source": "formula:MATH2",
+      "status": "resolved"
+    }
+  ],
+  "objects": [
+    {
+      "object_id": "o1",
+      "display_name": "a",
+      "type": "Func",
+      "binder_id": "v1",
+      "scope": "global",
+      "source": "unknown",
+      "status": "resolved"
+    },
+    {
+      "object_id": "o2",
+      "display_name": "m",
+      "type": "Var",
+      "binder_id": "v2",
+      "scope": "local",
+      "source": "unknown",
+      "status": "resolved"
+    },
+    {
+      "object_id": "o3",
+      "display_name": "n",
+      "type": "Var",
+      "binder_id": "v3",
+      "scope": "local",
+      "source": "unknown",
+      "status": "resolved"
+    },
+    {
+      "object_id": "o4",
+      "display_name": "M",
+      "type": "Var",
+      "binder_id": "v4",
+      "scope": "local",
+      "source": "unknown",
+      "status": "resolved"
+    },
+    {
+      "object_id": "o5",
+      "display_name": "N",
+      "type": "Var",
+      "binder_id": "v5",
+      "scope": "local",
+      "source": "unknown",
+      "status": "resolved"
+    },
+    {
+      "object_id": "o6",
+      "display_name": "n",
+      "type": "Var",
+      "binder_id": "v6",
+      "scope": "local",
+      "source": "unknown",
+      "status": "resolved"
+    }
+  ],
+  "status": "resolved",
+  "source": {
+    "n0": "unknown",
+    "n1": "unknown",
+    "n2": "unknown",
+    "n3": "unknown",
+    "n4": "unknown",
+    "n5": "unknown",
+    "n6": "unknown",
+    "n7": "unknown",
+    "n8": "unknown",
+    "n9": "formula:MATH1",
+    "n10": "unknown",
+    "n11": "formula:MATH1",
+    "n12": "unknown",
+    "n13": "formula:MATH2",
+    "n14": "formula:MATH2",
+    "n15": "formula:MATH2"
+  },
+  "alternatives": []
+}

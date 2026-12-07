@@ -1,0 +1,215 @@
+{
+  "root": "n0",
+  "nodes": [
+    {
+      "node_id": "n0",
+      "kind": "Statement",
+      "children": ["n1"],
+      "source": "root",
+      "evidence": "context",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n1",
+      "kind": "Implies",
+      "children": ["n2", "n3"],
+      "source": "formula:main",
+      "evidence": "explicit_text",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n2",
+      "kind": "And",
+      "children": ["n4", "n5"],
+      "source": "formula:assumptions",
+      "evidence": "explicit_text",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n3",
+      "kind": "Iff",
+      "children": ["n6", "n7"],
+      "source": "formula:conclusion",
+      "evidence": "explicit_text",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n4",
+      "kind": "Let",
+      "children": ["n8"],
+      "source": "formula:def_a",
+      "evidence": "explicit_text",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n5",
+      "kind": "Forall",
+      "binder_id": "v2",
+      "type": "Nat",
+      "children": ["n9"],
+      "source": "formula:monotone",
+      "evidence": "explicit_text",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n6",
+      "kind": "Forall",
+      "binder_id": "v3",
+      "type": "Nat",
+      "children": ["n10"],
+      "source": "formula:div_converge_left",
+      "evidence": "explicit_text",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n7",
+      "kind": "Forall",
+      "binder_id": "v4",
+      "type": "Nat",
+      "children": ["n11"],
+      "source": "formula:div_converge_right",
+      "evidence": "explicit_text",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n8",
+      "kind": "Opaque",
+      "raw": "a : Nat → Nat",
+      "source": "formula:def_a",
+      "evidence": "inferred_object",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n9",
+      "kind": "Implies",
+      "children": ["n12", "n13"],
+      "source": "formula:monotone_body",
+      "evidence": "explicit_text",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n10",
+      "kind": "Exists",
+      "binder_id": "v5",
+      "type": "Nat",
+      "children": ["n14"],
+      "source": "formula:div_converge_left_body",
+      "evidence": "explicit_text",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n11",
+      "kind": "Exists",
+      "binder_id": "v6",
+      "type": "Nat",
+      "children": ["n15"],
+      "source": "formula:div_converge_right_body",
+      "evidence": "explicit_text",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n12",
+      "kind": "Le",
+      "arguments": ["v2", "v3"],
+      "source": "formula:monotone_cond",
+      "evidence": "explicit_text",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n13",
+      "kind": "Le",
+      "arguments": ["n16", "n17"],
+      "source": "formula:monotone_concl",
+      "evidence": "explicit_text",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n14",
+      "kind": "Lt",
+      "arguments": ["v3", "n18"],
+      "source": "formula:div_converge_left_cond",
+      "evidence": "explicit_text",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n15",
+      "kind": "Forall",
+      "binder_id": "v7",
+      "type": "Nat",
+      "children": ["n19"],
+      "source": "formula:div_converge_right_cond",
+      "evidence": "explicit_text",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n16",
+      "kind": "Application",
+      "function": "v8",
+      "arguments": ["v3"],
+      "source": "formula:monotone_concl_app",
+      "evidence": "formula",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n17",
+      "kind": "Application",
+      "function": "v8",
+      "arguments": ["v2"],
+      "source": "formula:monotone_cond_app",
+      "evidence": "formula",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n18",
+      "kind": "Application",
+      "function": "v8",
+      "arguments": ["v5"],
+      "source": "formula:div_converge_left_cond_app",
+      "evidence": "formula",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n19",
+      "kind": "And",
+      "children": ["n20", "n21"],
+      "source": "formula:div_converge_right_cond_body",
+      "evidence": "explicit_text",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n20",
+      "kind": "Le",
+      "arguments": ["v6", "v7"],
+      "source": "formula:div_converge_right_cond_le",
+      "evidence": "explicit_text",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n21",
+      "kind": "Lt",
+      "arguments": ["v4", "n22"],
+      "source": "formula:div_converge_right_cond_lt",
+      "evidence": "explicit_text",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n22",
+      "kind": "Application",
+      "function": "v8",
+      "arguments": ["v7"],
+      "source": "formula:div_converge_right_cond_app",
+      "evidence": "formula",
+      "status": "resolved"
+    }
+  ],
+  "edges": [
+    {
+      "node_id": "n1",
+      "kind": "Arg",
+      "target": "n2",
+      "source": "formula:assumptions",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n1",
+      "kind

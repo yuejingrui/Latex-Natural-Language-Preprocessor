@@ -1,0 +1,44 @@
+[
+  {
+    "ids": [
+      "p01",
+      "p02",
+      "p03",
+      "p04",
+      "p05",
+      "p06",
+      "p07",
+      "p08"
+    ],
+    "reviewer": "DeepSeek via ModelBridge",
+    "status": "failed_no_usable_result",
+    "nonce": null,
+    "error": "Claude Code 报告任务失败:API Error: Claude's response exceeded the 32000 output token maximum. To configure this behavior, set the CLAUDE_CODE_MAX_OUTPUT_TOKENS environment variable.",
+    "summary": "无可用独立复核结论；不能计为审核通过。"
+  },
+  {
+    "ids": [
+      "p09",
+      "p11"
+    ],
+    "reviewer": "DeepSeek via ModelBridge",
+    "status": "completed_no_clear_semantic_error_found",
+    "nonce": "CKQ7-JA9",
+    "summary": "检查了量子门振幅、输入输出编码、统一图灵机及时间界，以及非交换环左右模、平衡张量积、自由消解及正次数 Tor；未发现明确语义错误、关键遗漏或过强假设。",
+    "limitations": "只读语义审核，未自行编译；所列 API/实例疑问已由主 agent 的实际 Lean 类型检查覆盖。"
+  },
+  {
+    "ids": [
+      "p10",
+      "p12",
+      "p13",
+      "p14",
+      "p15"
+    ],
+    "reviewer": "DeepSeek via ModelBridge",
+    "status": "failed_no_usable_result",
+    "nonce": null,
+    "error": "Claude Code 报告任务失败:API Error: Claude's response exceeded the 32000 output token maximum. To configure this behavior, set the CLAUDE_CODE_MAX_OUTPUT_TOKENS environment variable.",
+    "summary": "无可用独立复核结论；不能计为审核通过。"
+  }
+]

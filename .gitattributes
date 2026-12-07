@@ -1,0 +1,2 @@
+# Preserve exact source bytes: archived experiments include SHA256 checks.
+* -text

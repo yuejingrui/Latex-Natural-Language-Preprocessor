@@ -1,0 +1,19 @@
+check  gate  hits  example
+C1     hard      0  
+C2     hard      0  
+C3     hard      0  
+C4     soft      0  
+C5     soft      0  
+C6     hard      0  
+C7     hard      0  
+C8     soft      0  
+C9     hard      0  
+C10    hard      0  
+C11    soft      0  
+C12    hard      0  
+C13    soft      0  
+C14    hard      0  
+C16    soft      0  
+
+issues written: D:/FuDan/fdurop/逻辑建树评估_2026-11-26/cases/quantifier_exists_each/out\issues.json
+issues: none

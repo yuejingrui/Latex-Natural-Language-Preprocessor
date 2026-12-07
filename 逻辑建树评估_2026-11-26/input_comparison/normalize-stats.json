@@ -1,0 +1,18 @@
+{
+  "kept_macros": {},
+  "input": "D:/FuDan/fdurop/逻辑建树评估_2026-11-26/input_comparison/input.tex",
+  "paper_id": "",
+  "manual_names": {},
+  "input_chars": 330,
+  "output_chars": 254,
+  "stats": {
+    "alias:to->rightarrow": 1
+  },
+  "unknown_envs": {},
+  "outside_vocabulary": {},
+  "outside_math_vocabulary": {},
+  "vocabulary_scope_version": 2,
+  "labels_unrendered": {},
+  "source_evidence": "source_evidence.json",
+  "source_evidence_sha256": "761e8106c56af1f5402549d3b8b9ffabd8f81c8ea880328f5c0bd02ab117c77d"
+}

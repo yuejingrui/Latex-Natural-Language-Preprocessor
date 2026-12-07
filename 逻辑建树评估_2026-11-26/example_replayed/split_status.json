@@ -1,0 +1,20 @@
+{
+  "version": 2,
+  "paper_id": "8568e854f0670e7bd771f522e6633e672b93b40a65ee723f7f929d3022f06415",
+  "manual_boundaries": [],
+  "structure_schema": 1,
+  "counts": {
+    "sentences": 362,
+    "formulas": 795,
+    "content_blocks": 4
+  },
+  "pending": {
+    "content": 1,
+    "boundaries": 0,
+    "unresolved": 3
+  },
+  "downstream": {
+    "slots": 2,
+    "formula_diagnostics": 16
+  }
+}

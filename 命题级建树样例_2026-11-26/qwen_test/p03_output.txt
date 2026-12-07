@@ -1,0 +1,195 @@
+{
+  "root": "n0",
+  "nodes": [
+    {
+      "node_id": "n0",
+      "kind": "Statement",
+      "children": ["n1"],
+      "source": "root",
+      "evidence": "explicit_text",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n1",
+      "kind": "Forall",
+      "binder_id": "v1",
+      "type": "Nat",
+      "children": ["n2"],
+      "source": "formula:1",
+      "evidence": "explicit_text",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n2",
+      "kind": "Forall",
+      "binder_id": "v2",
+      "type": "Nat",
+      "children": ["n3"],
+      "source": "formula:1",
+      "evidence": "explicit_text",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n3",
+      "kind": "Forall",
+      "binder_id": "v3",
+      "type": "Nat",
+      "children": ["n4"],
+      "source": "formula:1",
+      "evidence": "explicit_text",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n4",
+      "kind": "Implies",
+      "children": ["n5", "n6"],
+      "source": "formula:2",
+      "evidence": "explicit_text",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n5",
+      "kind": "And",
+      "children": ["n7", "n8"],
+      "source": "formula:2",
+      "evidence": "explicit_text",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n6",
+      "kind": "Relation",
+      "operator": "Le",
+      "arguments": ["v1", "v3"],
+      "source": "formula:2",
+      "evidence": "explicit_text",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n7",
+      "kind": "Relation",
+      "operator": "Le",
+      "arguments": ["v1", "v2"],
+      "source": "formula:2",
+      "evidence": "explicit_text",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n8",
+      "kind": "Relation",
+      "operator": "Le",
+      "arguments": ["v2", "v3"],
+      "source": "formula:2",
+      "evidence": "explicit_text",
+      "status": "resolved"
+    }
+  ],
+  "edges": [
+    {
+      "node_id": "n1",
+      "kind": "binds",
+      "target": "v1",
+      "source": "formula:1",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n2",
+      "kind": "binds",
+      "target": "v2",
+      "source": "formula:1",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n3",
+      "kind": "binds",
+      "target": "v3",
+      "source": "formula:1",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n7",
+      "kind": "arg",
+      "target": "v1",
+      "source": "formula:2",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n7",
+      "kind": "arg",
+      "target": "v2",
+      "source": "formula:2",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n8",
+      "kind": "arg",
+      "target": "v2",
+      "source": "formula:2",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n8",
+      "kind": "arg",
+      "target": "v3",
+      "source": "formula:2",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n6",
+      "kind": "arg",
+      "target": "v1",
+      "source": "formula:2",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n6",
+      "kind": "arg",
+      "target": "v3",
+      "source": "formula:2",
+      "status": "resolved"
+    }
+  ],
+  "objects": [
+    {
+      "object_id": "v1",
+      "display_name": "a",
+      "type": "Var",
+      "binder_id": "v1",
+      "scope": "n1..n6",
+      "source": "formula:1",
+      "status": "resolved"
+    },
+    {
+      "object_id": "v2",
+      "display_name": "b",
+      "type": "Var",
+      "binder_id": "v2",
+      "scope": "n2..n8",
+      "source": "formula:1",
+      "status": "resolved"
+    },
+    {
+      "object_id": "v3",
+      "display_name": "c",
+      "type": "Var",
+      "binder_id": "v3",
+      "scope": "n3..n6",
+      "source": "formula:1",
+      "status": "resolved"
+    },
+    {
+      "object_id": "type_nat",
+      "display_name": "Nat",
+      "type": "Type",
+      "binder_id": null,
+      "scope": "global",
+      "source": "formula:1",
+      "status": "resolved"
+    }
+  ],
+  "status": "resolved",
+  "source": {
+    "natural_language": "对任意自然数 a、b、c，若 a ≤ b 且 b ≤ c，则 a ≤ c",
+    "lean_type": "∀ a b c : Nat, (a ≤ b ∧ b ≤ c) → a ≤ c"
+  },
+  "alternatives": []
+}

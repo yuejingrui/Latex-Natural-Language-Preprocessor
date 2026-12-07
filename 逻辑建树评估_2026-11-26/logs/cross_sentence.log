@@ -1,0 +1,65 @@
+TeX execution: pdflatex
+
+=== normalize
+TeX execution observed: D:/FuDan/fdurop/逻辑建树评估_2026-11-26/cases/cross_sentence/out\execution.json
+issues written: D:/FuDan/fdurop/逻辑建树评估_2026-11-26/cases/cross_sentence/out/issues_normalize.json
+{
+  "input_chars": 197,
+  "output_chars": 89,
+  "unknown_envs": {},
+  "outside_vocabulary": {}
+}
+
+=== latex2nl --canonical (applying the answers already on disk)
+issues written: D:/FuDan/fdurop/逻辑建树评估_2026-11-26/cases/cross_sentence/out/issues_latex2nl.json
+sentences : 2
+formulas  : 3
+unresolved: 0
+  sentences  D:/FuDan/fdurop/逻辑建树评估_2026-11-26/cases/cross_sentence/out\sentences.txt
+  jsonl      D:/FuDan/fdurop/逻辑建树评估_2026-11-26/cases/cross_sentence/out\sentences.jsonl
+  formulas   D:/FuDan/fdurop/逻辑建树评估_2026-11-26/cases/cross_sentence/out\formulas.json
+  unresolved D:/FuDan/fdurop/逻辑建树评估_2026-11-26/cases/cross_sentence/out\unresolved.log
+  tokens     D:/FuDan/fdurop/逻辑建树评估_2026-11-26/cases/cross_sentence/out\sentences.tok.txt
+
+=== lexicon
+formulas scanned      : 3
+symbols               : 2
+decided by LaTeX layer: 0
+left to paper layer   : 0 constructions
+  settled by the paper: 0
+  settled by answers  : 0
+  open (unanswered)   : 0
+written               : D:/FuDan/fdurop/逻辑建树评估_2026-11-26/cases/cross_sentence/out/paper_lexicon.json
+
+=== formula roles
+from judgements_roles.json: 0 applied, 125 skipped, 0 stale (paper sha256-5567bb582045c7b98b92aa2fed876b36901b5027876589fc5e993af17f74760f)
+candidates            : 1 formulas in 1 sentences
+answered              : 0
+pending               : 1 -> D:/FuDan/fdurop/逻辑建树评估_2026-11-26/cases/cross_sentence/out/role_todo.json
+role changed          : 0
+written               : D:/FuDan/fdurop/逻辑建树评估_2026-11-26/cases/cross_sentence/out/roles.json
+Rule/model comparisons: 0 confirmed, 0 disagreements, 0 undecided -> D:\FuDan\fdurop\逻辑建树评估_2026-11-26\cases\cross_sentence\out\rule_reviews.json
+human table: 0 name(s) -> D:/FuDan/fdurop/逻辑建树评估_2026-11-26/cases/cross_sentence/out/human_todo.json
+human table: 0 role(s) -> D:/FuDan/fdurop/逻辑建树评估_2026-11-26/cases/cross_sentence/out/human_todo.json
+
+=== fidelity gate
+  verify_formulas rc=0
+
+=== output checks (RULES.md)
+
+issues written: D:/FuDan/fdurop/逻辑建树评估_2026-11-26/cases/cross_sentence/out\issues.json
+issues: none
+human table: 0 strategy/source item(s) -> D:/FuDan/fdurop/逻辑建树评估_2026-11-26/cases/cross_sentence/out/human_todo.json
+  role_todo.json: 0 required, 1 optional
+
+=== summary
+  status         : clean
+  sentences      : 2
+  formulas       : 3
+  constructions  : 0 | open: 0
+  answers        : constructions -, slots -, boundaries -
+  unknown names  : none
+  unresolved     : 0
+
+
+wrote D:/FuDan/fdurop/逻辑建树评估_2026-11-26/cases/cross_sentence/out/normalized.tex

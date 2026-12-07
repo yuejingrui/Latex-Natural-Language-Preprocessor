@@ -1,0 +1,37 @@
+{
+  "paper": "sha256-5567bb582045c7b98b92aa2fed876b36901b5027876589fc5e993af17f74760f",
+  "notation_definitions": [],
+  "readings": [
+    "apply",
+    "multiply",
+    "label",
+    "index"
+  ],
+  "summary": {
+    "formulas": 3,
+    "side_conditions": 0,
+    "symbols": 2,
+    "decided_by_latex_layer": {},
+    "constructions": 0,
+    "settled_by_paper": 0,
+    "settled": 0,
+    "open": 0
+  },
+  "constructions": {},
+  "operators": {},
+  "unknown_commands": {},
+  "known_outside_the_table": {},
+  "symbols": {
+    "x": {
+      "count": 3,
+      "first": "MATH1"
+    },
+    "\\mathbb R": {
+      "count": 1,
+      "first": "MATH1"
+    }
+  },
+  "overridden_by_paper": [],
+  "source_file": "d:\\fudan\\fdurop\\逻辑建树评估_2026-11-26\\cases\\cross_sentence\\input.tex",
+  "answers_applied": []
+}

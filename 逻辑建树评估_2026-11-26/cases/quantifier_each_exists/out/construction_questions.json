@@ -1,0 +1,15 @@
+{
+  "instructions": "Fill 'answer' for every item with one of the allowed readings, or leave it null. Use 'note' to record the evidence (a line number, a definition, a sentence). Then run: python3 lexicon.py --merge-answers <this file> <formulas.json>",
+  "allowed_readings": [
+    "apply",
+    "multiply",
+    "label",
+    "index"
+  ],
+  "meta": {
+    "paper": "sha256-b3163ad151761b9dd32f850c7292e26d74fdc2115f493cefeed913133e62deb7",
+    "source_file": "d:\\fudan\\fdurop\\逻辑建树评估_2026-11-26\\cases\\quantifier_each_exists\\input.tex",
+    "open": 0
+  },
+  "items": []
+}

@@ -1,0 +1,22 @@
+{
+  "kept_macros": {},
+  "input": "D:/FuDan/fdurop/逻辑建树评估_2026-11-26/cases/footnote_assumption/input.tex",
+  "paper_id": "sha256-b366152ce7da302db70bb44366d14e2dca382c0367e74a9f0ce4eb3fb9a21a60",
+  "manual_names": {},
+  "input_chars": 216,
+  "output_chars": 437,
+  "stats": {
+    "content_preserved:footnote": 1,
+    "env_statement:theorem": 1
+  },
+  "unknown_envs": {},
+  "outside_vocabulary": {},
+  "outside_math_vocabulary": {},
+  "vocabulary_scope_version": 2,
+  "labels_unrendered": {},
+  "source_sha256": {
+    "input.tex": "bc7e4c35fdff179d81cf342c49b8cb79b7651ffecfb0d53b9b1d5b2d2aecdd7f"
+  },
+  "source_evidence": "source_evidence.json",
+  "source_evidence_sha256": "5c550a32caf7d411f65345cabf096f6f3f9fecd644201249180cc86913def384"
+}

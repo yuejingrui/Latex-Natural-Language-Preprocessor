@@ -1,0 +1,364 @@
+[
+  {
+    "id": "MATH1",
+    "raw": "f:\\mathbb{R}\\rightarrow\\mathbb{R}",
+    "expanded": "f:\\mathbb{R}\\rightarrow\\mathbb{R}",
+    "kind": "inline",
+    "role": "term",
+    "env": null,
+    "label": null,
+    "affix": null,
+    "trailing_punct": "",
+    "side_conditions": [],
+    "text_slots": [],
+    "top_relation": null,
+    "flags": [],
+    "unit": "prose#1",
+    "context_before": "Let",
+    "context_after": "and $a\\in\\mathbb{R}$. The function $f$",
+    "ref_target": null,
+    "ref_kind": null
+  },
+  {
+    "id": "MATH2",
+    "raw": "a\\in\\mathbb{R}",
+    "expanded": "a\\in\\mathbb{R}",
+    "kind": "inline",
+    "role": "proposition",
+    "env": null,
+    "label": null,
+    "affix": null,
+    "trailing_punct": "",
+    "side_conditions": [],
+    "text_slots": [],
+    "top_relation": {
+      "symbol": "∈",
+      "lhs": "a",
+      "rhs": "\\mathbb{R}"
+    },
+    "flags": [],
+    "unit": "prose#1",
+    "context_before": "Let MATH1 and",
+    "context_after": ". The function $f$ is continuous at $a$",
+    "ref_target": null,
+    "ref_kind": null,
+    "extracted_top_relation": {
+      "symbol": "∈",
+      "lhs": "a",
+      "rhs": "\\mathbb{R}"
+    },
+    "logical_relations": [
+      {
+        "symbol": "∈",
+        "lhs": "a",
+        "rhs": "\\mathbb{R}"
+      }
+    ],
+    "structure_reviews": {
+      "relation": {
+        "anchor": "39b58e01212a27c03b004aeced399b98fc23172190718ab7c241673052c6ddc3",
+        "proposal": [
+          {
+            "symbol": "∈",
+            "lhs": "a",
+            "rhs": "\\mathbb{R}"
+          }
+        ],
+        "source": "reference",
+        "reason": "核对公式关系和操作数"
+      }
+    }
+  },
+  {
+    "id": "MATH3",
+    "raw": "f",
+    "expanded": "f",
+    "kind": "inline",
+    "role": "term",
+    "env": null,
+    "label": null,
+    "affix": null,
+    "trailing_punct": "",
+    "side_conditions": [],
+    "text_slots": [],
+    "top_relation": null,
+    "flags": [],
+    "unit": "prose#1",
+    "context_before": "Let MATH1 and MATH2. The function",
+    "context_after": "is continuous at $a$ if and only if for",
+    "ref_target": null,
+    "ref_kind": null
+  },
+  {
+    "id": "MATH4",
+    "raw": "a",
+    "expanded": "a",
+    "kind": "inline",
+    "role": "term",
+    "env": null,
+    "label": null,
+    "affix": null,
+    "trailing_punct": "",
+    "side_conditions": [],
+    "text_slots": [],
+    "top_relation": null,
+    "flags": [],
+    "unit": "prose#1",
+    "context_before": "Let MATH1 and MATH2. The function MATH3 is continuous at",
+    "context_after": "if and only if for every $\\varepsilon>0",
+    "ref_target": null,
+    "ref_kind": null
+  },
+  {
+    "id": "MATH5",
+    "raw": "\\varepsilon>0",
+    "expanded": "\\varepsilon>0",
+    "kind": "inline",
+    "role": "proposition",
+    "env": null,
+    "label": null,
+    "affix": null,
+    "trailing_punct": "",
+    "side_conditions": [],
+    "text_slots": [],
+    "top_relation": {
+      "symbol": ">",
+      "lhs": "\\varepsilon",
+      "rhs": "0"
+    },
+    "flags": [],
+    "unit": "prose#1",
+    "context_before": "H1 and MATH2. The function MATH3 is continuous at MATH4 if and only if for every",
+    "context_after": "there exists $\\delta>0$ such that for e",
+    "ref_target": null,
+    "ref_kind": null,
+    "extracted_top_relation": {
+      "symbol": ">",
+      "lhs": "\\varepsilon",
+      "rhs": "0"
+    },
+    "logical_relations": [
+      {
+        "symbol": ">",
+        "lhs": "\\varepsilon",
+        "rhs": "0"
+      }
+    ],
+    "structure_reviews": {
+      "relation": {
+        "anchor": "ae6eaa947ccebadc5d34e4e00d44e64a21db799d294b56816eae17bfc7d17123",
+        "proposal": [
+          {
+            "symbol": ">",
+            "lhs": "\\varepsilon",
+            "rhs": "0"
+          }
+        ],
+        "source": "reference",
+        "reason": "核对公式关系和操作数"
+      }
+    }
+  },
+  {
+    "id": "MATH6",
+    "raw": "\\delta>0",
+    "expanded": "\\delta>0",
+    "kind": "inline",
+    "role": "proposition",
+    "env": null,
+    "label": null,
+    "affix": null,
+    "trailing_punct": "",
+    "side_conditions": [],
+    "text_slots": [],
+    "top_relation": {
+      "symbol": ">",
+      "lhs": "\\delta",
+      "rhs": "0"
+    },
+    "flags": [],
+    "unit": "prose#1",
+    "context_before": "unction MATH3 is continuous at MATH4 if and only if for every MATH5 there exists",
+    "context_after": "such that for every $x\\in\\mathbb{R}$, i",
+    "ref_target": null,
+    "ref_kind": null,
+    "extracted_top_relation": {
+      "symbol": ">",
+      "lhs": "\\delta",
+      "rhs": "0"
+    },
+    "logical_relations": [
+      {
+        "symbol": ">",
+        "lhs": "\\delta",
+        "rhs": "0"
+      }
+    ],
+    "structure_reviews": {
+      "relation": {
+        "anchor": "e884a0aacd09ea17f5a1906cbb4ccb6af5267631ffef9ebf45918b7bf852ca53",
+        "proposal": [
+          {
+            "symbol": ">",
+            "lhs": "\\delta",
+            "rhs": "0"
+          }
+        ],
+        "source": "reference",
+        "reason": "核对公式关系和操作数"
+      }
+    }
+  },
+  {
+    "id": "MATH7",
+    "raw": "x\\in\\mathbb{R}",
+    "expanded": "x\\in\\mathbb{R}",
+    "kind": "inline",
+    "role": "constraint",
+    "env": null,
+    "label": null,
+    "affix": null,
+    "trailing_punct": "",
+    "side_conditions": [],
+    "text_slots": [],
+    "top_relation": {
+      "symbol": "∈",
+      "lhs": "x",
+      "rhs": "\\mathbb{R}"
+    },
+    "flags": [
+      "constraint_from_trigger"
+    ],
+    "unit": "prose#1",
+    "context_before": "s at MATH4 if and only if for every MATH5 there exists MATH6 such that for every",
+    "context_after": ", if $|x-a|<\\delta$, then $|f(x)-f(a)|<\\",
+    "ref_target": null,
+    "ref_kind": null,
+    "extracted_top_relation": {
+      "symbol": "∈",
+      "lhs": "x",
+      "rhs": "\\mathbb{R}"
+    },
+    "logical_relations": [
+      {
+        "symbol": "∈",
+        "lhs": "x",
+        "rhs": "\\mathbb{R}"
+      }
+    ],
+    "structure_reviews": {
+      "relation": {
+        "anchor": "51d5df72a732cd0baf3d112368505b3886296b46937b6bfd0ebd4d4b6774b96c",
+        "proposal": [
+          {
+            "symbol": "∈",
+            "lhs": "x",
+            "rhs": "\\mathbb{R}"
+          }
+        ],
+        "source": "reference",
+        "reason": "核对公式关系和操作数"
+      }
+    }
+  },
+  {
+    "id": "MATH8",
+    "raw": "|x-a|<\\delta",
+    "expanded": "|x-a|<\\delta",
+    "kind": "inline",
+    "role": "proposition",
+    "env": null,
+    "label": null,
+    "affix": null,
+    "trailing_punct": "",
+    "side_conditions": [],
+    "text_slots": [],
+    "top_relation": {
+      "symbol": "<",
+      "lhs": "|x-a|",
+      "rhs": "\\delta"
+    },
+    "flags": [],
+    "unit": "prose#1",
+    "context_before": " if and only if for every MATH5 there exists MATH6 such that for every MATH7, if",
+    "context_after": ", then $|f(x)-f(a)|<\\varepsilon$.",
+    "ref_target": null,
+    "ref_kind": null,
+    "extracted_top_relation": {
+      "symbol": "<",
+      "lhs": "|x-a|",
+      "rhs": "\\delta"
+    },
+    "logical_relations": [
+      {
+        "symbol": "<",
+        "lhs": "|x-a|",
+        "rhs": "\\delta"
+      }
+    ],
+    "structure_reviews": {
+      "relation": {
+        "anchor": "ee96fd2be25c1d13d9dc9c8a682ed28474d964288ead57ddbe871a460557737b",
+        "proposal": [
+          {
+            "symbol": "<",
+            "lhs": "|x-a|",
+            "rhs": "\\delta"
+          }
+        ],
+        "source": "reference",
+        "reason": "核对公式关系和操作数"
+      }
+    }
+  },
+  {
+    "id": "MATH9",
+    "raw": "|f(x)-f(a)|<\\varepsilon",
+    "expanded": "|f(x)-f(a)|<\\varepsilon",
+    "kind": "inline",
+    "role": "proposition",
+    "env": null,
+    "label": null,
+    "affix": null,
+    "trailing_punct": "",
+    "side_conditions": [],
+    "text_slots": [],
+    "top_relation": {
+      "symbol": "<",
+      "lhs": "|f(x)-f(a)|",
+      "rhs": "\\varepsilon"
+    },
+    "flags": [],
+    "unit": "prose#1",
+    "context_before": " if for every MATH5 there exists MATH6 such that for every MATH7, if MATH8, then",
+    "context_after": ".",
+    "ref_target": null,
+    "ref_kind": null,
+    "extracted_top_relation": {
+      "symbol": "<",
+      "lhs": "|f(x)-f(a)|",
+      "rhs": "\\varepsilon"
+    },
+    "logical_relations": [
+      {
+        "symbol": "<",
+        "lhs": "|f(x)-f(a)|",
+        "rhs": "\\varepsilon"
+      }
+    ],
+    "structure_reviews": {
+      "relation": {
+        "anchor": "66c210edc368f26587984e699da0a393333f6fd6246a71db9fa99e27a2b0c6ca",
+        "proposal": [
+          {
+            "symbol": "<",
+            "lhs": "|f(x)-f(a)|",
+            "rhs": "\\varepsilon"
+          }
+        ],
+        "source": "reference",
+        "reason": "核对公式关系和操作数"
+      }
+    }
+  }
+]

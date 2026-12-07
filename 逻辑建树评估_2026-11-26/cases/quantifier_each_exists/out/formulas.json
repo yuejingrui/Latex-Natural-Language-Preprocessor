@@ -1,0 +1,154 @@
+[
+  {
+    "id": "MATH1",
+    "raw": "x\\in\\mathbb{R}",
+    "expanded": "x\\in\\mathbb{R}",
+    "kind": "inline",
+    "role": "constraint",
+    "env": null,
+    "label": null,
+    "affix": null,
+    "trailing_punct": "",
+    "side_conditions": [],
+    "text_slots": [],
+    "top_relation": {
+      "symbol": "∈",
+      "lhs": "x",
+      "rhs": "\\mathbb{R}"
+    },
+    "flags": [
+      "constraint_from_trigger"
+    ],
+    "unit": "theorem#1",
+    "context_before": "For every",
+    "context_after": ", there exists $y\\in\\mathbb{R}$ such tha",
+    "ref_target": null,
+    "ref_kind": null,
+    "extracted_top_relation": {
+      "symbol": "∈",
+      "lhs": "x",
+      "rhs": "\\mathbb{R}"
+    },
+    "logical_relations": [
+      {
+        "symbol": "∈",
+        "lhs": "x",
+        "rhs": "\\mathbb{R}"
+      }
+    ],
+    "structure_reviews": {
+      "relation": {
+        "anchor": "5561d5320309fe464671915d3f7b30bfd13f32b56518c7bdff599d3c8862912e",
+        "proposal": [
+          {
+            "symbol": "∈",
+            "lhs": "x",
+            "rhs": "\\mathbb{R}"
+          }
+        ],
+        "source": "reference",
+        "reason": "核对公式关系和操作数"
+      }
+    }
+  },
+  {
+    "id": "MATH2",
+    "raw": "y\\in\\mathbb{R}",
+    "expanded": "y\\in\\mathbb{R}",
+    "kind": "inline",
+    "role": "proposition",
+    "env": null,
+    "label": null,
+    "affix": null,
+    "trailing_punct": "",
+    "side_conditions": [],
+    "text_slots": [],
+    "top_relation": {
+      "symbol": "∈",
+      "lhs": "y",
+      "rhs": "\\mathbb{R}"
+    },
+    "flags": [],
+    "unit": "theorem#1",
+    "context_before": "For every MATH1, there exists",
+    "context_after": "such that $y>x$.",
+    "ref_target": null,
+    "ref_kind": null,
+    "extracted_top_relation": {
+      "symbol": "∈",
+      "lhs": "y",
+      "rhs": "\\mathbb{R}"
+    },
+    "logical_relations": [
+      {
+        "symbol": "∈",
+        "lhs": "y",
+        "rhs": "\\mathbb{R}"
+      }
+    ],
+    "structure_reviews": {
+      "relation": {
+        "anchor": "a5dd57f80b833ea721b507481309c4d6e4d23acf4e9179444123c2facb228ce3",
+        "proposal": [
+          {
+            "symbol": "∈",
+            "lhs": "y",
+            "rhs": "\\mathbb{R}"
+          }
+        ],
+        "source": "reference",
+        "reason": "核对公式关系和操作数"
+      }
+    }
+  },
+  {
+    "id": "MATH3",
+    "raw": "y>x",
+    "expanded": "y>x",
+    "kind": "inline",
+    "role": "proposition",
+    "env": null,
+    "label": null,
+    "affix": null,
+    "trailing_punct": "",
+    "side_conditions": [],
+    "text_slots": [],
+    "top_relation": {
+      "symbol": ">",
+      "lhs": "y",
+      "rhs": "x"
+    },
+    "flags": [],
+    "unit": "theorem#1",
+    "context_before": "For every MATH1, there exists MATH2 such that",
+    "context_after": ".",
+    "ref_target": null,
+    "ref_kind": null,
+    "extracted_top_relation": {
+      "symbol": ">",
+      "lhs": "y",
+      "rhs": "x"
+    },
+    "logical_relations": [
+      {
+        "symbol": ">",
+        "lhs": "y",
+        "rhs": "x"
+      }
+    ],
+    "structure_reviews": {
+      "relation": {
+        "anchor": "0c0e4ad0ee572c15a0d205c49c0bb059e39a46ce678767896fb820f206ee0d81",
+        "proposal": [
+          {
+            "symbol": ">",
+            "lhs": "y",
+            "rhs": "x"
+          }
+        ],
+        "source": "reference",
+        "reason": "核对公式关系和操作数"
+      }
+    }
+  }
+]

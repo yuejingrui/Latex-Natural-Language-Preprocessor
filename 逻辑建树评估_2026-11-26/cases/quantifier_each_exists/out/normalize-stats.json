@@ -1,0 +1,21 @@
+{
+  "kept_macros": {},
+  "input": "D:/FuDan/fdurop/逻辑建树评估_2026-11-26/cases/quantifier_each_exists/input.tex",
+  "paper_id": "sha256-b3163ad151761b9dd32f850c7292e26d74fdc2115f493cefeed913133e62deb7",
+  "manual_names": {},
+  "input_chars": 226,
+  "output_chars": 118,
+  "stats": {
+    "env_statement:theorem": 1
+  },
+  "unknown_envs": {},
+  "outside_vocabulary": {},
+  "outside_math_vocabulary": {},
+  "vocabulary_scope_version": 2,
+  "labels_unrendered": {},
+  "source_sha256": {
+    "input.tex": "98908153f781f526ff15cdf79ebc47f336fc3d6eeb176ae65fbda189931f840e"
+  },
+  "source_evidence": "source_evidence.json",
+  "source_evidence_sha256": "d3849daf63a7ab7809181c8a28511b143bca91e3ebdec527e368e3d181bf85bd"
+}

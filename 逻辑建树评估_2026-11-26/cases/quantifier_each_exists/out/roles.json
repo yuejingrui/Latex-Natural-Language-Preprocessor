@@ -1,0 +1,17 @@
+{
+  "paper": "sha256-b3163ad151761b9dd32f850c7292e26d74fdc2115f493cefeed913133e62deb7",
+  "summary": {
+    "candidates": 0,
+    "sentences": 0,
+    "answered": 0,
+    "changed": 0,
+    "unsure": 0,
+    "groups_with_conflicting_answers": {}
+  },
+  "allowed_answers": [
+    "constraint",
+    "proposition",
+    "unsure"
+  ],
+  "roles": {}
+}

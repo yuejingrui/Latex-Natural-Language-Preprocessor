@@ -1,0 +1,8 @@
+{
+ "_about": "Every place the pipeline let something through, one entry per site, with the destination fixed in data/issue_kinds.json.",
+ "counts": {},
+ "sizes": {},
+ "hard": 0,
+ "kinds": {},
+ "entries": []
+}

@@ -1,0 +1,129 @@
+{
+  "root": "n0",
+  "nodes": [
+    {
+      "node_id": "n0",
+      "kind": "Statement",
+      "children": [],
+      "source": "s1",
+      "evidence": "explicit_text",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n1",
+      "kind": "Operator",
+      "operator_name": "Add",
+      "arguments": [
+        {
+          "node_id": "v1",
+          "kind": "Const",
+          "value": "2",
+          "source": "s1",
+          "status": "resolved"
+        },
+        {
+          "node_id": "v2",
+          "kind": "Const",
+          "value": "3",
+          "source": "s1",
+          "status": "resolved"
+        }
+      ],
+      "binders": [],
+      "type": "Real",
+      "source": "s1",
+      "evidence": "formula",
+      "status": "resolved"
+    },
+    {
+      "node_id": "n2",
+      "kind": "Operator",
+      "operator_name": "Eq",
+      "arguments": [
+        {
+          "node_id": "n1"
+        },
+        {
+          "node_id": "v3",
+          "kind": "Const",
+          "value": "5",
+          "source": "s1",
+          "status": "resolved"
+        }
+      ],
+      "binders": [],
+      "type": "Bool",
+      "source": "s1",
+      "evidence": "formula",
+      "status": "resolved"
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "e1",
+      "from": "n0",
+      "to": "n2",
+      "kind": "formula",
+      "index": 0,
+      "source": "s1"
+    },
+    {
+      "edge_id": "e2",
+      "from": "n2",
+      "to": "v1",
+      "kind": "arg",
+      "index": 0,
+      "source": "s1"
+    },
+    {
+      "edge_id": "e3",
+      "from": "n2",
+      "to": "v2",
+      "kind": "arg",
+      "index": 1,
+      "source": "s1"
+    },
+    {
+      "edge_id": "e4",
+      "from": "n2",
+      "to": "v3",
+      "kind": "arg",
+      "index": 2,
+      "source": "s1"
+    }
+  ],
+  "objects": [
+    {
+      "object_id": "v1",
+      "display_name": "2",
+      "type": "Const",
+      "binder_id": null,
+      "scope": "global",
+      "source": "s1",
+      "status": "resolved"
+    },
+    {
+      "object_id": "v2",
+      "display_name": "3",
+      "type": "Const",
+      "binder_id": null,
+      "scope": "global",
+      "source": "s1",
+      "status": "resolved"
+    },
+    {
+      "object_id": "v3",
+      "display_name": "5",
+      "type": "Const",
+      "binder_id": null,
+      "scope": "global",
+      "source": "s1",
+      "status": "resolved"
+    }
+  ],
+  "status": "resolved",
+  "source": {
+    "s1": "2+3=5"
+  },
+  "alternatives": []
+}

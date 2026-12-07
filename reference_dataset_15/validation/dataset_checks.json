@@ -1,0 +1,23 @@
+{
+  "records": 15,
+  "ids": [
+    "p01",
+    "p02",
+    "p03",
+    "p04",
+    "p05",
+    "p06",
+    "p07",
+    "p08",
+    "p09",
+    "p10",
+    "p11",
+    "p12",
+    "p13",
+    "p14",
+    "p15"
+  ],
+  "source_hashes_match_checked_files": true,
+  "all_typechecks_exit_zero": true,
+  "all_main_theorems_have_explicit_sorry": true
+}

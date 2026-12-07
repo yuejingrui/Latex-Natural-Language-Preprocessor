@@ -1,0 +1,21 @@
+{
+  "kept_macros": {},
+  "input": "D:/FuDan/fdurop/逻辑建树评估_2026-11-26/cases/cross_sentence/input.tex",
+  "paper_id": "sha256-5567bb582045c7b98b92aa2fed876b36901b5027876589fc5e993af17f74760f",
+  "manual_names": {},
+  "input_chars": 197,
+  "output_chars": 89,
+  "stats": {
+    "env_statement:theorem": 1
+  },
+  "unknown_envs": {},
+  "outside_vocabulary": {},
+  "outside_math_vocabulary": {},
+  "vocabulary_scope_version": 2,
+  "labels_unrendered": {},
+  "source_sha256": {
+    "input.tex": "ee686546eccac3253c3c65d6f2850470b55536730e6c5ef871179187f68a8f64"
+  },
+  "source_evidence": "source_evidence.json",
+  "source_evidence_sha256": "691ca777f05a259ee652146c5de18efe53cfac09318b15964cb7a84d93e0753d"
+}
