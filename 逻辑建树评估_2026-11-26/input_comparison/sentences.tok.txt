@@ -1,2 +1,0 @@
-Let MATH1 and MATH2 .
-The function MATH3 is continuous at MATH4 if and only if for every MATH5 there exists MATH6 such that for every MATH7 , if MATH8 , then MATH9 .

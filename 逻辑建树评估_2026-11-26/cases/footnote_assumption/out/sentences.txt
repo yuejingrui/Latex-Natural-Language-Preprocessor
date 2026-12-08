@@ -1,3 +1,0 @@
-Let MATH1 REF1.
-Then MATH2.
-Assume also MATH3.
