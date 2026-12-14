@@ -65,6 +65,30 @@ class PipelineTests(TestCase):
         case=load_case(self.config,'new','trial')
         self.assertFalse(decide(case,retrieve(case)))
 
+    def test_build_uses_returned_run_without_formal_config(self):
+        self.fixture('fresh','Goal')
+        save(self.cfg,dict(baseline='example',rounds={'trial':'text'},project='lean'))
+        opts=dict(build_formal=True,project=None,timeout=90,unfold=[],ids=['fresh'])
+        vars(self.args).update(opts)
+        generated=self.root/'saved'
+        with patch('formal_pipeline.run_pipeline.build',return_value=generated) as build, \
+                patch('formal_pipeline.validate_run.validate',return_value=True) as validate:
+            code,folder=self.run_cli()
+        build.assert_called_once_with(project=self.root/'lean',ids=['fresh'],timeout=90,unfold=[])
+        validate.assert_called_once_with(generated)
+        self.assertEqual(code,0)
+        self.assertEqual(read(folder/'manifest.json')['formal'],str(generated))
+
+    def test_build_failure_never_uses_the_old_tree(self):
+        self.fixture('existing','K')
+        vars(self.args).update(build_formal=True,project=self.root,timeout=90,unfold=[])
+        for generated in (None, self.root/'saved'):
+            with patch('formal_pipeline.run_pipeline.build',return_value=generated), \
+                    patch('formal_pipeline.validate_run.validate',return_value=False), \
+                    patch('run.load_case') as load, self.assertRaises(ValueError):
+                self.run_cli()
+            load.assert_not_called()
+
     def test_tree_cycle_is_rejected(self):
         path=self.fixture('cyclic','Top')/'conclusion/conclusion.json'
         data=read(path)

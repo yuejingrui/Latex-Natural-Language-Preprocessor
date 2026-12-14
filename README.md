@@ -4,7 +4,11 @@
 
 2026-12-14 的交付结果来自 30 份真实模型回复，按修订后的范围校验规则离线重放。167 个块合计 148 个判定组，136 块已定位、28 块部分定位、3 块未判定。[汇总与验证码](examples/20261214-192758-e16c7443/report.md)　[旧候选对照](examples/20261214-192758-e16c7443/evaluation.md)　[两轮原文区间](examples/20261214-192758-e16c7443/stability.md)　[核验记录](examples/20261214-192758-e16c7443/verification.json)
 
-本模块读入已经切好的逻辑块和已经导出的 Lean 形式树，输出一组原文块对应哪些形式位置、为什么选择这个范围、哪些内容仍不能确定。整条流程可以自动运行，审阅页只供查阅。这里的“已定位”限定在当前提供的定义层级，不能据此推断命题等价、翻译保真或证明正确。
+本模块将已切分的自然语言逻辑块匹配到 Lean 子树，可直接建树，也可读取已有形式树。对应表记录选取范围、依据和未判定部分。这里的“已定位”限定在当前提供的定义层级，不能据此推断命题等价、翻译保真或证明正确。
+
+## 从 Lean 建树到匹配
+
+[formal_pipeline](formal_pipeline/README.md) 从已编译的 Lean 工程提取声明、假设、量词和局部绑定，生成结论子树并核验。准备好自然语言分块和工程后，在根目录运行 `python -B -X utf8 run.py --build-formal --mode program` 即可用本次新树生成对应表。改用 `--mode flash` 可让模型判断剩余项。省略 `--build-formal` 时沿用配置中的已有形式树。仅安装 Lean 4.36.0 和 Python 后，可用 `python -B -X utf8 formal_pipeline/test_end_to_end.py` 跑通独立示例。
 
 [运行入口](run.py)　[提示词](prompts/match.md)　[模型调用说明](模型调用说明.md)　[修改前的错误审阅](审阅记录.md)　[测试与已知问题](测试与已知问题.md)
 
@@ -104,7 +108,7 @@ python -B -X utf8 evaluate.py $replayed
 
 自然语言读取 sentences、prefix、blocks、role、declaration_spans、subject_from 和 relations。形式侧读取 external_components、blocks、relations、root、scope、references、occurrences 等。`structure.json` 中的 natural_language 用作原文。原文位置 source_span 按 Unicode 码点从零计数、左闭右开，span 去除空白后计数。
 
-默认 `--view auto` 优先已有的一层展开，否则保留原视图。`--view original` 强制原视图，`--view expanded` 在没有展开输入时会报告缺失。视图由上游提供，本模块不执行定义展开。
+默认 `--view auto` 优先已有的一层展开，否则保留原视图。`--view original` 强制原视图，`--view expanded` 在没有展开输入时会报告缺失。建树时可用 `--unfold` 指定允许展开一层的定义全名。
 
 ## 结果文件
 

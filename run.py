@@ -20,9 +20,10 @@ ROOT = Path(__file__).resolve().parent
 ZONE = timezone(timedelta(hours=8))
 
 
-def load_config(path):
+def load_config(path, *, build_formal=False):
     cfg = read(path)
-    cfg['formal'] = (path.parent / cfg['formal']).resolve()
+    if not build_formal:
+        cfg['formal'] = (path.parent / cfg['formal']).resolve()
     cfg['rounds'] = {identifier(k): (path.parent / v).resolve() for k,v in cfg['rounds'].items()}
     return cfg
 
@@ -101,9 +102,24 @@ def execute(args, output_root=ROOT):
     bridge = Flash(args.launcher)
     manifest = dict(mode=args.mode, status='running', cases=[], start=datetime.now(ZONE).isoformat())
     try:
-        cfg = load_config(args.config)
-        ids = args.ids or sorted(d.name for d in cfg['formal'].iterdir() if d.is_dir() and (d/'structure.json').is_file())
+        building = getattr(args, 'build_formal', False)
+        cfg = load_config(args.config, build_formal=building)
         rounds = args.rounds or list(cfg['rounds'])
+        if building:
+            from formal_pipeline.run_pipeline import build, PROJECT
+            from formal_pipeline.validate_run import validate
+            project = args.project or (args.config.parent / cfg['project'] if cfg.get('project') else PROJECT)
+            check(rounds and set(rounds) <= cfg['rounds'].keys() and len(set(rounds))==len(rounds), '轮次无效或重复')
+            if args.ids:
+                check(len(set(args.ids)) == len(args.ids), '题号重复')
+                for key in args.ids:
+                    identifier(key)
+            generated = build(project=project, ids=args.ids, timeout=args.timeout, unfold=args.unfold)
+            check(generated is not None, '形式建树失败，详见 formal_pipeline/runs 下本次报告')
+            manifest['formal_build'] = str(generated)
+            check(validate(generated), f'形式树校验失败，详见 {generated / "validation.md"}')
+            cfg['formal'] = generated
+        ids = args.ids or sorted(d.name for d in cfg['formal'].iterdir() if d.is_dir() and (d/'structure.json').is_file())
         check(ids and rounds and set(rounds) <= cfg['rounds'].keys(), '没有题目或轮次无效')
         check(len(set(ids)) == len(ids) and len(set(rounds)) == len(rounds), '题号或轮次重复')
         for k in [*ids,*rounds]:
@@ -166,7 +182,15 @@ def cli():
     ap.add_argument('--mode', choices=['program','flash','replay','resume'], default='program')
     ap.add_argument('--replay', type=Path)
     ap.add_argument('--launcher', type=Path, default=LAUNCHER)
+    ap.add_argument('--build-formal', action='store_true', help='先从 Lean 工程建树并核验，再匹配本次生成的结果')
+    ap.add_argument('--project', type=Path, help='已编译的 Lean 工程目录，配合 --build-formal')
+    ap.add_argument('--timeout', type=int, default=1200, help='每个 Lean 进程的超时秒数')
+    ap.add_argument('--unfold', nargs='*', help='一层展开的定义全名，留空关闭展开')
     args = ap.parse_args()
+    if not args.build_formal and (args.project or args.unfold is not None):
+        ap.error('--project 和 --unfold 需要 --build-formal')
+    if args.timeout <= 0:
+        ap.error('--timeout 必须为正整数')
     if (args.mode in {'replay','resume'}) != bool(args.replay):
         ap.error('离线重放 replay 或补跑 resume 须指定 --replay 目录')
     return execute(args)

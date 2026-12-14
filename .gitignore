@@ -1,5 +1,12 @@
 /runs/
 /latest.json
+/formal_pipeline/runs/
+/formal_pipeline/test-runs/
+/formal_pipeline/fixture-*/
+/formal_pipeline/latest.json
+*.olean
+*.ilean
+.lake/
 __pycache__/
 *.py[cod]
 *.tmp
