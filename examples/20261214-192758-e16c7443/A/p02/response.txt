@@ -1,0 +1,10 @@
+✅ 回答好了。验证码:QC4E-NAN
+
+DeepSeek 的回答:
+────────────
+{"matches":[{"blocks":["b1"],"targets":["parameter.0","parameter.1","parameter.2","parameter.3"],"status":"matched","reason":"原文首次明写 φ: M→N 且为 C^∞：M、N 对应流形声明，φ 对应映射声明，C^∞ 对应光滑映射条件。","remaining":""},{"blocks":["b2"],"targets":["parameter.4","parameter.5","parameter.8","parameter.9"],"status":"matched","reason":"X、X1 对应 M 上的向量场声明，smooth vector fields 分别对应其光滑向量场条件；M 已在 b1 首次出现，此处不重复取。","remaining":""},{"blocks":["b3"],"targets":["parameter.6","parameter.7","parameter.10","parameter.11"],"status":"matched","reason":"Y、Y1 对应 N 上的向量场声明，smooth vector fields 分别对应其光滑向量场条件；N 已在 b1 首次出现，此处不重复取。","remaining":""},{"blocks":["b6"],"targets":["A"],"status":"matched","reason":"结论中的 [X,X1] 与 [Y,Y1] 是两次李括号，整体恰为 Related M N φ [X,X1] [Y,Y1]，对应结论子树 A。","remaining":""}]}
+
+[deepseek: deepseek-flash | 2167 in / 1508 out]
+────────────
+
+向用户报告时请附上验证码 QC4E-NAN。

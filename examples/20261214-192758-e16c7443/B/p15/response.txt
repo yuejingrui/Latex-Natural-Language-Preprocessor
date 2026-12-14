@@ -1,0 +1,10 @@
+✅ 回答好了。验证码:CH9A-FGM
+
+DeepSeek 的回答:
+────────────
+{"matches":[{"blocks":["b1"],"targets":["parameter.1","parameter.3","parameter.4","parameter.5"],"status":"matched","reason":"原文“Let H be a Hilbert space”首次引入 H；parameter.1 给出 H 的类型，parameter.3、parameter.4、parameter.5 分别给出范数加法群、内积空间和完备性，对应 Hilbert 空间的结构。","remaining":""},{"blocks":["b2"],"targets":["parameter.6"],"status":"matched","reason":"原文“T∈B(H)”首次引入算子 T；parameter.6 的 T : H →L[𝕜] H 正对应 H 上有界线性算子。","remaining":""},{"blocks":["b3"],"targets":["A"],"status":"matched","reason":"原文“T is compact”对应目录 A 的 IsCompactOperator ⇑T。","remaining":""},{"blocks":["b4"],"targets":["B"],"status":"matched","reason":"原文从“for every weakly convergent sequence x_n→x”到“Tx_n→Tx”同时给出序列与极限的量词、弱收敛条件及强收敛结论，完整对应 B 的整棵子树；B 内 C、D 承载由线性泛函刻画的弱收敛，E 承载强收敛。","remaining":""}]}
+
+[deepseek: deepseek-flash | 2114 in / 1810 out]
+────────────
+
+向用户报告时请附上验证码 CH9A-FGM。

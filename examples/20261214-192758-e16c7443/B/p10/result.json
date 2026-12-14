@@ -1,0 +1,3388 @@
+{
+  "case": {
+    "id": "p10",
+    "round": "B",
+    "title": "交换局部环上的有限生成平坦模",
+    "baseline": "v0.8.5-r3",
+    "nl": {
+      "blocks": [
+        {
+          "id": "b1",
+          "role": "declaration",
+          "text": "Let R be a commutative local ring,",
+          "subject_from": null,
+          "explanations": [],
+          "introduces_variable": true,
+          "declaration_spans": [
+            "R"
+          ],
+          "sentence": "s1",
+          "span": [
+            0,
+            28
+          ],
+          "source_span": [
+            0,
+            34
+          ],
+          "features": {
+            "symbols": [
+              "R"
+            ],
+            "index_bases": [],
+            "declared": [
+              "R"
+            ],
+            "terms": [
+              "commutative",
+              "local",
+              "ring"
+            ],
+            "operators": [],
+            "formulas": [],
+            "cues": []
+          }
+        },
+        {
+          "id": "b2",
+          "role": "declaration",
+          "text": "and let M be a finite flat module over R.",
+          "subject_from": null,
+          "explanations": [],
+          "introduces_variable": true,
+          "declaration_spans": [
+            "M"
+          ],
+          "sentence": "s1",
+          "span": [
+            28,
+            60
+          ],
+          "source_span": [
+            35,
+            76
+          ],
+          "features": {
+            "symbols": [
+              "M",
+              "R"
+            ],
+            "index_bases": [],
+            "declared": [
+              "M"
+            ],
+            "terms": [
+              "finite",
+              "flat",
+              "module"
+            ],
+            "operators": [],
+            "formulas": [],
+            "cues": []
+          }
+        },
+        {
+          "id": "b3",
+          "role": "conclusion",
+          "text": "M free.",
+          "subject_from": null,
+          "explanations": [],
+          "introduces_variable": false,
+          "declaration_spans": [],
+          "sentence": "s2",
+          "span": [
+            64,
+            70
+          ],
+          "source_span": [
+            82,
+            89
+          ],
+          "features": {
+            "symbols": [
+              "M"
+            ],
+            "index_bases": [],
+            "declared": [],
+            "terms": [
+              "free"
+            ],
+            "operators": [],
+            "formulas": [],
+            "cues": []
+          }
+        },
+        {
+          "id": "b4",
+          "role": "condition",
+          "text": "In fact, if x_1,...,x_n\\in M are elements of M whose residue classes are a basis of M/mM over R/m,",
+          "subject_from": null,
+          "explanations": [],
+          "introduces_variable": true,
+          "declaration_spans": [
+            "x_1,...,x_n"
+          ],
+          "sentence": "s3",
+          "span": [
+            70,
+            150
+          ],
+          "source_span": [
+            90,
+            188
+          ],
+          "features": {
+            "symbols": [
+              "M",
+              "R",
+              "m",
+              "x1",
+              "x_n"
+            ],
+            "index_bases": [
+              "x"
+            ],
+            "declared": [
+              "x1",
+              "x_n"
+            ],
+            "terms": [
+              "basis",
+              "classes",
+              "elements",
+              "fact",
+              "residue"
+            ],
+            "operators": [
+              "/",
+              "∈"
+            ],
+            "formulas": [
+              "x_n\\in M are elements of M whose residue classes are a basis of M/mM over R/m"
+            ],
+            "cues": [
+              "condition"
+            ]
+          }
+        },
+        {
+          "id": "b5",
+          "role": "conclusion",
+          "text": "then x_1,...,x_n form a basis of M over R.",
+          "subject_from": null,
+          "explanations": [],
+          "introduces_variable": false,
+          "declaration_spans": [],
+          "sentence": "s3",
+          "span": [
+            150,
+            184
+          ],
+          "source_span": [
+            189,
+            231
+          ],
+          "features": {
+            "symbols": [
+              "M",
+              "R",
+              "x1",
+              "x_n"
+            ],
+            "index_bases": [
+              "x"
+            ],
+            "declared": [],
+            "terms": [
+              "basis",
+              "form"
+            ],
+            "operators": [],
+            "formulas": [],
+            "cues": [
+              "result"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "id": "r1",
+          "kind": "implies",
+          "args": [
+            "b4",
+            "b5"
+          ],
+          "within": null
+        }
+      ],
+      "warnings": [],
+      "prefixes": {
+        "s1": "",
+        "s2": "Then",
+        "s3": ""
+      },
+      "source": "Let R be a commutative local ring, and let M be a finite flat module over R. Then M free. In fact, if x_1,...,x_n\\in M are elements of M whose residue classes are a basis of M/mM over R/m, then x_1,...,x_n form a basis of M over R.",
+      "issues": []
+    },
+    "views": {
+      "original": {
+        "view": "original",
+        "formula": "and(A, B)",
+        "roots": [
+          "A",
+          "B"
+        ],
+        "catalog": {
+          "parameter.0": {
+            "kind": "outer",
+            "role": "declaration",
+            "text": "R : Type u_1",
+            "expression": "Type u_1",
+            "units": [
+              "parameter.0"
+            ],
+            "paths": [
+              "parameter.0"
+            ],
+            "scope": [],
+            "refs": [],
+            "binders": [
+              "parameter.0"
+            ],
+            "within": null,
+            "predicate": null,
+            "children": [],
+            "mode": "type_or_context",
+            "features": {
+              "symbols": [
+                "R",
+                "u1"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "type"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": []
+            },
+            "names": [
+              "R"
+            ]
+          },
+          "parameter.1": {
+            "kind": "outer",
+            "role": "declaration",
+            "text": "M : Type u_2",
+            "expression": "Type u_2",
+            "units": [
+              "parameter.1"
+            ],
+            "paths": [
+              "parameter.1"
+            ],
+            "scope": [],
+            "refs": [],
+            "binders": [
+              "parameter.1"
+            ],
+            "within": null,
+            "predicate": null,
+            "children": [],
+            "mode": "type_or_context",
+            "features": {
+              "symbols": [
+                "M",
+                "u2"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "type"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": []
+            },
+            "names": [
+              "M"
+            ]
+          },
+          "parameter.2": {
+            "kind": "outer",
+            "role": "declaration",
+            "text": "实例 2 : CommRing R",
+            "expression": "CommRing R",
+            "units": [
+              "parameter.2"
+            ],
+            "paths": [
+              "parameter.2"
+            ],
+            "scope": [],
+            "refs": [
+              "parameter.0"
+            ],
+            "binders": [
+              "parameter.2"
+            ],
+            "within": null,
+            "predicate": "CommRing",
+            "children": [],
+            "mode": "type_or_context",
+            "features": {
+              "symbols": [
+                "R"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "comm",
+                "ring",
+                "实例"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": []
+            },
+            "names": [
+              "R",
+              "实例 2"
+            ]
+          },
+          "parameter.3": {
+            "kind": "outer",
+            "role": "condition",
+            "text": "实例 3 : IsLocalRing R",
+            "expression": "IsLocalRing R",
+            "units": [
+              "parameter.3"
+            ],
+            "paths": [
+              "parameter.3"
+            ],
+            "scope": [],
+            "refs": [
+              "parameter.0",
+              "parameter.2"
+            ],
+            "binders": [
+              "parameter.3"
+            ],
+            "within": null,
+            "predicate": "IsLocalRing",
+            "children": [],
+            "mode": "type_or_context",
+            "features": {
+              "symbols": [
+                "R"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "local",
+                "ring",
+                "实例"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": []
+            },
+            "names": [
+              "R",
+              "实例 2",
+              "实例 3"
+            ]
+          },
+          "parameter.4": {
+            "kind": "outer",
+            "role": "declaration",
+            "text": "实例 4 : AddCommGroup M",
+            "expression": "AddCommGroup M",
+            "units": [
+              "parameter.4"
+            ],
+            "paths": [
+              "parameter.4"
+            ],
+            "scope": [],
+            "refs": [
+              "parameter.1"
+            ],
+            "binders": [
+              "parameter.4"
+            ],
+            "within": null,
+            "predicate": "AddCommGroup",
+            "children": [],
+            "mode": "type_or_context",
+            "features": {
+              "symbols": [
+                "M"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "add",
+                "comm",
+                "group",
+                "实例"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": []
+            },
+            "names": [
+              "M",
+              "实例 4"
+            ]
+          },
+          "parameter.5": {
+            "kind": "outer",
+            "role": "declaration",
+            "text": "实例 5 : Module R M",
+            "expression": "Module R M",
+            "units": [
+              "parameter.5"
+            ],
+            "paths": [
+              "parameter.5"
+            ],
+            "scope": [],
+            "refs": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "parameter.4"
+            ],
+            "binders": [
+              "parameter.5"
+            ],
+            "within": null,
+            "predicate": "Module",
+            "children": [],
+            "mode": "type_or_context",
+            "features": {
+              "symbols": [
+                "M",
+                "R"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "module",
+                "实例"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": []
+            },
+            "names": [
+              "R",
+              "M",
+              "实例 2",
+              "实例 4",
+              "实例 5"
+            ]
+          },
+          "parameter.6": {
+            "kind": "outer",
+            "role": "condition",
+            "text": "实例 6 : Module.Finite R M",
+            "expression": "Module.Finite R M",
+            "units": [
+              "parameter.6"
+            ],
+            "paths": [
+              "parameter.6"
+            ],
+            "scope": [],
+            "refs": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "parameter.4",
+              "parameter.5"
+            ],
+            "binders": [
+              "parameter.6"
+            ],
+            "within": null,
+            "predicate": "Module.Finite",
+            "children": [],
+            "mode": "type_or_context",
+            "features": {
+              "symbols": [
+                "M",
+                "R"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "finite",
+                "module",
+                "实例"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": []
+            },
+            "names": [
+              "R",
+              "M",
+              "实例 2",
+              "实例 4",
+              "实例 5",
+              "实例 6"
+            ]
+          },
+          "parameter.7": {
+            "kind": "outer",
+            "role": "condition",
+            "text": "实例 7 : Module.Flat R M",
+            "expression": "Module.Flat R M",
+            "units": [
+              "parameter.7"
+            ],
+            "paths": [
+              "parameter.7"
+            ],
+            "scope": [],
+            "refs": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "parameter.4",
+              "parameter.5"
+            ],
+            "binders": [
+              "parameter.7"
+            ],
+            "within": null,
+            "predicate": "Module.Flat",
+            "children": [],
+            "mode": "type_or_context",
+            "features": {
+              "symbols": [
+                "M",
+                "R"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "flat",
+                "module",
+                "实例"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": []
+            },
+            "names": [
+              "R",
+              "M",
+              "实例 2",
+              "实例 4",
+              "实例 5",
+              "实例 7"
+            ]
+          },
+          "A": {
+            "kind": "atom",
+            "role": "conclusion",
+            "within": null,
+            "refs": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "parameter.4",
+              "parameter.5"
+            ],
+            "scope": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "parameter.3",
+              "parameter.4",
+              "parameter.5",
+              "parameter.6",
+              "parameter.7"
+            ],
+            "binders": [],
+            "paths": [
+              "goal.0"
+            ],
+            "predicate": "Module.Free",
+            "children": [],
+            "body": null,
+            "value": null,
+            "text": "Module.Free R M",
+            "units": [
+              "A"
+            ],
+            "mode": "whole_subtree",
+            "features": {
+              "symbols": [
+                "M",
+                "R"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "free",
+                "module"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": []
+            },
+            "names": [
+              "R",
+              "M",
+              "实例 2",
+              "实例 4",
+              "实例 5"
+            ]
+          },
+          "E": {
+            "kind": "atom",
+            "role": "condition",
+            "within": "D",
+            "refs": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "parameter.3",
+              "parameter.4",
+              "parameter.5",
+              "goal.1.binder",
+              "goal.1.body.binder",
+              "goal.1.body.body.premise.binder",
+              "goal.1.body.body.premise.body.binder"
+            ],
+            "scope": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "parameter.3",
+              "parameter.4",
+              "parameter.5",
+              "parameter.6",
+              "parameter.7",
+              "goal.1.binder",
+              "goal.1.body.binder",
+              "goal.1.body.body.premise.binder",
+              "goal.1.body.body.premise.body.binder"
+            ],
+            "binders": [],
+            "paths": [
+              "goal.1.body.body.premise.body.body"
+            ],
+            "predicate": "Eq",
+            "children": [],
+            "body": null,
+            "value": null,
+            "text": "b i = 1 ⊗ₜ[R] x i",
+            "units": [
+              "E"
+            ],
+            "mode": "whole_subtree",
+            "features": {
+              "symbols": [
+                "R",
+                "b",
+                "i",
+                "x"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [],
+              "operators": [
+                "=",
+                "⊗"
+              ],
+              "formulas": [
+                "b i = 1 ⊗ₜ[R] x i"
+              ],
+              "cues": []
+            },
+            "names": [
+              "R",
+              "M",
+              "实例 2",
+              "实例 3",
+              "实例 4",
+              "实例 5",
+              "n",
+              "x",
+              "b",
+              "i"
+            ]
+          },
+          "^D": {
+            "kind": "forall",
+            "role": "condition",
+            "within": "C",
+            "refs": [],
+            "scope": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "parameter.3",
+              "parameter.4",
+              "parameter.5",
+              "parameter.6",
+              "parameter.7",
+              "goal.1.binder",
+              "goal.1.body.binder",
+              "goal.1.body.body.premise.binder"
+            ],
+            "binders": [
+              "goal.1.body.body.premise.body.binder"
+            ],
+            "paths": [
+              "goal.1.body.body.premise.body"
+            ],
+            "predicate": null,
+            "children": [],
+            "body": null,
+            "value": null,
+            "text": "∀ i : Fin n",
+            "units": [
+              "^D"
+            ],
+            "mode": "head_only",
+            "features": {
+              "symbols": [
+                "i",
+                "n"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "fin"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": [
+                "forall"
+              ]
+            },
+            "names": [
+              "i"
+            ]
+          },
+          "D": {
+            "kind": "forall",
+            "role": "condition",
+            "within": "C",
+            "refs": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "parameter.3",
+              "parameter.4",
+              "parameter.5",
+              "goal.1.binder",
+              "goal.1.body.binder",
+              "goal.1.body.body.premise.binder"
+            ],
+            "scope": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "parameter.3",
+              "parameter.4",
+              "parameter.5",
+              "parameter.6",
+              "parameter.7",
+              "goal.1.binder",
+              "goal.1.body.binder",
+              "goal.1.body.body.premise.binder"
+            ],
+            "binders": [
+              "goal.1.body.body.premise.body.binder"
+            ],
+            "paths": [
+              "goal.1.body.body.premise.body"
+            ],
+            "predicate": null,
+            "children": [
+              "E"
+            ],
+            "body": "E",
+            "value": null,
+            "text": "∀ i : Fin n · E",
+            "units": [
+              "^D",
+              "E"
+            ],
+            "mode": "whole_subtree",
+            "features": {
+              "symbols": [
+                "i",
+                "n"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "fin"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": [
+                "forall"
+              ]
+            },
+            "names": [
+              "R",
+              "M",
+              "实例 2",
+              "实例 3",
+              "实例 4",
+              "实例 5",
+              "n",
+              "x",
+              "b",
+              "i"
+            ]
+          },
+          "^C": {
+            "kind": "exists",
+            "role": "condition",
+            "within": "B",
+            "refs": [],
+            "scope": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "parameter.3",
+              "parameter.4",
+              "parameter.5",
+              "parameter.6",
+              "parameter.7",
+              "goal.1.binder",
+              "goal.1.body.binder"
+            ],
+            "binders": [
+              "goal.1.body.body.premise.binder"
+            ],
+            "paths": [
+              "goal.1.body.body.premise"
+            ],
+            "predicate": null,
+            "children": [],
+            "body": null,
+            "value": null,
+            "text": "∃ b : Module.Basis (Fin n) (IsLocalRing.ResidueField R) (IsLocalRing.ResidueField R ⊗[R] M)",
+            "units": [
+              "^C"
+            ],
+            "mode": "head_only",
+            "features": {
+              "symbols": [
+                "M",
+                "R",
+                "b",
+                "n"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "basis",
+                "field",
+                "fin",
+                "local",
+                "module",
+                "residue",
+                "ring"
+              ],
+              "operators": [
+                "⊗"
+              ],
+              "formulas": [
+                "∃ b : Module.Basis (Fin n) (IsLocalRing.ResidueField R) (IsLocalRing.ResidueField R ⊗[R] M)"
+              ],
+              "cues": [
+                "exists"
+              ]
+            },
+            "names": [
+              "b"
+            ]
+          },
+          "C": {
+            "kind": "exists",
+            "role": "condition",
+            "within": "B",
+            "refs": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "parameter.3",
+              "parameter.4",
+              "parameter.5",
+              "goal.1.binder",
+              "goal.1.body.binder"
+            ],
+            "scope": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "parameter.3",
+              "parameter.4",
+              "parameter.5",
+              "parameter.6",
+              "parameter.7",
+              "goal.1.binder",
+              "goal.1.body.binder"
+            ],
+            "binders": [
+              "goal.1.body.body.premise.binder"
+            ],
+            "paths": [
+              "goal.1.body.body.premise"
+            ],
+            "predicate": null,
+            "children": [
+              "D"
+            ],
+            "body": "D",
+            "value": null,
+            "text": "∃ b : Module.Basis (Fin n) (IsLocalRing.ResidueField R) (IsLocalRing.ResidueField R ⊗[R] M) · D",
+            "units": [
+              "^C",
+              "^D",
+              "E"
+            ],
+            "mode": "whole_subtree",
+            "features": {
+              "symbols": [
+                "M",
+                "R",
+                "b",
+                "n"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "basis",
+                "field",
+                "fin",
+                "local",
+                "module",
+                "residue",
+                "ring"
+              ],
+              "operators": [
+                "⊗"
+              ],
+              "formulas": [
+                "∃ b : Module.Basis (Fin n) (IsLocalRing.ResidueField R) (IsLocalRing.ResidueField R ⊗[R] M)"
+              ],
+              "cues": [
+                "exists"
+              ]
+            },
+            "names": [
+              "R",
+              "M",
+              "实例 2",
+              "实例 3",
+              "实例 4",
+              "实例 5",
+              "n",
+              "x",
+              "b"
+            ]
+          },
+          "H": {
+            "kind": "atom",
+            "role": "conclusion",
+            "within": "G",
+            "refs": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "parameter.4",
+              "parameter.5",
+              "goal.1.binder",
+              "goal.1.body.binder",
+              "goal.1.body.body.body.binder",
+              "goal.1.body.body.body.body.binder"
+            ],
+            "scope": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "parameter.3",
+              "parameter.4",
+              "parameter.5",
+              "parameter.6",
+              "parameter.7",
+              "goal.1.binder",
+              "goal.1.body.binder",
+              "goal.1.body.body.body.binder",
+              "goal.1.body.body.body.body.binder"
+            ],
+            "binders": [],
+            "paths": [
+              "goal.1.body.body.body.body.body"
+            ],
+            "predicate": "Eq",
+            "children": [],
+            "body": null,
+            "value": null,
+            "text": "b i = x i",
+            "units": [
+              "H"
+            ],
+            "mode": "whole_subtree",
+            "features": {
+              "symbols": [
+                "b",
+                "i",
+                "x"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [],
+              "operators": [
+                "="
+              ],
+              "formulas": [
+                "b i = x i"
+              ],
+              "cues": []
+            },
+            "names": [
+              "R",
+              "M",
+              "实例 2",
+              "实例 4",
+              "实例 5",
+              "n",
+              "x",
+              "b",
+              "i"
+            ]
+          },
+          "^G": {
+            "kind": "forall",
+            "role": "conclusion",
+            "within": "F",
+            "refs": [],
+            "scope": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "parameter.3",
+              "parameter.4",
+              "parameter.5",
+              "parameter.6",
+              "parameter.7",
+              "goal.1.binder",
+              "goal.1.body.binder",
+              "goal.1.body.body.body.binder"
+            ],
+            "binders": [
+              "goal.1.body.body.body.body.binder"
+            ],
+            "paths": [
+              "goal.1.body.body.body.body"
+            ],
+            "predicate": null,
+            "children": [],
+            "body": null,
+            "value": null,
+            "text": "∀ i : Fin n",
+            "units": [
+              "^G"
+            ],
+            "mode": "head_only",
+            "features": {
+              "symbols": [
+                "i",
+                "n"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "fin"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": [
+                "forall"
+              ]
+            },
+            "names": [
+              "i"
+            ]
+          },
+          "G": {
+            "kind": "forall",
+            "role": "conclusion",
+            "within": "F",
+            "refs": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "parameter.4",
+              "parameter.5",
+              "goal.1.binder",
+              "goal.1.body.binder",
+              "goal.1.body.body.body.binder"
+            ],
+            "scope": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "parameter.3",
+              "parameter.4",
+              "parameter.5",
+              "parameter.6",
+              "parameter.7",
+              "goal.1.binder",
+              "goal.1.body.binder",
+              "goal.1.body.body.body.binder"
+            ],
+            "binders": [
+              "goal.1.body.body.body.body.binder"
+            ],
+            "paths": [
+              "goal.1.body.body.body.body"
+            ],
+            "predicate": null,
+            "children": [
+              "H"
+            ],
+            "body": "H",
+            "value": null,
+            "text": "∀ i : Fin n · H",
+            "units": [
+              "^G",
+              "H"
+            ],
+            "mode": "whole_subtree",
+            "features": {
+              "symbols": [
+                "i",
+                "n"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "fin"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": [
+                "forall"
+              ]
+            },
+            "names": [
+              "R",
+              "M",
+              "实例 2",
+              "实例 4",
+              "实例 5",
+              "n",
+              "x",
+              "b",
+              "i"
+            ]
+          },
+          "^F": {
+            "kind": "exists",
+            "role": "conclusion",
+            "within": "B",
+            "refs": [],
+            "scope": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "parameter.3",
+              "parameter.4",
+              "parameter.5",
+              "parameter.6",
+              "parameter.7",
+              "goal.1.binder",
+              "goal.1.body.binder"
+            ],
+            "binders": [
+              "goal.1.body.body.body.binder"
+            ],
+            "paths": [
+              "goal.1.body.body.body"
+            ],
+            "predicate": null,
+            "children": [],
+            "body": null,
+            "value": null,
+            "text": "∃ b : Module.Basis (Fin n) R M",
+            "units": [
+              "^F"
+            ],
+            "mode": "head_only",
+            "features": {
+              "symbols": [
+                "M",
+                "R",
+                "b",
+                "n"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "basis",
+                "fin",
+                "module"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": [
+                "exists"
+              ]
+            },
+            "names": [
+              "b"
+            ]
+          },
+          "F": {
+            "kind": "exists",
+            "role": "conclusion",
+            "within": "B",
+            "refs": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "parameter.4",
+              "parameter.5",
+              "goal.1.binder",
+              "goal.1.body.binder"
+            ],
+            "scope": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "parameter.3",
+              "parameter.4",
+              "parameter.5",
+              "parameter.6",
+              "parameter.7",
+              "goal.1.binder",
+              "goal.1.body.binder"
+            ],
+            "binders": [
+              "goal.1.body.body.body.binder"
+            ],
+            "paths": [
+              "goal.1.body.body.body"
+            ],
+            "predicate": null,
+            "children": [
+              "G"
+            ],
+            "body": "G",
+            "value": null,
+            "text": "∃ b : Module.Basis (Fin n) R M · G",
+            "units": [
+              "^F",
+              "^G",
+              "H"
+            ],
+            "mode": "whole_subtree",
+            "features": {
+              "symbols": [
+                "M",
+                "R",
+                "b",
+                "n"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "basis",
+                "fin",
+                "module"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": [
+                "exists"
+              ]
+            },
+            "names": [
+              "R",
+              "M",
+              "实例 2",
+              "实例 4",
+              "实例 5",
+              "n",
+              "x",
+              "b"
+            ]
+          },
+          "^B": {
+            "kind": "forall",
+            "role": "conclusion",
+            "within": null,
+            "refs": [],
+            "scope": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "parameter.3",
+              "parameter.4",
+              "parameter.5",
+              "parameter.6",
+              "parameter.7"
+            ],
+            "binders": [
+              "goal.1.binder",
+              "goal.1.body.binder"
+            ],
+            "paths": [
+              "goal.1",
+              "goal.1.body"
+            ],
+            "predicate": null,
+            "children": [],
+            "body": null,
+            "value": null,
+            "text": "∀ n : ℕ, x : Fin n → M",
+            "units": [
+              "^B"
+            ],
+            "mode": "head_only",
+            "features": {
+              "symbols": [
+                "M",
+                "n",
+                "x",
+                "ℕ"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "fin"
+              ],
+              "operators": [
+                "→"
+              ],
+              "formulas": [
+                "x : Fin n → M"
+              ],
+              "cues": [
+                "forall"
+              ]
+            },
+            "names": [
+              "n",
+              "x"
+            ]
+          },
+          "B": {
+            "kind": "forall",
+            "role": "conclusion",
+            "within": null,
+            "refs": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "parameter.3",
+              "parameter.4",
+              "parameter.5"
+            ],
+            "scope": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "parameter.3",
+              "parameter.4",
+              "parameter.5",
+              "parameter.6",
+              "parameter.7"
+            ],
+            "binders": [
+              "goal.1.binder",
+              "goal.1.body.binder"
+            ],
+            "paths": [
+              "goal.1"
+            ],
+            "predicate": null,
+            "children": [
+              "C",
+              "F"
+            ],
+            "body": "implies(C, F)",
+            "value": null,
+            "text": "∀ n : ℕ, x : Fin n → M · implies(C, F)",
+            "units": [
+              "^B",
+              "^C",
+              "^D",
+              "E",
+              "^F",
+              "^G",
+              "H"
+            ],
+            "mode": "whole_subtree",
+            "features": {
+              "symbols": [
+                "M",
+                "n",
+                "x",
+                "ℕ"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "fin"
+              ],
+              "operators": [
+                "→"
+              ],
+              "formulas": [
+                "x : Fin n → M"
+              ],
+              "cues": [
+                "forall"
+              ]
+            },
+            "names": [
+              "R",
+              "M",
+              "实例 2",
+              "实例 3",
+              "实例 4",
+              "实例 5",
+              "n",
+              "x"
+            ]
+          }
+        },
+        "relations": [
+          {
+            "id": "r1",
+            "kind": null,
+            "args": [
+              "E"
+            ],
+            "within": "D",
+            "source_node_ids": []
+          },
+          {
+            "id": "r2",
+            "kind": null,
+            "args": [
+              "D"
+            ],
+            "within": "C",
+            "source_node_ids": []
+          },
+          {
+            "id": "r3",
+            "kind": null,
+            "args": [
+              "H"
+            ],
+            "within": "G",
+            "source_node_ids": []
+          },
+          {
+            "id": "r4",
+            "kind": null,
+            "args": [
+              "G"
+            ],
+            "within": "F",
+            "source_node_ids": []
+          },
+          {
+            "id": "r5",
+            "kind": "implies",
+            "args": [
+              "C",
+              "F"
+            ],
+            "within": "B",
+            "source_node_ids": [
+              "goal.1.body.body"
+            ],
+            "transformation": "curry_to_joint_premises"
+          },
+          {
+            "id": "r6",
+            "kind": "and",
+            "args": [
+              "A",
+              "B"
+            ],
+            "within": null,
+            "source_node_ids": [
+              "goal"
+            ],
+            "transformation": "associative_flatten"
+          }
+        ],
+        "bindings": {
+          "parameter.0": {
+            "binder_info": "Lean.BinderInfo.default",
+            "id": "parameter.0",
+            "is_proposition": false,
+            "name": "R",
+            "role": "declaration",
+            "type": "Type u_1",
+            "display_name": "R"
+          },
+          "parameter.1": {
+            "binder_info": "Lean.BinderInfo.default",
+            "id": "parameter.1",
+            "is_proposition": false,
+            "name": "M",
+            "role": "declaration",
+            "type": "Type u_2",
+            "display_name": "M"
+          },
+          "parameter.2": {
+            "binder_info": "Lean.BinderInfo.instImplicit",
+            "id": "parameter.2",
+            "is_proposition": false,
+            "name": "实例 2",
+            "role": "declaration",
+            "type": "CommRing R",
+            "display_name": "实例 2"
+          },
+          "parameter.3": {
+            "binder_info": "Lean.BinderInfo.instImplicit",
+            "id": "parameter.3",
+            "is_proposition": true,
+            "name": "实例 3",
+            "role": "condition",
+            "type": "IsLocalRing R",
+            "display_name": "实例 3"
+          },
+          "parameter.4": {
+            "binder_info": "Lean.BinderInfo.instImplicit",
+            "id": "parameter.4",
+            "is_proposition": false,
+            "name": "实例 4",
+            "role": "declaration",
+            "type": "AddCommGroup M",
+            "display_name": "实例 4"
+          },
+          "parameter.5": {
+            "binder_info": "Lean.BinderInfo.instImplicit",
+            "id": "parameter.5",
+            "is_proposition": false,
+            "name": "实例 5",
+            "role": "declaration",
+            "type": "Module R M",
+            "display_name": "实例 5"
+          },
+          "parameter.6": {
+            "binder_info": "Lean.BinderInfo.instImplicit",
+            "id": "parameter.6",
+            "is_proposition": true,
+            "name": "实例 6",
+            "role": "condition",
+            "type": "Module.Finite R M",
+            "display_name": "实例 6"
+          },
+          "parameter.7": {
+            "binder_info": "Lean.BinderInfo.instImplicit",
+            "id": "parameter.7",
+            "is_proposition": true,
+            "name": "实例 7",
+            "role": "condition",
+            "type": "Module.Flat R M",
+            "display_name": "实例 7"
+          },
+          "goal.1.binder": {
+            "binder_info": "Lean.BinderInfo.default",
+            "id": "goal.1.binder",
+            "is_proposition": false,
+            "name": "n",
+            "role": "declaration",
+            "type": "ℕ"
+          },
+          "goal.1.body.binder": {
+            "binder_info": "Lean.BinderInfo.default",
+            "id": "goal.1.body.binder",
+            "is_proposition": false,
+            "name": "x",
+            "role": "declaration",
+            "type": "Fin n → M"
+          },
+          "goal.1.body.body.premise.binder": {
+            "binder_info": "Lean.BinderInfo.default",
+            "id": "goal.1.body.body.premise.binder",
+            "is_proposition": false,
+            "name": "b",
+            "role": "declaration",
+            "type": "Module.Basis (Fin n) (IsLocalRing.ResidueField R) (IsLocalRing.ResidueField R ⊗[R] M)"
+          },
+          "goal.1.body.body.premise.body.binder": {
+            "binder_info": "Lean.BinderInfo.default",
+            "id": "goal.1.body.body.premise.body.binder",
+            "is_proposition": false,
+            "name": "i",
+            "role": "declaration",
+            "type": "Fin n"
+          },
+          "goal.1.body.body.body.binder": {
+            "binder_info": "Lean.BinderInfo.default",
+            "id": "goal.1.body.body.body.binder",
+            "is_proposition": false,
+            "name": "b",
+            "role": "declaration",
+            "type": "Module.Basis (Fin n) R M"
+          },
+          "goal.1.body.body.body.body.binder": {
+            "binder_info": "Lean.BinderInfo.default",
+            "id": "goal.1.body.body.body.body.binder",
+            "is_proposition": false,
+            "name": "i",
+            "role": "declaration",
+            "type": "Fin n"
+          }
+        }
+      }
+    },
+    "active": "original",
+    "input_hashes": {
+      "../nl-logic-tree-cleanup-archive-2026-12-08/逻辑块规则测试_v0.8.5-r3_2026-12-08/agent_b/p10.json": "ae5a18f67a43da723b60077b2358d73996b9b2c89b8e9552f963e4875c92a66d",
+      "../形式化侧方法复核_2026-12-08/formal_pipeline/runs/20261209-135849-5ede89/p10/structure.json": "7304f2af293bb228a5a006a8a8bd623a20836871e913273ca4a5dcc50fd236c4",
+      "../形式化侧方法复核_2026-12-08/formal_pipeline/runs/20261209-135849-5ede89/p10/conclusion/conclusion.json": "4418f3a9431400d9798ef5ea800bbb62738b2d71c7e044215ec2b64d1d53e6ab"
+    }
+  },
+  "candidates": {
+    "b1": {
+      "ranked": [
+        {
+          "key": "parameter.3",
+          "score": 13.9959,
+          "shared": {
+            "terms": [
+              "local",
+              "ring"
+            ],
+            "symbols": [
+              "R"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "^C",
+          "score": 13.3959,
+          "shared": {
+            "terms": [
+              "local",
+              "ring"
+            ],
+            "symbols": [
+              "R"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "C",
+          "score": 12.8412,
+          "shared": {
+            "terms": [
+              "local",
+              "ring"
+            ],
+            "symbols": [
+              "R"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "B",
+          "score": 12.4133,
+          "shared": {
+            "terms": [
+              "local",
+              "ring"
+            ],
+            "symbols": [
+              "R"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.2",
+          "score": 8.2209,
+          "shared": {
+            "terms": [
+              "ring"
+            ],
+            "symbols": [
+              "R"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "parameter.0",
+          "score": 2.472,
+          "shared": {
+            "symbols": [
+              "R"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "parameter.5",
+          "score": 2.472,
+          "shared": {
+            "symbols": [
+              "R"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "parameter.6",
+          "score": 1.972,
+          "shared": {
+            "symbols": [
+              "R"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.7",
+          "score": 1.972,
+          "shared": {
+            "symbols": [
+              "R"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "A",
+          "score": 1.372,
+          "shared": {
+            "symbols": [
+              "R"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "E",
+          "score": 1.372,
+          "shared": {
+            "symbols": [
+              "R"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "H",
+          "score": 1.372,
+          "shared": {
+            "symbols": [
+              "R"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "^F",
+          "score": 1.372,
+          "shared": {
+            "symbols": [
+              "R"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.1",
+          "score": 1.1,
+          "shared": {},
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "parameter.4",
+          "score": 1.1,
+          "shared": {},
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "D",
+          "score": 1.022,
+          "shared": {
+            "symbols": [
+              "R"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "G",
+          "score": 1.022,
+          "shared": {
+            "symbols": [
+              "R"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "F",
+          "score": 0.8172,
+          "shared": {
+            "symbols": [
+              "R"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "^B",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "^D",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "^G",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        }
+      ],
+      "combinations": [
+        {
+          "targets": [
+            "^B",
+            "C"
+          ],
+          "reason": "绑定头与单个完整性质分支"
+        },
+        {
+          "targets": [
+            "^B",
+            "F"
+          ],
+          "reason": "绑定头与单个完整性质分支"
+        },
+        {
+          "targets": [
+            "^B",
+            "^C"
+          ],
+          "reason": "量词头或别名与单个分支"
+        },
+        {
+          "targets": [
+            "C",
+            "parameter.0",
+            "parameter.2",
+            "parameter.3"
+          ],
+          "reason": "内容与显式声明或外层限制"
+        },
+        {
+          "targets": [
+            "B",
+            "parameter.0",
+            "parameter.2",
+            "parameter.3"
+          ],
+          "reason": "内容与显式声明或外层限制"
+        }
+      ],
+      "attached": []
+    },
+    "b2": {
+      "ranked": [
+        {
+          "key": "parameter.6",
+          "score": 16.5378,
+          "shared": {
+            "terms": [
+              "finite",
+              "module"
+            ],
+            "symbols": [
+              "M",
+              "R"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.7",
+          "score": 16.5378,
+          "shared": {
+            "terms": [
+              "flat",
+              "module"
+            ],
+            "symbols": [
+              "M",
+              "R"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.5",
+          "score": 8.1189,
+          "shared": {
+            "terms": [
+              "module"
+            ],
+            "symbols": [
+              "M",
+              "R"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "A",
+          "score": 7.0189,
+          "shared": {
+            "terms": [
+              "module"
+            ],
+            "symbols": [
+              "M",
+              "R"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "^C",
+          "score": 7.0189,
+          "shared": {
+            "terms": [
+              "module"
+            ],
+            "symbols": [
+              "M",
+              "R"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "^F",
+          "score": 7.0189,
+          "shared": {
+            "terms": [
+              "module"
+            ],
+            "symbols": [
+              "M",
+              "R"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "C",
+          "score": 6.4642,
+          "shared": {
+            "terms": [
+              "module"
+            ],
+            "symbols": [
+              "M",
+              "R"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "F",
+          "score": 6.4642,
+          "shared": {
+            "terms": [
+              "module"
+            ],
+            "symbols": [
+              "M",
+              "R"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "B",
+          "score": 6.0364,
+          "shared": {
+            "terms": [
+              "module"
+            ],
+            "symbols": [
+              "M",
+              "R"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "E",
+          "score": 2.7439,
+          "shared": {
+            "symbols": [
+              "M",
+              "R"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "H",
+          "score": 2.7439,
+          "shared": {
+            "symbols": [
+              "M",
+              "R"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.0",
+          "score": 2.472,
+          "shared": {
+            "symbols": [
+              "R"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "parameter.1",
+          "score": 2.472,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "parameter.2",
+          "score": 2.472,
+          "shared": {
+            "symbols": [
+              "R"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "parameter.4",
+          "score": 2.472,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "D",
+          "score": 2.3939,
+          "shared": {
+            "symbols": [
+              "M",
+              "R"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "G",
+          "score": 2.3939,
+          "shared": {
+            "symbols": [
+              "M",
+              "R"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.3",
+          "score": 1.972,
+          "shared": {
+            "symbols": [
+              "R"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "^B",
+          "score": 1.372,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "^D",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "^G",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        }
+      ],
+      "combinations": [
+        {
+          "targets": [
+            "^B",
+            "^C"
+          ],
+          "reason": "量词头或别名与单个分支"
+        },
+        {
+          "targets": [
+            "^B",
+            "^F"
+          ],
+          "reason": "量词头或别名与单个分支"
+        },
+        {
+          "targets": [
+            "A",
+            "parameter.5",
+            "parameter.6",
+            "parameter.7"
+          ],
+          "reason": "内容与显式声明或外层限制"
+        }
+      ],
+      "attached": []
+    },
+    "b3": {
+      "ranked": [
+        {
+          "key": "A",
+          "score": 10.7908,
+          "shared": {
+            "terms": [
+              "free"
+            ],
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "H",
+          "score": 1.872,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "G",
+          "score": 1.522,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "E",
+          "score": 1.372,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "^B",
+          "score": 1.372,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "^F",
+          "score": 1.372,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "parameter.1",
+          "score": 1.372,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.4",
+          "score": 1.372,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.5",
+          "score": 1.372,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.6",
+          "score": 1.372,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.7",
+          "score": 1.372,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "F",
+          "score": 1.3172,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "D",
+          "score": 1.022,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "B",
+          "score": 0.8894,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "^C",
+          "score": 0.872,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "C",
+          "score": 0.8172,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "^G",
+          "score": 0,
+          "shared": {},
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "parameter.0",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "parameter.2",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "parameter.3",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "^D",
+          "score": -0.5,
+          "shared": {},
+          "reasons": []
+        }
+      ],
+      "combinations": [
+        {
+          "targets": [
+            "^B",
+            "^F"
+          ],
+          "reason": "量词头或别名与单个分支"
+        }
+      ],
+      "attached": []
+    },
+    "b4": {
+      "ranked": [
+        {
+          "key": "C",
+          "score": 16.2728,
+          "shared": {
+            "terms": [
+              "basis",
+              "residue"
+            ],
+            "symbols": [
+              "M",
+              "R"
+            ],
+            "index_bases": [
+              "x"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "^C",
+          "score": 15.9117,
+          "shared": {
+            "terms": [
+              "basis",
+              "residue"
+            ],
+            "symbols": [
+              "M",
+              "R"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "B",
+          "score": 15.345,
+          "shared": {
+            "terms": [
+              "basis",
+              "residue"
+            ],
+            "symbols": [
+              "M",
+              "R"
+            ],
+            "index_bases": [
+              "x"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "F",
+          "score": 8.8539,
+          "shared": {
+            "terms": [
+              "basis"
+            ],
+            "symbols": [
+              "M",
+              "R"
+            ],
+            "index_bases": [
+              "x"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "^F",
+          "score": 8.4929,
+          "shared": {
+            "terms": [
+              "basis"
+            ],
+            "symbols": [
+              "M",
+              "R"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "E",
+          "score": 4.1597,
+          "shared": {
+            "symbols": [
+              "M",
+              "R"
+            ],
+            "index_bases": [
+              "x"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "D",
+          "score": 3.8097,
+          "shared": {
+            "symbols": [
+              "M",
+              "R"
+            ],
+            "index_bases": [
+              "x"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "H",
+          "score": 3.6597,
+          "shared": {
+            "symbols": [
+              "M",
+              "R"
+            ],
+            "index_bases": [
+              "x"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "G",
+          "score": 3.3097,
+          "shared": {
+            "symbols": [
+              "M",
+              "R"
+            ],
+            "index_bases": [
+              "x"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.6",
+          "score": 3.2439,
+          "shared": {
+            "symbols": [
+              "M",
+              "R"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "parameter.7",
+          "score": 3.2439,
+          "shared": {
+            "symbols": [
+              "M",
+              "R"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "A",
+          "score": 2.7439,
+          "shared": {
+            "symbols": [
+              "M",
+              "R"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.5",
+          "score": 2.7439,
+          "shared": {
+            "symbols": [
+              "M",
+              "R"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "^B",
+          "score": 2.2878,
+          "shared": {
+            "symbols": [
+              "M"
+            ],
+            "index_bases": [
+              "x"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.3",
+          "score": 1.872,
+          "shared": {
+            "symbols": [
+              "R"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "parameter.0",
+          "score": 1.372,
+          "shared": {
+            "symbols": [
+              "R"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.1",
+          "score": 1.372,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.2",
+          "score": 1.372,
+          "shared": {
+            "symbols": [
+              "R"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.4",
+          "score": 1.372,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "^D",
+          "score": 0.5,
+          "shared": {},
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "^G",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        }
+      ],
+      "combinations": [
+        {
+          "targets": [
+            "^B",
+            "C"
+          ],
+          "reason": "绑定头与单个完整性质分支"
+        },
+        {
+          "targets": [
+            "^B",
+            "F"
+          ],
+          "reason": "绑定头与单个完整性质分支"
+        },
+        {
+          "targets": [
+            "^B",
+            "^C"
+          ],
+          "reason": "量词头或别名与单个分支"
+        },
+        {
+          "targets": [
+            "^B",
+            "^F"
+          ],
+          "reason": "量词头或别名与单个分支"
+        }
+      ],
+      "attached": []
+    },
+    "b5": {
+      "ranked": [
+        {
+          "key": "F",
+          "score": 9.3539,
+          "shared": {
+            "terms": [
+              "basis"
+            ],
+            "symbols": [
+              "M",
+              "R"
+            ],
+            "index_bases": [
+              "x"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "B",
+          "score": 8.9261,
+          "shared": {
+            "terms": [
+              "basis"
+            ],
+            "symbols": [
+              "M",
+              "R"
+            ],
+            "index_bases": [
+              "x"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "C",
+          "score": 8.8539,
+          "shared": {
+            "terms": [
+              "basis"
+            ],
+            "symbols": [
+              "M",
+              "R"
+            ],
+            "index_bases": [
+              "x"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "^F",
+          "score": 8.4929,
+          "shared": {
+            "terms": [
+              "basis"
+            ],
+            "symbols": [
+              "M",
+              "R"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "^C",
+          "score": 7.9929,
+          "shared": {
+            "terms": [
+              "basis"
+            ],
+            "symbols": [
+              "M",
+              "R"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "H",
+          "score": 4.1597,
+          "shared": {
+            "symbols": [
+              "M",
+              "R"
+            ],
+            "index_bases": [
+              "x"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "G",
+          "score": 3.8097,
+          "shared": {
+            "symbols": [
+              "M",
+              "R"
+            ],
+            "index_bases": [
+              "x"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "E",
+          "score": 3.6597,
+          "shared": {
+            "symbols": [
+              "M",
+              "R"
+            ],
+            "index_bases": [
+              "x"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "D",
+          "score": 3.3097,
+          "shared": {
+            "symbols": [
+              "M",
+              "R"
+            ],
+            "index_bases": [
+              "x"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "A",
+          "score": 3.2439,
+          "shared": {
+            "symbols": [
+              "M",
+              "R"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "parameter.5",
+          "score": 2.7439,
+          "shared": {
+            "symbols": [
+              "M",
+              "R"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.6",
+          "score": 2.7439,
+          "shared": {
+            "symbols": [
+              "M",
+              "R"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.7",
+          "score": 2.7439,
+          "shared": {
+            "symbols": [
+              "M",
+              "R"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "^B",
+          "score": 2.2878,
+          "shared": {
+            "symbols": [
+              "M"
+            ],
+            "index_bases": [
+              "x"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "parameter.0",
+          "score": 1.372,
+          "shared": {
+            "symbols": [
+              "R"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.1",
+          "score": 1.372,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.2",
+          "score": 1.372,
+          "shared": {
+            "symbols": [
+              "R"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.3",
+          "score": 1.372,
+          "shared": {
+            "symbols": [
+              "R"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.4",
+          "score": 1.372,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "^G",
+          "score": 0,
+          "shared": {},
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "^D",
+          "score": -0.5,
+          "shared": {},
+          "reasons": []
+        }
+      ],
+      "combinations": [
+        {
+          "targets": [
+            "^B",
+            "F"
+          ],
+          "reason": "量词头或别名与单个分支"
+        },
+        {
+          "targets": [
+            "^B",
+            "C"
+          ],
+          "reason": "量词头或别名与单个分支"
+        },
+        {
+          "targets": [
+            "^B",
+            "^F"
+          ],
+          "reason": "量词头或别名与单个分支"
+        },
+        {
+          "targets": [
+            "^B",
+            "^C"
+          ],
+          "reason": "量词头或别名与单个分支"
+        }
+      ],
+      "attached": []
+    }
+  },
+  "matches": [
+    {
+      "blocks": [
+        "b1"
+      ],
+      "targets": [
+        "parameter.0",
+        "parameter.2",
+        "parameter.3"
+      ],
+      "status": "matched",
+      "by": "model",
+      "reason": "原文声明 R 为交换局部环：parameter.0 给出 R 的类型，实例 parameter.2 为 CommRing R，parameter.3 为 IsLocalRing R。",
+      "remaining": "",
+      "locations": [
+        {
+          "key": "parameter.0",
+          "mode": "type_or_context",
+          "view": "original",
+          "paths": [
+            "parameter.0"
+          ],
+          "within": null,
+          "scope": [],
+          "binders": [
+            "parameter.0"
+          ],
+          "units": [
+            "parameter.0"
+          ],
+          "shared": false
+        },
+        {
+          "key": "parameter.2",
+          "mode": "type_or_context",
+          "view": "original",
+          "paths": [
+            "parameter.2"
+          ],
+          "within": null,
+          "scope": [],
+          "binders": [
+            "parameter.2"
+          ],
+          "units": [
+            "parameter.2"
+          ],
+          "shared": false
+        },
+        {
+          "key": "parameter.3",
+          "mode": "type_or_context",
+          "view": "original",
+          "paths": [
+            "parameter.3"
+          ],
+          "within": null,
+          "scope": [],
+          "binders": [
+            "parameter.3"
+          ],
+          "units": [
+            "parameter.3"
+          ],
+          "shared": false
+        }
+      ]
+    },
+    {
+      "blocks": [
+        "b2"
+      ],
+      "targets": [
+        "parameter.1",
+        "parameter.4",
+        "parameter.5",
+        "parameter.6",
+        "parameter.7"
+      ],
+      "status": "matched",
+      "by": "model",
+      "reason": "原文首次声明 M 为 R 上的有限平坦模：parameter.1 给出 M 的类型，parameter.4 和 parameter.5 给出其加法交换群与 R-模结构，parameter.6 与 parameter.7 分别对应 finite 和 flat；R 已在 b1 首次声明，不重复列入。",
+      "remaining": "",
+      "locations": [
+        {
+          "key": "parameter.1",
+          "mode": "type_or_context",
+          "view": "original",
+          "paths": [
+            "parameter.1"
+          ],
+          "within": null,
+          "scope": [],
+          "binders": [
+            "parameter.1"
+          ],
+          "units": [
+            "parameter.1"
+          ],
+          "shared": false
+        },
+        {
+          "key": "parameter.4",
+          "mode": "type_or_context",
+          "view": "original",
+          "paths": [
+            "parameter.4"
+          ],
+          "within": null,
+          "scope": [],
+          "binders": [
+            "parameter.4"
+          ],
+          "units": [
+            "parameter.4"
+          ],
+          "shared": false
+        },
+        {
+          "key": "parameter.5",
+          "mode": "type_or_context",
+          "view": "original",
+          "paths": [
+            "parameter.5"
+          ],
+          "within": null,
+          "scope": [],
+          "binders": [
+            "parameter.5"
+          ],
+          "units": [
+            "parameter.5"
+          ],
+          "shared": false
+        },
+        {
+          "key": "parameter.6",
+          "mode": "type_or_context",
+          "view": "original",
+          "paths": [
+            "parameter.6"
+          ],
+          "within": null,
+          "scope": [],
+          "binders": [
+            "parameter.6"
+          ],
+          "units": [
+            "parameter.6"
+          ],
+          "shared": false
+        },
+        {
+          "key": "parameter.7",
+          "mode": "type_or_context",
+          "view": "original",
+          "paths": [
+            "parameter.7"
+          ],
+          "within": null,
+          "scope": [],
+          "binders": [
+            "parameter.7"
+          ],
+          "units": [
+            "parameter.7"
+          ],
+          "shared": false
+        }
+      ]
+    },
+    {
+      "blocks": [
+        "b3"
+      ],
+      "targets": [
+        "A"
+      ],
+      "status": "matched",
+      "by": "program",
+      "reason": "简单主谓短句，M 的同名绑定唯一且为末参数，free 在谓词名中完整出现",
+      "remaining": "",
+      "locations": [
+        {
+          "key": "A",
+          "mode": "whole_subtree",
+          "view": "original",
+          "paths": [
+            "goal.0"
+          ],
+          "within": null,
+          "scope": [
+            "parameter.0",
+            "parameter.1",
+            "parameter.2",
+            "parameter.3",
+            "parameter.4",
+            "parameter.5",
+            "parameter.6",
+            "parameter.7"
+          ],
+          "binders": [],
+          "units": [
+            "A"
+          ],
+          "shared": false
+        }
+      ]
+    },
+    {
+      "blocks": [
+        "b4"
+      ],
+      "targets": [
+        "^B",
+        "C"
+      ],
+      "status": "matched",
+      "by": "model",
+      "reason": "原文引入 x_1,...,x_n∈M，对应 ^B 中 n : ℕ 与 x : Fin n → M；其剩余类构成 M/mM 在 R/m 上的基，对应 C 中存在基 b 且由 D、E 表达 b i = 1 ⊗ₜ[R] x i，即 x i 的剩余类给出该基。",
+      "remaining": "",
+      "locations": [
+        {
+          "key": "^B",
+          "mode": "head_only",
+          "view": "original",
+          "paths": [
+            "goal.1",
+            "goal.1.body"
+          ],
+          "within": null,
+          "scope": [
+            "parameter.0",
+            "parameter.1",
+            "parameter.2",
+            "parameter.3",
+            "parameter.4",
+            "parameter.5",
+            "parameter.6",
+            "parameter.7"
+          ],
+          "binders": [
+            "goal.1.binder",
+            "goal.1.body.binder"
+          ],
+          "units": [
+            "^B"
+          ],
+          "shared": false
+        },
+        {
+          "key": "C",
+          "mode": "whole_subtree",
+          "view": "original",
+          "paths": [
+            "goal.1.body.body.premise"
+          ],
+          "within": "B",
+          "scope": [
+            "parameter.0",
+            "parameter.1",
+            "parameter.2",
+            "parameter.3",
+            "parameter.4",
+            "parameter.5",
+            "parameter.6",
+            "parameter.7",
+            "goal.1.binder",
+            "goal.1.body.binder"
+          ],
+          "binders": [
+            "goal.1.body.body.premise.binder"
+          ],
+          "units": [
+            "^C",
+            "^D",
+            "E"
+          ],
+          "shared": false
+        }
+      ]
+    },
+    {
+      "blocks": [
+        "b5"
+      ],
+      "targets": [
+        "F"
+      ],
+      "status": "matched",
+      "by": "model",
+      "reason": "原文结论 x_1,...,x_n 构成 M 在 R 上的基，对应 F 中存在 Module.Basis (Fin n) R M 的基 b，并由子项 G、H 表达每个 b i = x i；n 与 x 的绑定由前文同一局部量词的 ^B 提供。",
+      "remaining": "",
+      "locations": [
+        {
+          "key": "F",
+          "mode": "whole_subtree",
+          "view": "original",
+          "paths": [
+            "goal.1.body.body.body"
+          ],
+          "within": "B",
+          "scope": [
+            "parameter.0",
+            "parameter.1",
+            "parameter.2",
+            "parameter.3",
+            "parameter.4",
+            "parameter.5",
+            "parameter.6",
+            "parameter.7",
+            "goal.1.binder",
+            "goal.1.body.binder"
+          ],
+          "binders": [
+            "goal.1.body.body.body.binder"
+          ],
+          "units": [
+            "^F",
+            "^G",
+            "H"
+          ],
+          "shared": false
+        }
+      ]
+    }
+  ],
+  "model": {
+    "mode": "replay",
+    "request_sha256": "c7f7de35a3941dd7e3644e1dae1ffb8d49bc2f1da56cfc14ede089c5e8996d57",
+    "replayed_from": "runs/20261214-190933-04e6dfaa/B/p10",
+    "nonce": "F3LC-QPQ",
+    "usage": "deepseek-flash | 2553 in / 3630 out",
+    "repairs": 0
+  },
+  "unreferenced": [],
+  "errors": []
+}

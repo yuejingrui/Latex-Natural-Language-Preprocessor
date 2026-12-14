@@ -1,0 +1,1911 @@
+{
+  "case": {
+    "id": "p05",
+    "round": "A",
+    "title": "外微分的存在唯一性",
+    "baseline": "v0.8.5-r3",
+    "nl": {
+      "blocks": [
+        {
+          "id": "b1",
+          "role": "conclusion",
+          "text": "There exists a unique anti-derivation d: E*(M)\\to E*(M) of degree +1",
+          "subject_from": null,
+          "explanations": [],
+          "introduces_variable": true,
+          "declaration_spans": [
+            "d"
+          ],
+          "sentence": "s1",
+          "span": [
+            0,
+            58
+          ],
+          "source_span": [
+            0,
+            68
+          ],
+          "features": {
+            "symbols": [
+              "E",
+              "M",
+              "d"
+            ],
+            "index_bases": [],
+            "declared": [
+              "d"
+            ],
+            "terms": [
+              "anti",
+              "degree",
+              "derivation",
+              "exists",
+              "unique"
+            ],
+            "operators": [
+              "*",
+              "+",
+              "→"
+            ],
+            "formulas": [
+              "There exists a unique anti-derivation d: E*(M)\\to E*(M) of degree +1"
+            ],
+            "cues": [
+              "exists",
+              "unique"
+            ]
+          }
+        },
+        {
+          "id": "b2",
+          "role": "condition",
+          "text": "such that (1) d^2 = 0",
+          "subject_from": null,
+          "explanations": [],
+          "introduces_variable": false,
+          "declaration_spans": [],
+          "sentence": "s1",
+          "span": [
+            58,
+            74
+          ],
+          "source_span": [
+            69,
+            90
+          ],
+          "features": {
+            "symbols": [
+              "d"
+            ],
+            "index_bases": [],
+            "declared": [],
+            "terms": [],
+            "operators": [
+              "=",
+              "^"
+            ],
+            "formulas": [
+              "such that (1) d^2 = 0"
+            ],
+            "cues": []
+          }
+        },
+        {
+          "id": "b3",
+          "role": "condition",
+          "text": "(2) Whenever f\\in C^\\infty(M) = E^0(M), df is the differential of f.",
+          "subject_from": null,
+          "explanations": [],
+          "introduces_variable": true,
+          "declaration_spans": [
+            "f"
+          ],
+          "sentence": "s1",
+          "span": [
+            74,
+            131
+          ],
+          "source_span": [
+            91,
+            159
+          ],
+          "features": {
+            "symbols": [
+              "C",
+              "E",
+              "M",
+              "d",
+              "f"
+            ],
+            "index_bases": [],
+            "declared": [
+              "f"
+            ],
+            "terms": [
+              "df",
+              "differential"
+            ],
+            "operators": [
+              "=",
+              "^",
+              "∈",
+              "∞"
+            ],
+            "formulas": [
+              "(2) Whenever f\\in C^\\infty(M) = E^0(M)"
+            ],
+            "cues": [
+              "condition"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "id": "r1",
+          "kind": "and",
+          "args": [
+            "b2",
+            "b3"
+          ],
+          "within": "b1"
+        }
+      ],
+      "warnings": [],
+      "prefixes": {
+        "s1": ""
+      },
+      "source": "There exists a unique anti-derivation d: E*(M)\\to E*(M) of degree +1 such that (1) d^2 = 0 (2) Whenever f\\in C^\\infty(M) = E^0(M), df is the differential of f.",
+      "issues": []
+    },
+    "views": {
+      "original": {
+        "view": "original",
+        "formula": "A",
+        "roots": [
+          "A"
+        ],
+        "catalog": {
+          "parameter.0": {
+            "kind": "outer",
+            "role": "declaration",
+            "text": "M : SmoothManifold",
+            "expression": "SmoothManifold",
+            "units": [
+              "parameter.0"
+            ],
+            "paths": [
+              "parameter.0"
+            ],
+            "scope": [],
+            "refs": [],
+            "binders": [
+              "parameter.0"
+            ],
+            "within": null,
+            "predicate": "ReferenceDataset15.SmoothManifold",
+            "children": [],
+            "mode": "type_or_context",
+            "features": {
+              "symbols": [
+                "M"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "manifold",
+                "smooth"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": []
+            },
+            "names": [
+              "M"
+            ]
+          },
+          "B": {
+            "kind": "atom",
+            "role": "conclusion",
+            "within": "A",
+            "refs": [
+              "parameter.0",
+              "goal.binder"
+            ],
+            "scope": [
+              "parameter.0",
+              "goal.binder"
+            ],
+            "binders": [],
+            "paths": [
+              "goal.body"
+            ],
+            "predicate": "ReferenceDataset15.ExteriorDifferential",
+            "children": [],
+            "body": null,
+            "value": null,
+            "text": "ExteriorDifferential M D",
+            "units": [
+              "B"
+            ],
+            "mode": "whole_subtree",
+            "features": {
+              "symbols": [
+                "D",
+                "M"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "differential",
+                "exterior"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": []
+            },
+            "names": [
+              "M",
+              "D"
+            ]
+          },
+          "^A": {
+            "kind": "exists_unique",
+            "role": "conclusion",
+            "within": null,
+            "refs": [],
+            "scope": [
+              "parameter.0"
+            ],
+            "binders": [
+              "goal.binder"
+            ],
+            "paths": [
+              "goal"
+            ],
+            "predicate": null,
+            "children": [],
+            "body": null,
+            "value": null,
+            "text": "∃! D : (k : ℕ) → Form M k →ₗ[ℝ] Form M (k + 1)",
+            "units": [
+              "^A"
+            ],
+            "mode": "head_only",
+            "features": {
+              "symbols": [
+                "D",
+                "M",
+                "k",
+                "ℕ",
+                "ℝ"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "form"
+              ],
+              "operators": [
+                "+",
+                "→"
+              ],
+              "formulas": [
+                "∃! D : (k : ℕ) → Form M k →ₗ[ℝ] Form M (k + 1)"
+              ],
+              "cues": [
+                "exists",
+                "unique"
+              ]
+            },
+            "names": [
+              "D"
+            ]
+          },
+          "A": {
+            "kind": "exists_unique",
+            "role": "conclusion",
+            "within": null,
+            "refs": [
+              "parameter.0"
+            ],
+            "scope": [
+              "parameter.0"
+            ],
+            "binders": [
+              "goal.binder"
+            ],
+            "paths": [
+              "goal"
+            ],
+            "predicate": null,
+            "children": [
+              "B"
+            ],
+            "body": "B",
+            "value": null,
+            "text": "∃! D : (k : ℕ) → Form M k →ₗ[ℝ] Form M (k + 1) · B",
+            "units": [
+              "^A",
+              "B"
+            ],
+            "mode": "whole_subtree",
+            "features": {
+              "symbols": [
+                "D",
+                "M",
+                "k",
+                "ℕ",
+                "ℝ"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "form"
+              ],
+              "operators": [
+                "+",
+                "→"
+              ],
+              "formulas": [
+                "∃! D : (k : ℕ) → Form M k →ₗ[ℝ] Form M (k + 1)"
+              ],
+              "cues": [
+                "exists",
+                "unique"
+              ]
+            },
+            "names": [
+              "M",
+              "D"
+            ]
+          }
+        },
+        "relations": [
+          {
+            "id": "r1",
+            "kind": null,
+            "args": [
+              "B"
+            ],
+            "within": "A",
+            "source_node_ids": []
+          }
+        ],
+        "bindings": {
+          "parameter.0": {
+            "binder_info": "Lean.BinderInfo.default",
+            "id": "parameter.0",
+            "is_proposition": false,
+            "name": "M",
+            "role": "declaration",
+            "type": "SmoothManifold",
+            "display_name": "M"
+          },
+          "goal.binder": {
+            "binder_info": "Lean.BinderInfo.default",
+            "id": "goal.binder",
+            "is_proposition": false,
+            "name": "D",
+            "role": "declaration",
+            "type": "(k : ℕ) → Form M k →ₗ[ℝ] Form M (k + 1)"
+          }
+        }
+      },
+      "expanded": {
+        "view": "expanded",
+        "formula": "A",
+        "roots": [
+          "A"
+        ],
+        "catalog": {
+          "parameter.0": {
+            "kind": "outer",
+            "role": "declaration",
+            "text": "M : SmoothManifold",
+            "expression": "SmoothManifold",
+            "units": [
+              "parameter.0"
+            ],
+            "paths": [
+              "parameter.0"
+            ],
+            "scope": [],
+            "refs": [],
+            "binders": [
+              "parameter.0"
+            ],
+            "within": null,
+            "predicate": "ReferenceDataset15.SmoothManifold",
+            "children": [],
+            "mode": "type_or_context",
+            "features": {
+              "symbols": [
+                "M"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "manifold",
+                "smooth"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": []
+            },
+            "names": [
+              "M"
+            ]
+          },
+          "C": {
+            "kind": "atom",
+            "role": "conclusion",
+            "within": "B",
+            "refs": [
+              "parameter.0",
+              "goal.binder",
+              "goal.body.expanded.0.binder",
+              "goal.body.expanded.0.body.binder",
+              "goal.body.expanded.0.body.body.binder",
+              "goal.body.expanded.0.body.body.body.binder"
+            ],
+            "scope": [
+              "parameter.0",
+              "goal.binder",
+              "goal.body.expanded.0.binder",
+              "goal.body.expanded.0.body.binder",
+              "goal.body.expanded.0.body.body.binder",
+              "goal.body.expanded.0.body.body.body.binder"
+            ],
+            "binders": [],
+            "paths": [
+              "goal.body.expanded.0.body.body.body.body"
+            ],
+            "predicate": "Eq",
+            "children": [],
+            "body": null,
+            "value": null,
+            "text": "(D (p + q)) (wedge M α β) = castForm M ⋯ (wedge M ((D p) α) β) + (-1) ^ p • castForm M ⋯ (wedge M α ((D q) β))",
+            "units": [
+              "C"
+            ],
+            "mode": "whole_subtree",
+            "features": {
+              "symbols": [
+                "D",
+                "M",
+                "p",
+                "q",
+                "α",
+                "β"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "cast",
+                "form",
+                "wedge"
+              ],
+              "operators": [
+                "+",
+                "=",
+                "^"
+              ],
+              "formulas": [
+                "(D (p + q)) (wedge M α β) = castForm M ⋯ (wedge M ((D p) α) β) + (-1) ^ p • castForm M ⋯ (wedge M α ((D q) β))"
+              ],
+              "cues": []
+            },
+            "names": [
+              "M",
+              "D",
+              "p",
+              "q",
+              "α",
+              "β"
+            ]
+          },
+          "^B": {
+            "kind": "forall",
+            "role": "conclusion",
+            "within": "A",
+            "refs": [],
+            "scope": [
+              "parameter.0",
+              "goal.binder"
+            ],
+            "binders": [
+              "goal.body.expanded.0.binder",
+              "goal.body.expanded.0.body.binder",
+              "goal.body.expanded.0.body.body.binder",
+              "goal.body.expanded.0.body.body.body.binder"
+            ],
+            "paths": [
+              "goal.body.expanded.0",
+              "goal.body.expanded.0.body",
+              "goal.body.expanded.0.body.body",
+              "goal.body.expanded.0.body.body.body"
+            ],
+            "predicate": null,
+            "children": [],
+            "body": null,
+            "value": null,
+            "text": "∀ p : ℕ, q : ℕ, α : Form M p, β : Form M q",
+            "units": [
+              "^B"
+            ],
+            "mode": "head_only",
+            "features": {
+              "symbols": [
+                "M",
+                "p",
+                "q",
+                "α",
+                "β",
+                "ℕ"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "form"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": [
+                "forall"
+              ]
+            },
+            "names": [
+              "p",
+              "q",
+              "α",
+              "β"
+            ]
+          },
+          "B": {
+            "kind": "forall",
+            "role": "conclusion",
+            "within": "A",
+            "refs": [
+              "parameter.0",
+              "goal.binder"
+            ],
+            "scope": [
+              "parameter.0",
+              "goal.binder"
+            ],
+            "binders": [
+              "goal.body.expanded.0.binder",
+              "goal.body.expanded.0.body.binder",
+              "goal.body.expanded.0.body.body.binder",
+              "goal.body.expanded.0.body.body.body.binder"
+            ],
+            "paths": [
+              "goal.body.expanded.0"
+            ],
+            "predicate": null,
+            "children": [
+              "C"
+            ],
+            "body": "C",
+            "value": null,
+            "text": "∀ p : ℕ, q : ℕ, α : Form M p, β : Form M q · C",
+            "units": [
+              "^B",
+              "C"
+            ],
+            "mode": "whole_subtree",
+            "features": {
+              "symbols": [
+                "M",
+                "p",
+                "q",
+                "α",
+                "β",
+                "ℕ"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "form"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": [
+                "forall"
+              ]
+            },
+            "names": [
+              "M",
+              "D",
+              "p",
+              "q",
+              "α",
+              "β"
+            ]
+          },
+          "E": {
+            "kind": "atom",
+            "role": "conclusion",
+            "within": "D",
+            "refs": [
+              "parameter.0",
+              "goal.binder",
+              "goal.body.expanded.1.0.binder",
+              "goal.body.expanded.1.0.body.binder"
+            ],
+            "scope": [
+              "parameter.0",
+              "goal.binder",
+              "goal.body.expanded.1.0.binder",
+              "goal.body.expanded.1.0.body.binder"
+            ],
+            "binders": [],
+            "paths": [
+              "goal.body.expanded.1.0.body.body"
+            ],
+            "predicate": "Eq",
+            "children": [],
+            "body": null,
+            "value": null,
+            "text": "(D (k + 1)) ((D k) w) = 0",
+            "units": [
+              "E"
+            ],
+            "mode": "whole_subtree",
+            "features": {
+              "symbols": [
+                "D",
+                "k",
+                "w"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [],
+              "operators": [
+                "+",
+                "="
+              ],
+              "formulas": [
+                "(D (k + 1)) ((D k) w) = 0"
+              ],
+              "cues": []
+            },
+            "names": [
+              "M",
+              "D",
+              "k",
+              "w"
+            ]
+          },
+          "^D": {
+            "kind": "forall",
+            "role": "conclusion",
+            "within": "A",
+            "refs": [],
+            "scope": [
+              "parameter.0",
+              "goal.binder"
+            ],
+            "binders": [
+              "goal.body.expanded.1.0.binder",
+              "goal.body.expanded.1.0.body.binder"
+            ],
+            "paths": [
+              "goal.body.expanded.1.0",
+              "goal.body.expanded.1.0.body"
+            ],
+            "predicate": null,
+            "children": [],
+            "body": null,
+            "value": null,
+            "text": "∀ k : ℕ, w : Form M k",
+            "units": [
+              "^D"
+            ],
+            "mode": "head_only",
+            "features": {
+              "symbols": [
+                "M",
+                "k",
+                "w",
+                "ℕ"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "form"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": [
+                "forall"
+              ]
+            },
+            "names": [
+              "k",
+              "w"
+            ]
+          },
+          "D": {
+            "kind": "forall",
+            "role": "conclusion",
+            "within": "A",
+            "refs": [
+              "parameter.0",
+              "goal.binder"
+            ],
+            "scope": [
+              "parameter.0",
+              "goal.binder"
+            ],
+            "binders": [
+              "goal.body.expanded.1.0.binder",
+              "goal.body.expanded.1.0.body.binder"
+            ],
+            "paths": [
+              "goal.body.expanded.1.0"
+            ],
+            "predicate": null,
+            "children": [
+              "E"
+            ],
+            "body": "E",
+            "value": null,
+            "text": "∀ k : ℕ, w : Form M k · E",
+            "units": [
+              "^D",
+              "E"
+            ],
+            "mode": "whole_subtree",
+            "features": {
+              "symbols": [
+                "M",
+                "k",
+                "w",
+                "ℕ"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "form"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": [
+                "forall"
+              ]
+            },
+            "names": [
+              "M",
+              "D",
+              "k",
+              "w"
+            ]
+          },
+          "G": {
+            "kind": "atom",
+            "role": "conclusion",
+            "within": "F",
+            "refs": [
+              "parameter.0",
+              "goal.binder",
+              "goal.body.expanded.1.1.binder",
+              "goal.body.expanded.1.1.body.binder",
+              "goal.body.expanded.1.1.body.body.binder"
+            ],
+            "scope": [
+              "parameter.0",
+              "goal.binder",
+              "goal.body.expanded.1.1.binder",
+              "goal.body.expanded.1.1.body.binder",
+              "goal.body.expanded.1.1.body.body.binder"
+            ],
+            "binders": [],
+            "paths": [
+              "goal.body.expanded.1.1.body.body.body"
+            ],
+            "predicate": "Eq",
+            "children": [],
+            "body": null,
+            "value": null,
+            "text": "((↑((D 0) w) x) fun x => v) = (tangentSpaceCastModel 𝓘(ℝ, ℝ) (evalZeroForm M w x)) ((mfderiv% (evalZeroForm M w) x) v)",
+            "units": [
+              "G"
+            ],
+            "mode": "whole_subtree",
+            "features": {
+              "symbols": [
+                "D",
+                "M",
+                "v",
+                "w",
+                "x",
+                "ℝ"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "cast",
+                "eval",
+                "form",
+                "fun",
+                "mfderiv",
+                "model",
+                "space",
+                "tangent",
+                "zero"
+              ],
+              "operators": [
+                "=",
+                ">"
+              ],
+              "formulas": [
+                "((↑((D 0) w) x) fun x => v) = (tangentSpaceCastModel 𝓘(ℝ, ℝ) (evalZeroForm M w x)) ((mfderiv% (evalZeroForm M w) x) v)"
+              ],
+              "cues": []
+            },
+            "names": [
+              "M",
+              "D",
+              "w",
+              "x",
+              "v"
+            ]
+          },
+          "^F": {
+            "kind": "forall",
+            "role": "conclusion",
+            "within": "A",
+            "refs": [],
+            "scope": [
+              "parameter.0",
+              "goal.binder"
+            ],
+            "binders": [
+              "goal.body.expanded.1.1.binder",
+              "goal.body.expanded.1.1.body.binder",
+              "goal.body.expanded.1.1.body.body.binder"
+            ],
+            "paths": [
+              "goal.body.expanded.1.1",
+              "goal.body.expanded.1.1.body",
+              "goal.body.expanded.1.1.body.body"
+            ],
+            "predicate": null,
+            "children": [],
+            "body": null,
+            "value": null,
+            "text": "∀ w : Form M 0, x : M.carrier, v : Tangent M x",
+            "units": [
+              "^F"
+            ],
+            "mode": "head_only",
+            "features": {
+              "symbols": [
+                "M",
+                "v",
+                "w",
+                "x"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "carrier",
+                "form",
+                "tangent"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": [
+                "forall"
+              ]
+            },
+            "names": [
+              "w",
+              "x",
+              "v"
+            ]
+          },
+          "F": {
+            "kind": "forall",
+            "role": "conclusion",
+            "within": "A",
+            "refs": [
+              "parameter.0",
+              "goal.binder"
+            ],
+            "scope": [
+              "parameter.0",
+              "goal.binder"
+            ],
+            "binders": [
+              "goal.body.expanded.1.1.binder",
+              "goal.body.expanded.1.1.body.binder",
+              "goal.body.expanded.1.1.body.body.binder"
+            ],
+            "paths": [
+              "goal.body.expanded.1.1"
+            ],
+            "predicate": null,
+            "children": [
+              "G"
+            ],
+            "body": "G",
+            "value": null,
+            "text": "∀ w : Form M 0, x : M.carrier, v : Tangent M x · G",
+            "units": [
+              "^F",
+              "G"
+            ],
+            "mode": "whole_subtree",
+            "features": {
+              "symbols": [
+                "M",
+                "v",
+                "w",
+                "x"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "carrier",
+                "form",
+                "tangent"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": [
+                "forall"
+              ]
+            },
+            "names": [
+              "M",
+              "D",
+              "w",
+              "x",
+              "v"
+            ]
+          },
+          "^A": {
+            "kind": "exists_unique",
+            "role": "conclusion",
+            "within": null,
+            "refs": [],
+            "scope": [
+              "parameter.0"
+            ],
+            "binders": [
+              "goal.binder"
+            ],
+            "paths": [
+              "goal"
+            ],
+            "predicate": null,
+            "children": [],
+            "body": null,
+            "value": null,
+            "text": "∃! D : (k : ℕ) → Form M k →ₗ[ℝ] Form M (k + 1)",
+            "units": [
+              "^A"
+            ],
+            "mode": "head_only",
+            "features": {
+              "symbols": [
+                "D",
+                "M",
+                "k",
+                "ℕ",
+                "ℝ"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "form"
+              ],
+              "operators": [
+                "+",
+                "→"
+              ],
+              "formulas": [
+                "∃! D : (k : ℕ) → Form M k →ₗ[ℝ] Form M (k + 1)"
+              ],
+              "cues": [
+                "exists",
+                "unique"
+              ]
+            },
+            "names": [
+              "D"
+            ]
+          },
+          "A": {
+            "kind": "exists_unique",
+            "role": "conclusion",
+            "within": null,
+            "refs": [
+              "parameter.0"
+            ],
+            "scope": [
+              "parameter.0"
+            ],
+            "binders": [
+              "goal.binder"
+            ],
+            "paths": [
+              "goal"
+            ],
+            "predicate": null,
+            "children": [
+              "B",
+              "D",
+              "F"
+            ],
+            "body": "and(B, D, F)",
+            "value": null,
+            "text": "∃! D : (k : ℕ) → Form M k →ₗ[ℝ] Form M (k + 1) · and(B, D, F)",
+            "units": [
+              "^A",
+              "^B",
+              "C",
+              "^D",
+              "E",
+              "^F",
+              "G"
+            ],
+            "mode": "whole_subtree",
+            "features": {
+              "symbols": [
+                "D",
+                "M",
+                "k",
+                "ℕ",
+                "ℝ"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "form"
+              ],
+              "operators": [
+                "+",
+                "→"
+              ],
+              "formulas": [
+                "∃! D : (k : ℕ) → Form M k →ₗ[ℝ] Form M (k + 1)"
+              ],
+              "cues": [
+                "exists",
+                "unique"
+              ]
+            },
+            "names": [
+              "M",
+              "D"
+            ]
+          }
+        },
+        "relations": [
+          {
+            "id": "r1",
+            "kind": null,
+            "args": [
+              "C"
+            ],
+            "within": "B",
+            "source_node_ids": []
+          },
+          {
+            "id": "r2",
+            "kind": null,
+            "args": [
+              "E"
+            ],
+            "within": "D",
+            "source_node_ids": []
+          },
+          {
+            "id": "r3",
+            "kind": null,
+            "args": [
+              "G"
+            ],
+            "within": "F",
+            "source_node_ids": []
+          },
+          {
+            "id": "r4",
+            "kind": "and",
+            "args": [
+              "B",
+              "D",
+              "F"
+            ],
+            "within": "A",
+            "source_node_ids": [
+              "goal.body.expanded",
+              "goal.body.expanded.1"
+            ],
+            "transformation": "associative_flatten"
+          }
+        ],
+        "bindings": {
+          "parameter.0": {
+            "binder_info": "Lean.BinderInfo.default",
+            "id": "parameter.0",
+            "is_proposition": false,
+            "name": "M",
+            "role": "declaration",
+            "type": "SmoothManifold",
+            "display_name": "M"
+          },
+          "goal.binder": {
+            "binder_info": "Lean.BinderInfo.default",
+            "id": "goal.binder",
+            "is_proposition": false,
+            "name": "D",
+            "role": "declaration",
+            "type": "(k : ℕ) → Form M k →ₗ[ℝ] Form M (k + 1)"
+          },
+          "goal.body.expanded.0.binder": {
+            "binder_info": "Lean.BinderInfo.default",
+            "id": "goal.body.expanded.0.binder",
+            "is_proposition": false,
+            "name": "p",
+            "role": "declaration",
+            "type": "ℕ"
+          },
+          "goal.body.expanded.0.body.binder": {
+            "binder_info": "Lean.BinderInfo.default",
+            "id": "goal.body.expanded.0.body.binder",
+            "is_proposition": false,
+            "name": "q",
+            "role": "declaration",
+            "type": "ℕ"
+          },
+          "goal.body.expanded.0.body.body.binder": {
+            "binder_info": "Lean.BinderInfo.default",
+            "id": "goal.body.expanded.0.body.body.binder",
+            "is_proposition": false,
+            "name": "α",
+            "role": "declaration",
+            "type": "Form M p"
+          },
+          "goal.body.expanded.0.body.body.body.binder": {
+            "binder_info": "Lean.BinderInfo.default",
+            "id": "goal.body.expanded.0.body.body.body.binder",
+            "is_proposition": false,
+            "name": "β",
+            "role": "declaration",
+            "type": "Form M q"
+          },
+          "goal.body.expanded.1.0.binder": {
+            "binder_info": "Lean.BinderInfo.default",
+            "id": "goal.body.expanded.1.0.binder",
+            "is_proposition": false,
+            "name": "k",
+            "role": "declaration",
+            "type": "ℕ"
+          },
+          "goal.body.expanded.1.0.body.binder": {
+            "binder_info": "Lean.BinderInfo.default",
+            "id": "goal.body.expanded.1.0.body.binder",
+            "is_proposition": false,
+            "name": "w",
+            "role": "declaration",
+            "type": "Form M k"
+          },
+          "goal.body.expanded.1.1.binder": {
+            "binder_info": "Lean.BinderInfo.default",
+            "id": "goal.body.expanded.1.1.binder",
+            "is_proposition": false,
+            "name": "w",
+            "role": "declaration",
+            "type": "Form M 0"
+          },
+          "goal.body.expanded.1.1.body.binder": {
+            "binder_info": "Lean.BinderInfo.default",
+            "id": "goal.body.expanded.1.1.body.binder",
+            "is_proposition": false,
+            "name": "x",
+            "role": "declaration",
+            "type": "M.carrier"
+          },
+          "goal.body.expanded.1.1.body.body.binder": {
+            "binder_info": "Lean.BinderInfo.default",
+            "id": "goal.body.expanded.1.1.body.body.binder",
+            "is_proposition": false,
+            "name": "v",
+            "role": "declaration",
+            "type": "Tangent M x"
+          }
+        }
+      }
+    },
+    "active": "expanded",
+    "input_hashes": {
+      "../nl-logic-tree-cleanup-archive-2026-12-08/逻辑块规则测试_v0.8.5-r3_2026-12-08/agent_a/p05.json": "15902d770204429d134e450151bbfd08732b2b292638aa82afb11198b961ea2e",
+      "../形式化侧方法复核_2026-12-08/formal_pipeline/runs/20261209-135849-5ede89/p05/structure.json": "588741327cb57c944561938ad33e30873555379e42c39afac4c8b7e31ab68159",
+      "../形式化侧方法复核_2026-12-08/formal_pipeline/runs/20261209-135849-5ede89/p05/conclusion/conclusion.json": "7f6019a63217beb33c3b41027830e8a9d4f718fe778bc7ec94da66ee21cd728d",
+      "../形式化侧方法复核_2026-12-08/formal_pipeline/runs/20261209-135849-5ede89/p05/conclusion_expanded/conclusion.json": "da704e97325f61fbeed130963d93861c34a0d42e7be49fe437a2c6cfb1e77766"
+    }
+  },
+  "candidates": {
+    "b1": {
+      "ranked": [
+        {
+          "key": "^A",
+          "score": 9.006,
+          "shared": {
+            "symbols": [
+              "M"
+            ],
+            "operators": [
+              "+",
+              "→"
+            ]
+          },
+          "reasons": [
+            "角色相同",
+            "量词提示",
+            "原文另有附属块"
+          ]
+        },
+        {
+          "key": "A",
+          "score": 6.0234,
+          "shared": {
+            "symbols": [
+              "M"
+            ],
+            "operators": [
+              "+",
+              "→"
+            ]
+          },
+          "reasons": [
+            "角色相同",
+            "量词提示"
+          ]
+        },
+        {
+          "key": "^B",
+          "score": 3.5,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": [
+            "角色相同",
+            "原文另有附属块"
+          ]
+        },
+        {
+          "key": "^D",
+          "score": 3.5,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": [
+            "角色相同",
+            "原文另有附属块"
+          ]
+        },
+        {
+          "key": "^F",
+          "score": 3.5,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": [
+            "角色相同",
+            "原文另有附属块"
+          ]
+        },
+        {
+          "key": "C",
+          "score": 2.8252,
+          "shared": {
+            "symbols": [
+              "M"
+            ],
+            "operators": [
+              "+"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "E",
+          "score": 2.8252,
+          "shared": {
+            "symbols": [
+              "M"
+            ],
+            "operators": [
+              "+"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "B",
+          "score": 2.4752,
+          "shared": {
+            "symbols": [
+              "M"
+            ],
+            "operators": [
+              "+"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "D",
+          "score": 2.4752,
+          "shared": {
+            "symbols": [
+              "M"
+            ],
+            "operators": [
+              "+"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "G",
+          "score": 1.5,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "F",
+          "score": 1.15,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "parameter.0",
+          "score": 1,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": []
+        }
+      ],
+      "combinations": [
+        {
+          "targets": [
+            "^A",
+            "B"
+          ],
+          "reason": "绑定头与单个完整性质分支"
+        },
+        {
+          "targets": [
+            "^A",
+            "D"
+          ],
+          "reason": "绑定头与单个完整性质分支"
+        },
+        {
+          "targets": [
+            "^A",
+            "F"
+          ],
+          "reason": "绑定头与单个完整性质分支"
+        },
+        {
+          "targets": [
+            "^A",
+            "^B"
+          ],
+          "reason": "量词头或别名与单个分支"
+        },
+        {
+          "targets": [
+            "^A",
+            "^D"
+          ],
+          "reason": "量词头或别名与单个分支"
+        },
+        {
+          "targets": [
+            "^A",
+            "^F"
+          ],
+          "reason": "量词头或别名与单个分支"
+        }
+      ],
+      "attached": [
+        "b2",
+        "b3"
+      ]
+    },
+    "b2": {
+      "ranked": [
+        {
+          "key": "C",
+          "score": 3.0806,
+          "shared": {
+            "operators": [
+              "=",
+              "^"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "B",
+          "score": 2.7306,
+          "shared": {
+            "operators": [
+              "=",
+              "^"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "A",
+          "score": 2.098,
+          "shared": {
+            "operators": [
+              "=",
+              "^"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "E",
+          "score": 1.1903,
+          "shared": {
+            "operators": [
+              "="
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "G",
+          "score": 1.1903,
+          "shared": {
+            "operators": [
+              "="
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "D",
+          "score": 0.8403,
+          "shared": {
+            "operators": [
+              "="
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "F",
+          "score": 0.8403,
+          "shared": {
+            "operators": [
+              "="
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.0",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "^A",
+          "score": -0.5,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "^B",
+          "score": -0.5,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "^D",
+          "score": -0.5,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "^F",
+          "score": -0.5,
+          "shared": {},
+          "reasons": []
+        }
+      ],
+      "combinations": [
+        {
+          "targets": [
+            "^A",
+            "B"
+          ],
+          "reason": "量词头或别名与单个分支"
+        },
+        {
+          "targets": [
+            "^A",
+            "D"
+          ],
+          "reason": "量词头或别名与单个分支"
+        },
+        {
+          "targets": [
+            "B",
+            "D",
+            "F"
+          ],
+          "reason": "同域合取分组"
+        }
+      ],
+      "attached": []
+    },
+    "b3": {
+      "ranked": [
+        {
+          "key": "C",
+          "score": 4.0806,
+          "shared": {
+            "symbols": [
+              "M"
+            ],
+            "operators": [
+              "=",
+              "^"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "B",
+          "score": 3.7306,
+          "shared": {
+            "symbols": [
+              "M"
+            ],
+            "operators": [
+              "=",
+              "^"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "A",
+          "score": 3.098,
+          "shared": {
+            "symbols": [
+              "M"
+            ],
+            "operators": [
+              "=",
+              "^"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "E",
+          "score": 2.1903,
+          "shared": {
+            "symbols": [
+              "M"
+            ],
+            "operators": [
+              "="
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "G",
+          "score": 2.1903,
+          "shared": {
+            "symbols": [
+              "M"
+            ],
+            "operators": [
+              "="
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "D",
+          "score": 1.8403,
+          "shared": {
+            "symbols": [
+              "M"
+            ],
+            "operators": [
+              "="
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "F",
+          "score": 1.8403,
+          "shared": {
+            "symbols": [
+              "M"
+            ],
+            "operators": [
+              "="
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "^A",
+          "score": 1,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "^B",
+          "score": 1,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "^D",
+          "score": 1,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "^F",
+          "score": 1,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.0",
+          "score": 1,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": []
+        }
+      ],
+      "combinations": [
+        {
+          "targets": [
+            "^A",
+            "B"
+          ],
+          "reason": "绑定头与单个完整性质分支"
+        },
+        {
+          "targets": [
+            "^A",
+            "D"
+          ],
+          "reason": "绑定头与单个完整性质分支"
+        },
+        {
+          "targets": [
+            "^A",
+            "F"
+          ],
+          "reason": "绑定头与单个完整性质分支"
+        },
+        {
+          "targets": [
+            "B",
+            "D",
+            "F"
+          ],
+          "reason": "同域合取分组"
+        }
+      ],
+      "attached": []
+    }
+  },
+  "matches": [
+    {
+      "blocks": [
+        "b1"
+      ],
+      "targets": [
+        "^A",
+        "B"
+      ],
+      "status": "matched",
+      "by": "model",
+      "reason": "原文“存在唯一……次数 +1”对应 ^A 的 ∃! D 及类型 D : (k : ℕ) → Form M k →ₗ[ℝ] Form M (k + 1)；“anti-derivation”的乘积求导律由 B 所辖的 C 承载，即对任意 p、q、α、β 的楔积求导等式。",
+      "remaining": "",
+      "locations": [
+        {
+          "key": "^A",
+          "mode": "head_only",
+          "view": "expanded",
+          "paths": [
+            "goal"
+          ],
+          "within": null,
+          "scope": [
+            "parameter.0"
+          ],
+          "binders": [
+            "goal.binder"
+          ],
+          "units": [
+            "^A"
+          ],
+          "shared": false
+        },
+        {
+          "key": "B",
+          "mode": "whole_subtree",
+          "view": "expanded",
+          "paths": [
+            "goal.body.expanded.0"
+          ],
+          "within": "A",
+          "scope": [
+            "parameter.0",
+            "goal.binder"
+          ],
+          "binders": [
+            "goal.body.expanded.0.binder",
+            "goal.body.expanded.0.body.binder",
+            "goal.body.expanded.0.body.body.binder",
+            "goal.body.expanded.0.body.body.body.binder"
+          ],
+          "units": [
+            "^B",
+            "C"
+          ],
+          "shared": false
+        }
+      ]
+    },
+    {
+      "blocks": [
+        "b2"
+      ],
+      "targets": [
+        "D"
+      ],
+      "status": "matched",
+      "by": "model",
+      "reason": "原文“d^2 = 0”对应 D 所辖的 E：对任意 k : ℕ、w : Form M k，有 (D (k + 1)) ((D k) w) = 0；D 含所需的 k、w 绑定，是该条件的完整子树。",
+      "remaining": "",
+      "locations": [
+        {
+          "key": "D",
+          "mode": "whole_subtree",
+          "view": "expanded",
+          "paths": [
+            "goal.body.expanded.1.0"
+          ],
+          "within": "A",
+          "scope": [
+            "parameter.0",
+            "goal.binder"
+          ],
+          "binders": [
+            "goal.body.expanded.1.0.binder",
+            "goal.body.expanded.1.0.body.binder"
+          ],
+          "units": [
+            "^D",
+            "E"
+          ],
+          "shared": false
+        }
+      ]
+    },
+    {
+      "blocks": [
+        "b3"
+      ],
+      "targets": [
+        "F"
+      ],
+      "status": "matched",
+      "by": "model",
+      "reason": "原文“f∈C∞(M) = E^0(M)，df 是 f 的微分”对应 F 所辖的 G：对 w : Form M 0 及 x、v，((D 0) w) 在 x 处对 v 的取值等于 evalZeroForm M w 的 mfderiv 在 x 处对 v 的取值。",
+      "remaining": "",
+      "locations": [
+        {
+          "key": "F",
+          "mode": "whole_subtree",
+          "view": "expanded",
+          "paths": [
+            "goal.body.expanded.1.1"
+          ],
+          "within": "A",
+          "scope": [
+            "parameter.0",
+            "goal.binder"
+          ],
+          "binders": [
+            "goal.body.expanded.1.1.binder",
+            "goal.body.expanded.1.1.body.binder",
+            "goal.body.expanded.1.1.body.body.binder"
+          ],
+          "units": [
+            "^F",
+            "G"
+          ],
+          "shared": false
+        }
+      ]
+    }
+  ],
+  "model": {
+    "mode": "replay",
+    "request_sha256": "3cba87ef5a23f6d3043ed1d878f6f2d261dcebff64e1d2f3c6b142698985eed4",
+    "replayed_from": "runs/20261214-190933-04e6dfaa/A/p05",
+    "nonce": "D4M2-MQK",
+    "usage": "deepseek-flash | 2317 in / 2395 out",
+    "repairs": 0
+  },
+  "unreferenced": [
+    "parameter.0"
+  ],
+  "errors": []
+}

@@ -1,0 +1,2 @@
+# Preserve recorded hashes and the exact bytes of archived replies.
+* -text whitespace=cr-at-eol

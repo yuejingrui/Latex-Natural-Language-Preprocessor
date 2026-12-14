@@ -1,0 +1,10 @@
+✅ 回答好了。验证码:U93A-YZ4
+
+DeepSeek 的回答:
+────────────
+{"matches":[{"blocks":["b1"],"targets":["parameter.0","parameter.1","parameter.2","parameter.3"],"status":"matched","reason":"原文首次明写映射源 M^c、目标 N^d 与 ψ: M^c→N^d 且为 C^∞；分别对应 M、N 的声明、ψ 的类型及 SmoothMap 条件。","remaining":""},{"blocks":["b2"],"targets":["parameter.4"],"status":"matched","reason":"原文“n is a point of N”对应参数 n : N.carrier。","remaining":""},{"blocks":["b3"],"targets":["^A","parameter.5"],"status":"matched","reason":"原文首次定义 P = ψ⁻¹(n) 并称其非空；let 头 ^A 承载 P 的定义，parameter.5 承载 Nonempty 条件。","remaining":""},{"blocks":["b4"],"targets":["parameter.6"],"status":"matched","reason":"原文对 m∈P（即 ψ m = n）要求 dψ 满射；parameter.6 正是对所有 m 在 ψ m = n 条件下 mfderiv 满射的量词化条件。","remaining":""},{"blocks":["b5"],"targets":["^B","F"],"status":"matched","reason":"“P has a unique manifold structure”中的存在由存在量词头 ^B 承载，唯一性由对所有 T 满足相应浸入条件时 SameStructure S T 的 F 承载；具体性质留给后续块。","remaining":""},{"blocks":["b6"],"targets":["C"],"status":"matched","reason":"原文“such that (P,i) is a submanifold of M, where i is the inclusion map”对应 C 中 S.manifold 到 M 的 Immersion，映射为包含映射 subsetInclusion。","remaining":""},{"blocks":["b7"],"targets":["D"],"status":"matched","reason":"原文“i: P→M is actually an imbedding”对应 D 的 Topology.IsEmbedding，作用对象是包含映射 subsetInclusion。","remaining":""},{"blocks":["b8"],"targets":["E"],"status":"matched","reason":"原文“dimension of P is c-d”对应 E 中 S.manifold.dim = M.dim - N.dim。","remaining":""}]}
+
+[deepseek: deepseek-flash | 2770 in / 6354 out]
+────────────
+
+向用户报告时请附上验证码 U93A-YZ4。

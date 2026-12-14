@@ -1,0 +1,10 @@
+✅ 回答好了。验证码:P8L8-P96
+
+DeepSeek 的回答:
+────────────
+{"matches":[{"blocks":["b1"],"targets":["parameter.0","parameter.1","parameter.2","parameter.3"],"status":"matched","reason":"原文首次引入底流形 M、维数参数 c 与分布 𝒟，并称 𝒟 是 c 维、对合的分布；parameter.0 声明 M，parameter.1 声明 c，parameter.2 给出 D : Distribution M c，parameter.3 给出 hD : Involutive M D。","remaining":""},{"blocks":["b2"],"targets":["parameter.4"],"status":"matched","reason":"原文“m ∈ M”引入点 m，parameter.4 正声明 m : M.carrier；M 已在 b1 引入，这里只是引用。","remaining":""},{"blocks":["b3"],"targets":["A"],"status":"matched","reason":"原文断言存在经过 m 的 𝒟 的积分流形；A 是完整存在子树，包含绑定 N、ι，B 的 IntegralManifold M D N ι，以及 C 的 m ∈ range ι。","remaining":""},{"blocks":["b4"],"targets":["^D","E","F","G"],"status":"matched","reason":"原文存在以 m 为中心的立方坐标图；^D 绑定 chart : SmoothChart M，E 给出 m ∈ chart.source，F 给出 chart m = 0，G 连同其 H、I 给出半径 r>0 及盒状目标域，承载立方坐标图；坐标函数由 chart 及 I 中的 Fin M.dim 坐标索引承载。J、O 留给后续块。","remaining":""},{"blocks":["b5"],"targets":["J"],"status":"matched","reason":"原文称这些坐标切片都是 𝒟 的积分流形；J 是对目标域内所有参数 a，存在积分流形且其像等于 Slice M c chart a 的完整全称分支，K 给出 a 位于目标域的条件。","remaining":""},{"blocks":["b6"],"targets":["^O","P","Q","R"],"status":"matched","reason":"原文“若 (N,φ) 是连通积分流形且 φ(N) ⊂ U”对应 O 的量词头与前提：^O 绑定 N、ι，P 给出 ConnectedSpace N.carrier，Q 给出 IntegralManifold M D N ι，R 给出 range ι ⊆ chart.source。结论 S 留给 b7。","remaining":""},{"blocks":["b7"],"targets":["S"],"status":"matched","reason":"原文“则 φ(N) 位于某个切片中”对应 O 的结论分支 S：存在 a，且 T 给出 a 位于目标域，U 给出 range ι ⊆ Slice M c chart a。","remaining":""}]}
+
+[deepseek: deepseek-flash | 3599 in / 7972 out]
+────────────
+
+向用户报告时请附上验证码 P8L8-P96。

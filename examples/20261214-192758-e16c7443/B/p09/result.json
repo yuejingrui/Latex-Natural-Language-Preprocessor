@@ -1,0 +1,1086 @@
+{
+  "case": {
+    "id": "p09",
+    "round": "B",
+    "title": "Clifford 电路的强模拟",
+    "baseline": "v0.8.5-r3",
+    "nl": {
+      "blocks": [
+        {
+          "id": "b1",
+          "role": "conclusion",
+          "text": "Any Clifford operations, applied to the input state |0⟩^⊗n followed by the Z measurements, can be simulated efficiently in the strong sense.",
+          "subject_from": null,
+          "explanations": [],
+          "introduces_variable": true,
+          "declaration_spans": [
+            "Clifford operations"
+          ],
+          "sentence": "s1",
+          "span": [
+            0,
+            119
+          ],
+          "source_span": [
+            0,
+            140
+          ],
+          "features": {
+            "symbols": [
+              "Z",
+              "n"
+            ],
+            "index_bases": [],
+            "declared": [],
+            "terms": [
+              "applied",
+              "clifford",
+              "efficiently",
+              "followed",
+              "input",
+              "measurements",
+              "operations",
+              "sense",
+              "simulated",
+              "state",
+              "strong"
+            ],
+            "operators": [
+              "^",
+              "⊗"
+            ],
+            "formulas": [
+              "applied to the input state |0⟩^⊗n followed by the Z measurements"
+            ],
+            "cues": [
+              "forall"
+            ]
+          }
+        }
+      ],
+      "relations": [],
+      "warnings": [],
+      "prefixes": {
+        "s1": ""
+      },
+      "source": "Any Clifford operations, applied to the input state |0⟩^⊗n followed by the Z measurements, can be simulated efficiently in the strong sense.",
+      "issues": []
+    },
+    "views": {
+      "original": {
+        "view": "original",
+        "formula": "A",
+        "roots": [
+          "A"
+        ],
+        "catalog": {
+          "D": {
+            "kind": "atom",
+            "role": "conclusion",
+            "within": "C",
+            "refs": [
+              "goal.body.binder",
+              "goal.body.body.binder",
+              "goal.body.body.body.binder",
+              "goal.body.body.body.body.binder",
+              "goal.body.body.body.body.body.body.binder"
+            ],
+            "scope": [
+              "goal.binder",
+              "goal.body.binder",
+              "goal.body.body.binder",
+              "goal.body.body.body.binder",
+              "goal.body.body.body.body.binder",
+              "goal.body.body.body.body.body.binder",
+              "goal.body.body.body.body.body.body.binder",
+              "goal.body.body.body.body.body.body.body.binder",
+              "goal.body.body.body.body.body.body.body.body.binder"
+            ],
+            "binders": [],
+            "paths": [
+              "goal.body.body.body.body.body.body.body.body.body.0"
+            ],
+            "predicate": "LE.le",
+            "children": [],
+            "body": null,
+            "value": null,
+            "text": "time ≤ C * (n + circuit.length + 1) ^ k",
+            "units": [
+              "D"
+            ],
+            "mode": "whole_subtree",
+            "features": {
+              "symbols": [
+                "C",
+                "k",
+                "n"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "circuit",
+                "length",
+                "time"
+              ],
+              "operators": [
+                "*",
+                "+",
+                "^",
+                "≤"
+              ],
+              "formulas": [
+                "time ≤ C * (n + circuit.length + 1) ^ k"
+              ],
+              "cues": []
+            },
+            "names": [
+              "C",
+              "k",
+              "n",
+              "circuit",
+              "time"
+            ]
+          },
+          "E": {
+            "kind": "atom",
+            "role": "conclusion",
+            "within": "C",
+            "refs": [
+              "goal.binder",
+              "goal.body.body.body.binder",
+              "goal.body.body.body.body.binder",
+              "goal.body.body.body.body.body.binder",
+              "goal.body.body.body.body.body.body.binder"
+            ],
+            "scope": [
+              "goal.binder",
+              "goal.body.binder",
+              "goal.body.body.binder",
+              "goal.body.body.body.binder",
+              "goal.body.body.body.body.binder",
+              "goal.body.body.body.body.body.binder",
+              "goal.body.body.body.body.body.body.binder",
+              "goal.body.body.body.body.body.body.body.binder",
+              "goal.body.body.body.body.body.body.body.body.binder"
+            ],
+            "binders": [],
+            "paths": [
+              "goal.body.body.body.body.body.body.body.body.body.1.0"
+            ],
+            "predicate": "Eq",
+            "children": [],
+            "body": null,
+            "value": null,
+            "text": "(T.run (Clifford.inputCode circuit b) time).state = none",
+            "units": [
+              "E"
+            ],
+            "mode": "whole_subtree",
+            "features": {
+              "symbols": [
+                "T",
+                "b"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "circuit",
+                "clifford",
+                "code",
+                "input",
+                "none",
+                "run",
+                "state",
+                "time"
+              ],
+              "operators": [
+                "="
+              ],
+              "formulas": [
+                "(T.run (Clifford.inputCode circuit b) time).state = none"
+              ],
+              "cues": []
+            },
+            "names": [
+              "T",
+              "n",
+              "circuit",
+              "b",
+              "time"
+            ]
+          },
+          "F": {
+            "kind": "atom",
+            "role": "conclusion",
+            "within": "C",
+            "refs": [
+              "goal.binder",
+              "goal.body.body.body.binder",
+              "goal.body.body.body.body.binder",
+              "goal.body.body.body.body.body.binder",
+              "goal.body.body.body.body.body.body.binder",
+              "goal.body.body.body.body.body.body.body.binder",
+              "goal.body.body.body.body.body.body.body.body.binder"
+            ],
+            "scope": [
+              "goal.binder",
+              "goal.body.binder",
+              "goal.body.body.binder",
+              "goal.body.body.body.binder",
+              "goal.body.body.body.body.binder",
+              "goal.body.body.body.body.body.binder",
+              "goal.body.body.body.body.body.body.binder",
+              "goal.body.body.body.body.body.body.body.binder",
+              "goal.body.body.body.body.body.body.body.body.binder"
+            ],
+            "binders": [],
+            "paths": [
+              "goal.body.body.body.body.body.body.body.body.body.1.1.0"
+            ],
+            "predicate": "ReferenceDataset15.Clifford.readsOutput",
+            "children": [],
+            "body": null,
+            "value": null,
+            "text": "Clifford.readsOutput (T.run (Clifford.inputCode circuit b) time) (Clifford.outputCode isZero exponent)",
+            "units": [
+              "F"
+            ],
+            "mode": "whole_subtree",
+            "features": {
+              "symbols": [
+                "T",
+                "b"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "circuit",
+                "clifford",
+                "code",
+                "exponent",
+                "input",
+                "output",
+                "reads",
+                "run",
+                "time",
+                "zero"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": []
+            },
+            "names": [
+              "T",
+              "n",
+              "circuit",
+              "b",
+              "time",
+              "isZero",
+              "exponent"
+            ]
+          },
+          "G": {
+            "kind": "atom",
+            "role": "conclusion",
+            "within": "C",
+            "refs": [
+              "goal.body.body.body.binder",
+              "goal.body.body.body.body.binder",
+              "goal.body.body.body.body.body.binder",
+              "goal.body.body.body.body.body.body.body.binder",
+              "goal.body.body.body.body.body.body.body.body.binder"
+            ],
+            "scope": [
+              "goal.binder",
+              "goal.body.binder",
+              "goal.body.body.binder",
+              "goal.body.body.body.binder",
+              "goal.body.body.body.body.binder",
+              "goal.body.body.body.body.body.binder",
+              "goal.body.body.body.body.body.body.binder",
+              "goal.body.body.body.body.body.body.body.binder",
+              "goal.body.body.body.body.body.body.body.body.binder"
+            ],
+            "binders": [],
+            "paths": [
+              "goal.body.body.body.body.body.body.body.body.body.1.1.1"
+            ],
+            "predicate": "Eq",
+            "children": [],
+            "body": null,
+            "value": null,
+            "text": "Clifford.probability circuit b = if isZero = true then 0 else (2 ^ exponent)⁻¹",
+            "units": [
+              "G"
+            ],
+            "mode": "whole_subtree",
+            "features": {
+              "symbols": [
+                "b"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "circuit",
+                "clifford",
+                "else",
+                "exponent",
+                "probability",
+                "true",
+                "zero"
+              ],
+              "operators": [
+                "=",
+                "^"
+              ],
+              "formulas": [
+                "Clifford.probability circuit b =",
+                "isZero = true",
+                "0 else (2 ^ exponent)⁻¹"
+              ],
+              "cues": [
+                "condition",
+                "result"
+              ]
+            },
+            "names": [
+              "n",
+              "circuit",
+              "b",
+              "isZero",
+              "exponent"
+            ]
+          },
+          "^C": {
+            "kind": "exists",
+            "role": "conclusion",
+            "within": "B",
+            "refs": [],
+            "scope": [
+              "goal.binder",
+              "goal.body.binder",
+              "goal.body.body.binder",
+              "goal.body.body.body.binder",
+              "goal.body.body.body.body.binder",
+              "goal.body.body.body.body.body.binder"
+            ],
+            "binders": [
+              "goal.body.body.body.body.body.body.binder",
+              "goal.body.body.body.body.body.body.body.binder",
+              "goal.body.body.body.body.body.body.body.body.binder"
+            ],
+            "paths": [
+              "goal.body.body.body.body.body.body",
+              "goal.body.body.body.body.body.body.body",
+              "goal.body.body.body.body.body.body.body.body"
+            ],
+            "predicate": null,
+            "children": [],
+            "body": null,
+            "value": null,
+            "text": "∃ time : ℕ, isZero : Bool, exponent : ℕ",
+            "units": [
+              "^C"
+            ],
+            "mode": "head_only",
+            "features": {
+              "symbols": [
+                "ℕ"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "bool",
+                "exponent",
+                "time",
+                "zero"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": [
+                "exists"
+              ]
+            },
+            "names": [
+              "time",
+              "isZero",
+              "exponent"
+            ]
+          },
+          "C": {
+            "kind": "exists",
+            "role": "conclusion",
+            "within": "B",
+            "refs": [
+              "goal.binder",
+              "goal.body.binder",
+              "goal.body.body.binder",
+              "goal.body.body.body.binder",
+              "goal.body.body.body.body.binder",
+              "goal.body.body.body.body.body.binder"
+            ],
+            "scope": [
+              "goal.binder",
+              "goal.body.binder",
+              "goal.body.body.binder",
+              "goal.body.body.body.binder",
+              "goal.body.body.body.body.binder",
+              "goal.body.body.body.body.body.binder"
+            ],
+            "binders": [
+              "goal.body.body.body.body.body.body.binder",
+              "goal.body.body.body.body.body.body.body.binder",
+              "goal.body.body.body.body.body.body.body.body.binder"
+            ],
+            "paths": [
+              "goal.body.body.body.body.body.body"
+            ],
+            "predicate": null,
+            "children": [
+              "D",
+              "E",
+              "F",
+              "G"
+            ],
+            "body": "and(D, E, F, G)",
+            "value": null,
+            "text": "∃ time : ℕ, isZero : Bool, exponent : ℕ · and(D, E, F, G)",
+            "units": [
+              "^C",
+              "D",
+              "E",
+              "F",
+              "G"
+            ],
+            "mode": "whole_subtree",
+            "features": {
+              "symbols": [
+                "ℕ"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "bool",
+                "exponent",
+                "time",
+                "zero"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": [
+                "exists"
+              ]
+            },
+            "names": [
+              "T",
+              "C",
+              "k",
+              "n",
+              "circuit",
+              "b",
+              "time",
+              "isZero",
+              "exponent"
+            ]
+          },
+          "^B": {
+            "kind": "forall",
+            "role": "conclusion",
+            "within": "A",
+            "refs": [],
+            "scope": [
+              "goal.binder",
+              "goal.body.binder",
+              "goal.body.body.binder"
+            ],
+            "binders": [
+              "goal.body.body.body.binder",
+              "goal.body.body.body.body.binder",
+              "goal.body.body.body.body.body.binder"
+            ],
+            "paths": [
+              "goal.body.body.body",
+              "goal.body.body.body.body",
+              "goal.body.body.body.body.body"
+            ],
+            "predicate": null,
+            "children": [],
+            "body": null,
+            "value": null,
+            "text": "∀ n : ℕ, circuit : List (Clifford.Gate n), b : Clifford.Bits n",
+            "units": [
+              "^B"
+            ],
+            "mode": "head_only",
+            "features": {
+              "symbols": [
+                "b",
+                "n",
+                "ℕ"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "bits",
+                "circuit",
+                "clifford",
+                "gate",
+                "list"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": [
+                "forall"
+              ]
+            },
+            "names": [
+              "n",
+              "circuit",
+              "b"
+            ]
+          },
+          "B": {
+            "kind": "forall",
+            "role": "conclusion",
+            "within": "A",
+            "refs": [
+              "goal.binder",
+              "goal.body.binder",
+              "goal.body.body.binder"
+            ],
+            "scope": [
+              "goal.binder",
+              "goal.body.binder",
+              "goal.body.body.binder"
+            ],
+            "binders": [
+              "goal.body.body.body.binder",
+              "goal.body.body.body.body.binder",
+              "goal.body.body.body.body.body.binder"
+            ],
+            "paths": [
+              "goal.body.body.body"
+            ],
+            "predicate": null,
+            "children": [
+              "C"
+            ],
+            "body": "C",
+            "value": null,
+            "text": "∀ n : ℕ, circuit : List (Clifford.Gate n), b : Clifford.Bits n · C",
+            "units": [
+              "^B",
+              "^C",
+              "D",
+              "E",
+              "F",
+              "G"
+            ],
+            "mode": "whole_subtree",
+            "features": {
+              "symbols": [
+                "b",
+                "n",
+                "ℕ"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "bits",
+                "circuit",
+                "clifford",
+                "gate",
+                "list"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": [
+                "forall"
+              ]
+            },
+            "names": [
+              "T",
+              "C",
+              "k",
+              "n",
+              "circuit",
+              "b"
+            ]
+          },
+          "^A": {
+            "kind": "exists",
+            "role": "conclusion",
+            "within": null,
+            "refs": [],
+            "scope": [],
+            "binders": [
+              "goal.binder",
+              "goal.body.binder",
+              "goal.body.body.binder"
+            ],
+            "paths": [
+              "goal",
+              "goal.body",
+              "goal.body.body"
+            ],
+            "predicate": null,
+            "children": [],
+            "body": null,
+            "value": null,
+            "text": "∃ T : Clifford.Machine, C : ℕ, k : ℕ",
+            "units": [
+              "^A"
+            ],
+            "mode": "head_only",
+            "features": {
+              "symbols": [
+                "C",
+                "T",
+                "k",
+                "ℕ"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "clifford",
+                "machine"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": [
+                "exists"
+              ]
+            },
+            "names": [
+              "T",
+              "C",
+              "k"
+            ]
+          },
+          "A": {
+            "kind": "exists",
+            "role": "conclusion",
+            "within": null,
+            "refs": [],
+            "scope": [],
+            "binders": [
+              "goal.binder",
+              "goal.body.binder",
+              "goal.body.body.binder"
+            ],
+            "paths": [
+              "goal"
+            ],
+            "predicate": null,
+            "children": [
+              "B"
+            ],
+            "body": "B",
+            "value": null,
+            "text": "∃ T : Clifford.Machine, C : ℕ, k : ℕ · B",
+            "units": [
+              "^A",
+              "^B",
+              "^C",
+              "D",
+              "E",
+              "F",
+              "G"
+            ],
+            "mode": "whole_subtree",
+            "features": {
+              "symbols": [
+                "C",
+                "T",
+                "k",
+                "ℕ"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "clifford",
+                "machine"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": [
+                "exists"
+              ]
+            },
+            "names": [
+              "T",
+              "C",
+              "k"
+            ]
+          }
+        },
+        "relations": [
+          {
+            "id": "r1",
+            "kind": "and",
+            "args": [
+              "D",
+              "E",
+              "F",
+              "G"
+            ],
+            "within": "C",
+            "source_node_ids": [
+              "goal.body.body.body.body.body.body.body.body.body",
+              "goal.body.body.body.body.body.body.body.body.body.1",
+              "goal.body.body.body.body.body.body.body.body.body.1.1"
+            ],
+            "transformation": "associative_flatten"
+          },
+          {
+            "id": "r2",
+            "kind": null,
+            "args": [
+              "C"
+            ],
+            "within": "B",
+            "source_node_ids": []
+          },
+          {
+            "id": "r3",
+            "kind": null,
+            "args": [
+              "B"
+            ],
+            "within": "A",
+            "source_node_ids": []
+          }
+        ],
+        "bindings": {
+          "goal.binder": {
+            "binder_info": "Lean.BinderInfo.default",
+            "id": "goal.binder",
+            "is_proposition": false,
+            "name": "T",
+            "role": "declaration",
+            "type": "Clifford.Machine"
+          },
+          "goal.body.binder": {
+            "binder_info": "Lean.BinderInfo.default",
+            "id": "goal.body.binder",
+            "is_proposition": false,
+            "name": "C",
+            "role": "declaration",
+            "type": "ℕ"
+          },
+          "goal.body.body.binder": {
+            "binder_info": "Lean.BinderInfo.default",
+            "id": "goal.body.body.binder",
+            "is_proposition": false,
+            "name": "k",
+            "role": "declaration",
+            "type": "ℕ"
+          },
+          "goal.body.body.body.binder": {
+            "binder_info": "Lean.BinderInfo.default",
+            "id": "goal.body.body.body.binder",
+            "is_proposition": false,
+            "name": "n",
+            "role": "declaration",
+            "type": "ℕ"
+          },
+          "goal.body.body.body.body.binder": {
+            "binder_info": "Lean.BinderInfo.default",
+            "id": "goal.body.body.body.body.binder",
+            "is_proposition": false,
+            "name": "circuit",
+            "role": "declaration",
+            "type": "List (Clifford.Gate n)"
+          },
+          "goal.body.body.body.body.body.binder": {
+            "binder_info": "Lean.BinderInfo.default",
+            "id": "goal.body.body.body.body.body.binder",
+            "is_proposition": false,
+            "name": "b",
+            "role": "declaration",
+            "type": "Clifford.Bits n"
+          },
+          "goal.body.body.body.body.body.body.binder": {
+            "binder_info": "Lean.BinderInfo.default",
+            "id": "goal.body.body.body.body.body.body.binder",
+            "is_proposition": false,
+            "name": "time",
+            "role": "declaration",
+            "type": "ℕ"
+          },
+          "goal.body.body.body.body.body.body.body.binder": {
+            "binder_info": "Lean.BinderInfo.default",
+            "id": "goal.body.body.body.body.body.body.body.binder",
+            "is_proposition": false,
+            "name": "isZero",
+            "role": "declaration",
+            "type": "Bool"
+          },
+          "goal.body.body.body.body.body.body.body.body.binder": {
+            "binder_info": "Lean.BinderInfo.default",
+            "id": "goal.body.body.body.body.body.body.body.body.binder",
+            "is_proposition": false,
+            "name": "exponent",
+            "role": "declaration",
+            "type": "ℕ"
+          }
+        }
+      }
+    },
+    "active": "original",
+    "input_hashes": {
+      "../nl-logic-tree-cleanup-archive-2026-12-08/逻辑块规则测试_v0.8.5-r3_2026-12-08/agent_b/p09.json": "706987a3fa21f69f38fa10a1a674499c7c423c78c974ff21c110641709205bfe",
+      "../形式化侧方法复核_2026-12-08/formal_pipeline/runs/20261209-135849-5ede89/p09/structure.json": "8255af9ba3ddfa276324ec3549e07e9edd454f6904a49b794fcf16b6cc0e1b97",
+      "../形式化侧方法复核_2026-12-08/formal_pipeline/runs/20261209-135849-5ede89/p09/conclusion/conclusion.json": "835c26e5ac874f7c833ccb7121903ac7f360bf8e07667b26da4d118ccfd807b6"
+    }
+  },
+  "candidates": {
+    "b1": {
+      "ranked": [
+        {
+          "key": "B",
+          "score": 15.7999,
+          "shared": {
+            "terms": [
+              "clifford",
+              "input",
+              "state"
+            ],
+            "symbols": [
+              "n"
+            ],
+            "operators": [
+              "^"
+            ]
+          },
+          "reasons": [
+            "角色相同",
+            "量词提示",
+            "量词和正文可合看"
+          ]
+        },
+        {
+          "key": "C",
+          "score": 13.8919,
+          "shared": {
+            "terms": [
+              "clifford",
+              "input",
+              "state"
+            ],
+            "symbols": [
+              "n"
+            ],
+            "operators": [
+              "^"
+            ]
+          },
+          "reasons": [
+            "角色相同",
+            "量词和正文可合看"
+          ]
+        },
+        {
+          "key": "A",
+          "score": 13.722,
+          "shared": {
+            "terms": [
+              "clifford",
+              "input",
+              "state"
+            ],
+            "symbols": [
+              "n"
+            ],
+            "operators": [
+              "^"
+            ]
+          },
+          "reasons": [
+            "角色相同",
+            "量词和正文可合看"
+          ]
+        },
+        {
+          "key": "E",
+          "score": 12.3925,
+          "shared": {
+            "terms": [
+              "clifford",
+              "input",
+              "state"
+            ],
+            "symbols": [
+              "n"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "F",
+          "score": 8.1175,
+          "shared": {
+            "terms": [
+              "clifford",
+              "input"
+            ],
+            "symbols": [
+              "n"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "^B",
+          "score": 5.8685,
+          "shared": {
+            "terms": [
+              "clifford"
+            ],
+            "symbols": [
+              "n"
+            ]
+          },
+          "reasons": [
+            "角色相同",
+            "量词提示"
+          ]
+        },
+        {
+          "key": "G",
+          "score": 5.6806,
+          "shared": {
+            "terms": [
+              "clifford"
+            ],
+            "symbols": [
+              "n"
+            ],
+            "operators": [
+              "^"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "D",
+          "score": 3.1016,
+          "shared": {
+            "symbols": [
+              "n"
+            ],
+            "operators": [
+              "^"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "^A",
+          "score": 2.579,
+          "shared": {
+            "terms": [
+              "clifford"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "^C",
+          "score": 0,
+          "shared": {},
+          "reasons": [
+            "角色相同"
+          ]
+        }
+      ],
+      "combinations": [
+        {
+          "targets": [
+            "^C",
+            "E"
+          ],
+          "reason": "量词头或别名与单个分支"
+        },
+        {
+          "targets": [
+            "^C",
+            "F"
+          ],
+          "reason": "量词头或别名与单个分支"
+        },
+        {
+          "targets": [
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "reason": "同域合取分组"
+        }
+      ],
+      "attached": []
+    }
+  },
+  "matches": [
+    {
+      "blocks": [
+        "b1"
+      ],
+      "targets": [
+        "A"
+      ],
+      "status": "matched",
+      "by": "model",
+      "reason": "原文“Any Clifford operations… can be simulated efficiently in the strong sense”是整条命题的总述：A 包含表示模拟器及复杂度常数的存在量词，并通过 B 的全称量词覆盖任意 Clifford 线路，再由 C 及 D、E、F、G 表达强模拟、运行时间界与测量输出概率。",
+      "remaining": "",
+      "locations": [
+        {
+          "key": "A",
+          "mode": "whole_subtree",
+          "view": "original",
+          "paths": [
+            "goal"
+          ],
+          "within": null,
+          "scope": [],
+          "binders": [
+            "goal.binder",
+            "goal.body.binder",
+            "goal.body.body.binder"
+          ],
+          "units": [
+            "^A",
+            "^B",
+            "^C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "shared": false
+        }
+      ]
+    }
+  ],
+  "model": {
+    "mode": "replay",
+    "request_sha256": "77c3f7b38c2af5c443e022e311cc22bb9694a324902938ed02c164824c5884d5",
+    "replayed_from": "runs/20261214-190933-04e6dfaa/B/p09",
+    "nonce": "QJYL-UDA",
+    "usage": "deepseek-flash | 1984 in / 729 out",
+    "repairs": 0
+  },
+  "unreferenced": [],
+  "errors": []
+}

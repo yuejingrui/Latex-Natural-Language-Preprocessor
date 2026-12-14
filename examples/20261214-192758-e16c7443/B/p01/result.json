@@ -1,0 +1,6376 @@
+{
+  "case": {
+    "id": "p01",
+    "round": "B",
+    "title": "Frobenius 定理及局部积分叶的唯一性",
+    "baseline": "v0.8.5-r3",
+    "nl": {
+      "blocks": [
+        {
+          "id": "b1",
+          "role": "declaration",
+          "text": "Let \\mathcal{D} be a c-dimensional, involutive, C^\\infty distribution on M^d.",
+          "subject_from": null,
+          "explanations": [],
+          "introduces_variable": true,
+          "declaration_spans": [
+            "\\mathcal{D}"
+          ],
+          "sentence": "s1",
+          "span": [
+            0,
+            68
+          ],
+          "source_span": [
+            0,
+            77
+          ],
+          "features": {
+            "symbols": [
+              "C",
+              "D",
+              "M",
+              "c",
+              "d"
+            ],
+            "index_bases": [],
+            "declared": [
+              "D"
+            ],
+            "terms": [
+              "dimensional",
+              "distribution",
+              "involutive"
+            ],
+            "operators": [
+              "^",
+              "∞"
+            ],
+            "formulas": [
+              "C^\\infty distribution on M^d."
+            ],
+            "cues": []
+          }
+        },
+        {
+          "id": "b2",
+          "role": "declaration",
+          "text": "Let m \\in M.",
+          "subject_from": null,
+          "explanations": [],
+          "introduces_variable": true,
+          "declaration_spans": [
+            "m"
+          ],
+          "sentence": "s2",
+          "span": [
+            68,
+            77
+          ],
+          "source_span": [
+            78,
+            90
+          ],
+          "features": {
+            "symbols": [
+              "M",
+              "m"
+            ],
+            "index_bases": [],
+            "declared": [
+              "m"
+            ],
+            "terms": [],
+            "operators": [
+              "∈"
+            ],
+            "formulas": [
+              "Let m \\in M."
+            ],
+            "cues": []
+          }
+        },
+        {
+          "id": "b3",
+          "role": "conclusion",
+          "text": "there exists an integral manifold of \\mathcal{D} passing through m.",
+          "subject_from": null,
+          "explanations": [],
+          "introduces_variable": true,
+          "declaration_spans": [
+            "an integral manifold of \\mathcal{D}"
+          ],
+          "sentence": "s3",
+          "span": [
+            81,
+            139
+          ],
+          "source_span": [
+            96,
+            163
+          ],
+          "features": {
+            "symbols": [
+              "D",
+              "m"
+            ],
+            "index_bases": [],
+            "declared": [
+              "D"
+            ],
+            "terms": [
+              "exists",
+              "integral",
+              "manifold",
+              "passing",
+              "through"
+            ],
+            "operators": [],
+            "formulas": [],
+            "cues": [
+              "exists"
+            ]
+          }
+        },
+        {
+          "id": "b4",
+          "role": "conclusion",
+          "text": "Indeed, there exists a cubic coordinate system (U,\\varphi) which is centered at m, with coordinate functions x1 , ••• , xd",
+          "subject_from": null,
+          "explanations": [],
+          "introduces_variable": true,
+          "declaration_spans": [
+            "(U,\\varphi)",
+            "x1 , ••• , xd"
+          ],
+          "sentence": "s4",
+          "span": [
+            139,
+            241
+          ],
+          "source_span": [
+            164,
+            286
+          ],
+          "features": {
+            "symbols": [
+              "U",
+              "m",
+              "x1",
+              "φ"
+            ],
+            "index_bases": [],
+            "declared": [
+              "U",
+              "x1",
+              "φ"
+            ],
+            "terms": [
+              "centered",
+              "coordinate",
+              "cubic",
+              "exists",
+              "functions",
+              "system",
+              "xd"
+            ],
+            "operators": [],
+            "formulas": [],
+            "cues": [
+              "exists"
+            ]
+          }
+        },
+        {
+          "id": "b5",
+          "role": "condition",
+          "text": "such that the slices x_i = constant for all i \\in {c + 1, ... , d} are integral manifolds of \\mathcal{D};",
+          "subject_from": null,
+          "explanations": [],
+          "introduces_variable": true,
+          "declaration_spans": [
+            "i"
+          ],
+          "sentence": "s4",
+          "span": [
+            241,
+            325
+          ],
+          "source_span": [
+            287,
+            392
+          ],
+          "features": {
+            "symbols": [
+              "D",
+              "c",
+              "d",
+              "i",
+              "x_i"
+            ],
+            "index_bases": [
+              "x"
+            ],
+            "declared": [
+              "i"
+            ],
+            "terms": [
+              "constant",
+              "integral",
+              "manifolds",
+              "slices"
+            ],
+            "operators": [
+              "+",
+              "=",
+              "∈"
+            ],
+            "formulas": [
+              "such that the slices x_i = constant for all i \\in {c + 1, ... , d} are integral manifolds of \\mathcal{D}"
+            ],
+            "cues": [
+              "forall"
+            ]
+          }
+        },
+        {
+          "id": "b6",
+          "role": "condition",
+          "text": "and if (N,\\varphi) is a connected integral manifold of \\mathcal{D}",
+          "subject_from": null,
+          "explanations": [],
+          "introduces_variable": true,
+          "declaration_spans": [
+            "(N,\\varphi)"
+          ],
+          "sentence": "s4",
+          "span": [
+            325,
+            382
+          ],
+          "source_span": [
+            393,
+            459
+          ],
+          "features": {
+            "symbols": [
+              "D",
+              "N",
+              "φ"
+            ],
+            "index_bases": [],
+            "declared": [
+              "N",
+              "φ"
+            ],
+            "terms": [
+              "connected",
+              "integral",
+              "manifold"
+            ],
+            "operators": [],
+            "formulas": [],
+            "cues": [
+              "condition"
+            ]
+          }
+        },
+        {
+          "id": "b7",
+          "role": "condition",
+          "text": "such that \\varphi(N) \\subset U,",
+          "subject_from": null,
+          "explanations": [],
+          "introduces_variable": false,
+          "declaration_spans": [],
+          "sentence": "s4",
+          "span": [
+            382,
+            409
+          ],
+          "source_span": [
+            460,
+            491
+          ],
+          "features": {
+            "symbols": [
+              "N",
+              "U",
+              "φ"
+            ],
+            "index_bases": [],
+            "declared": [],
+            "terms": [],
+            "operators": [
+              "⊂"
+            ],
+            "formulas": [
+              "such that \\varphi(N) \\subset U"
+            ],
+            "cues": []
+          }
+        },
+        {
+          "id": "b8",
+          "role": "conclusion",
+          "text": "then \\varphi(N) lies in one of these slices.",
+          "subject_from": null,
+          "explanations": [],
+          "introduces_variable": false,
+          "declaration_spans": [],
+          "sentence": "s4",
+          "span": [
+            409,
+            446
+          ],
+          "source_span": [
+            492,
+            536
+          ],
+          "features": {
+            "symbols": [
+              "N",
+              "φ"
+            ],
+            "index_bases": [],
+            "declared": [],
+            "terms": [
+              "lies",
+              "slices"
+            ],
+            "operators": [],
+            "formulas": [],
+            "cues": [
+              "result"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "id": "r1",
+          "kind": null,
+          "args": [
+            "b5"
+          ],
+          "within": "b4"
+        },
+        {
+          "id": "r2",
+          "kind": "and",
+          "args": [
+            "b6",
+            "b7"
+          ],
+          "within": null
+        },
+        {
+          "id": "r3",
+          "kind": "implies",
+          "args": [
+            "r2",
+            "b8"
+          ],
+          "within": null
+        }
+      ],
+      "warnings": [],
+      "prefixes": {
+        "s1": "",
+        "s2": "",
+        "s3": "Then",
+        "s4": ""
+      },
+      "source": "Let \\mathcal{D} be a c-dimensional, involutive, C^\\infty distribution on M^d. Let m \\in M. Then there exists an integral manifold of \\mathcal{D} passing through m. Indeed, there exists a cubic coordinate system (U,\\varphi) which is centered at m, with coordinate functions x1 , ••• , xd such that the slices x_i = constant for all i \\in {c + 1, ... , d} are integral manifolds of \\mathcal{D}; and if (N,\\varphi) is a connected integral manifold of \\mathcal{D} such that \\varphi(N) \\subset U, then \\varphi(N) lies in one of these slices.",
+      "issues": [
+        {
+          "at": "b6",
+          "detail": "(N,\\varphi) 中的 \\varphi 与 b4 中坐标系的 \\varphi 同名但指代不同，局部重新引入的绑定有歧义，未展开绑定分析。"
+        }
+      ]
+    },
+    "views": {
+      "original": {
+        "view": "original",
+        "formula": "and(A, D)",
+        "roots": [
+          "A",
+          "D"
+        ],
+        "catalog": {
+          "parameter.0": {
+            "kind": "outer",
+            "role": "declaration",
+            "text": "M : SmoothManifold",
+            "expression": "SmoothManifold",
+            "units": [
+              "parameter.0"
+            ],
+            "paths": [
+              "parameter.0"
+            ],
+            "scope": [],
+            "refs": [],
+            "binders": [
+              "parameter.0"
+            ],
+            "within": null,
+            "predicate": "ReferenceDataset15.SmoothManifold",
+            "children": [],
+            "mode": "type_or_context",
+            "features": {
+              "symbols": [
+                "M"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "manifold",
+                "smooth"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": []
+            },
+            "names": [
+              "M"
+            ]
+          },
+          "parameter.1": {
+            "kind": "outer",
+            "role": "declaration",
+            "text": "c : ℕ",
+            "expression": "ℕ",
+            "units": [
+              "parameter.1"
+            ],
+            "paths": [
+              "parameter.1"
+            ],
+            "scope": [],
+            "refs": [],
+            "binders": [
+              "parameter.1"
+            ],
+            "within": null,
+            "predicate": "Nat",
+            "children": [],
+            "mode": "type_or_context",
+            "features": {
+              "symbols": [
+                "c",
+                "ℕ"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [],
+              "operators": [],
+              "formulas": [],
+              "cues": []
+            },
+            "names": [
+              "c"
+            ]
+          },
+          "parameter.2": {
+            "kind": "outer",
+            "role": "declaration",
+            "text": "D : Distribution M c",
+            "expression": "Distribution M c",
+            "units": [
+              "parameter.2"
+            ],
+            "paths": [
+              "parameter.2"
+            ],
+            "scope": [],
+            "refs": [
+              "parameter.0",
+              "parameter.1"
+            ],
+            "binders": [
+              "parameter.2"
+            ],
+            "within": null,
+            "predicate": "ReferenceDataset15.Distribution",
+            "children": [],
+            "mode": "type_or_context",
+            "features": {
+              "symbols": [
+                "D",
+                "M",
+                "c"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "distribution"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": []
+            },
+            "names": [
+              "M",
+              "c",
+              "D"
+            ]
+          },
+          "parameter.3": {
+            "kind": "outer",
+            "role": "condition",
+            "text": "hD : Involutive M D",
+            "expression": "Involutive M D",
+            "units": [
+              "parameter.3"
+            ],
+            "paths": [
+              "parameter.3"
+            ],
+            "scope": [],
+            "refs": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2"
+            ],
+            "binders": [
+              "parameter.3"
+            ],
+            "within": null,
+            "predicate": "ReferenceDataset15.Involutive",
+            "children": [],
+            "mode": "type_or_context",
+            "features": {
+              "symbols": [
+                "D",
+                "M"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "involutive"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": []
+            },
+            "names": [
+              "M",
+              "c",
+              "D",
+              "hD"
+            ]
+          },
+          "parameter.4": {
+            "kind": "outer",
+            "role": "declaration",
+            "text": "m : M.carrier",
+            "expression": "M.carrier",
+            "units": [
+              "parameter.4"
+            ],
+            "paths": [
+              "parameter.4"
+            ],
+            "scope": [],
+            "refs": [
+              "parameter.0"
+            ],
+            "binders": [
+              "parameter.4"
+            ],
+            "within": null,
+            "predicate": "ReferenceDataset15.SmoothManifold.carrier",
+            "children": [],
+            "mode": "type_or_context",
+            "features": {
+              "symbols": [
+                "M",
+                "m"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "carrier"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": []
+            },
+            "names": [
+              "M",
+              "m"
+            ]
+          },
+          "B": {
+            "kind": "atom",
+            "role": "conclusion",
+            "within": "A",
+            "refs": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "goal.0.binder",
+              "goal.0.body.binder"
+            ],
+            "scope": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "parameter.3",
+              "parameter.4",
+              "goal.0.binder",
+              "goal.0.body.binder"
+            ],
+            "binders": [],
+            "paths": [
+              "goal.0.body.body.0"
+            ],
+            "predicate": "ReferenceDataset15.IntegralManifold",
+            "children": [],
+            "body": null,
+            "value": null,
+            "text": "IntegralManifold M D N ι",
+            "units": [
+              "B"
+            ],
+            "mode": "whole_subtree",
+            "features": {
+              "symbols": [
+                "D",
+                "M",
+                "N",
+                "ι"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "integral",
+                "manifold"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": []
+            },
+            "names": [
+              "M",
+              "c",
+              "D",
+              "N",
+              "ι"
+            ]
+          },
+          "C": {
+            "kind": "atom",
+            "role": "conclusion",
+            "within": "A",
+            "refs": [
+              "parameter.0",
+              "parameter.4",
+              "goal.0.binder",
+              "goal.0.body.binder"
+            ],
+            "scope": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "parameter.3",
+              "parameter.4",
+              "goal.0.binder",
+              "goal.0.body.binder"
+            ],
+            "binders": [],
+            "paths": [
+              "goal.0.body.body.1"
+            ],
+            "predicate": "Membership.mem",
+            "children": [],
+            "body": null,
+            "value": null,
+            "text": "m ∈ range ι",
+            "units": [
+              "C"
+            ],
+            "mode": "whole_subtree",
+            "features": {
+              "symbols": [
+                "m",
+                "ι"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "range"
+              ],
+              "operators": [
+                "∈"
+              ],
+              "formulas": [
+                "m ∈ range ι"
+              ],
+              "cues": []
+            },
+            "names": [
+              "M",
+              "m",
+              "N",
+              "ι"
+            ]
+          },
+          "^A": {
+            "kind": "exists",
+            "role": "conclusion",
+            "within": null,
+            "refs": [],
+            "scope": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "parameter.3",
+              "parameter.4"
+            ],
+            "binders": [
+              "goal.0.binder",
+              "goal.0.body.binder"
+            ],
+            "paths": [
+              "goal.0",
+              "goal.0.body"
+            ],
+            "predicate": null,
+            "children": [],
+            "body": null,
+            "value": null,
+            "text": "∃ N : SmoothManifold, ι : N.carrier → M.carrier",
+            "units": [
+              "^A"
+            ],
+            "mode": "head_only",
+            "features": {
+              "symbols": [
+                "M",
+                "N",
+                "ι"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "carrier",
+                "manifold",
+                "smooth"
+              ],
+              "operators": [
+                "→"
+              ],
+              "formulas": [
+                "ι : N.carrier → M.carrier"
+              ],
+              "cues": [
+                "exists"
+              ]
+            },
+            "names": [
+              "N",
+              "ι"
+            ]
+          },
+          "A": {
+            "kind": "exists",
+            "role": "conclusion",
+            "within": null,
+            "refs": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "parameter.4"
+            ],
+            "scope": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "parameter.3",
+              "parameter.4"
+            ],
+            "binders": [
+              "goal.0.binder",
+              "goal.0.body.binder"
+            ],
+            "paths": [
+              "goal.0"
+            ],
+            "predicate": null,
+            "children": [
+              "B",
+              "C"
+            ],
+            "body": "and(B, C)",
+            "value": null,
+            "text": "∃ N : SmoothManifold, ι : N.carrier → M.carrier · and(B, C)",
+            "units": [
+              "^A",
+              "B",
+              "C"
+            ],
+            "mode": "whole_subtree",
+            "features": {
+              "symbols": [
+                "M",
+                "N",
+                "ι"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "carrier",
+                "manifold",
+                "smooth"
+              ],
+              "operators": [
+                "→"
+              ],
+              "formulas": [
+                "ι : N.carrier → M.carrier"
+              ],
+              "cues": [
+                "exists"
+              ]
+            },
+            "names": [
+              "M",
+              "c",
+              "D",
+              "m",
+              "N",
+              "ι"
+            ]
+          },
+          "E": {
+            "kind": "atom",
+            "role": "conclusion",
+            "within": "D",
+            "refs": [
+              "parameter.0",
+              "parameter.4",
+              "goal.1.binder"
+            ],
+            "scope": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "parameter.3",
+              "parameter.4",
+              "goal.1.binder"
+            ],
+            "binders": [],
+            "paths": [
+              "goal.1.body.0"
+            ],
+            "predicate": "Membership.mem",
+            "children": [],
+            "body": null,
+            "value": null,
+            "text": "m ∈ chart.chart.source",
+            "units": [
+              "E"
+            ],
+            "mode": "whole_subtree",
+            "features": {
+              "symbols": [
+                "m"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "chart",
+                "source"
+              ],
+              "operators": [
+                "∈"
+              ],
+              "formulas": [
+                "m ∈ chart.chart.source"
+              ],
+              "cues": []
+            },
+            "names": [
+              "M",
+              "m",
+              "chart"
+            ]
+          },
+          "F": {
+            "kind": "atom",
+            "role": "conclusion",
+            "within": "D",
+            "refs": [
+              "parameter.0",
+              "parameter.4",
+              "goal.1.binder"
+            ],
+            "scope": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "parameter.3",
+              "parameter.4",
+              "goal.1.binder"
+            ],
+            "binders": [],
+            "paths": [
+              "goal.1.body.1.0"
+            ],
+            "predicate": "Eq",
+            "children": [],
+            "body": null,
+            "value": null,
+            "text": "↑chart.chart m = 0",
+            "units": [
+              "F"
+            ],
+            "mode": "whole_subtree",
+            "features": {
+              "symbols": [
+                "m"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "chart"
+              ],
+              "operators": [
+                "="
+              ],
+              "formulas": [
+                "↑chart.chart m = 0"
+              ],
+              "cues": []
+            },
+            "names": [
+              "M",
+              "m",
+              "chart"
+            ]
+          },
+          "H": {
+            "kind": "atom",
+            "role": "conclusion",
+            "within": "G",
+            "refs": [
+              "goal.1.body.1.1.0.binder"
+            ],
+            "scope": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "parameter.3",
+              "parameter.4",
+              "goal.1.binder",
+              "goal.1.body.1.1.0.binder"
+            ],
+            "binders": [],
+            "paths": [
+              "goal.1.body.1.1.0.body.0"
+            ],
+            "predicate": "LT.lt",
+            "children": [],
+            "body": null,
+            "value": null,
+            "text": "0 < r",
+            "units": [
+              "H"
+            ],
+            "mode": "whole_subtree",
+            "features": {
+              "symbols": [
+                "r"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [],
+              "operators": [
+                "<"
+              ],
+              "formulas": [
+                "0 < r"
+              ],
+              "cues": []
+            },
+            "names": [
+              "r"
+            ]
+          },
+          "I": {
+            "kind": "atom",
+            "role": "conclusion",
+            "within": "G",
+            "refs": [
+              "parameter.0",
+              "goal.1.binder",
+              "goal.1.body.1.1.0.binder"
+            ],
+            "scope": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "parameter.3",
+              "parameter.4",
+              "goal.1.binder",
+              "goal.1.body.1.1.0.binder"
+            ],
+            "binders": [],
+            "paths": [
+              "goal.1.body.1.1.0.body.1"
+            ],
+            "predicate": "Eq",
+            "children": [],
+            "body": null,
+            "value": null,
+            "text": "chart.chart.target = {y | ∀ (i : Fin M.dim), |y.ofLp i| < r}",
+            "units": [
+              "I"
+            ],
+            "mode": "whole_subtree",
+            "features": {
+              "symbols": [
+                "M",
+                "i",
+                "r",
+                "y"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "chart",
+                "dim",
+                "fin",
+                "lp",
+                "target"
+              ],
+              "operators": [
+                "<",
+                "="
+              ],
+              "formulas": [
+                "chart.chart.target = {y | ∀ (i : Fin M.dim), |y.ofLp i| < r}"
+              ],
+              "cues": [
+                "forall"
+              ]
+            },
+            "names": [
+              "M",
+              "chart",
+              "r"
+            ]
+          },
+          "^G": {
+            "kind": "exists",
+            "role": "conclusion",
+            "within": "D",
+            "refs": [],
+            "scope": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "parameter.3",
+              "parameter.4",
+              "goal.1.binder"
+            ],
+            "binders": [
+              "goal.1.body.1.1.0.binder"
+            ],
+            "paths": [
+              "goal.1.body.1.1.0"
+            ],
+            "predicate": null,
+            "children": [],
+            "body": null,
+            "value": null,
+            "text": "∃ r : ℝ",
+            "units": [
+              "^G"
+            ],
+            "mode": "head_only",
+            "features": {
+              "symbols": [
+                "r",
+                "ℝ"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [],
+              "operators": [],
+              "formulas": [],
+              "cues": [
+                "exists"
+              ]
+            },
+            "names": [
+              "r"
+            ]
+          },
+          "G": {
+            "kind": "exists",
+            "role": "conclusion",
+            "within": "D",
+            "refs": [
+              "parameter.0",
+              "goal.1.binder"
+            ],
+            "scope": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "parameter.3",
+              "parameter.4",
+              "goal.1.binder"
+            ],
+            "binders": [
+              "goal.1.body.1.1.0.binder"
+            ],
+            "paths": [
+              "goal.1.body.1.1.0"
+            ],
+            "predicate": null,
+            "children": [
+              "H",
+              "I"
+            ],
+            "body": "and(H, I)",
+            "value": null,
+            "text": "∃ r : ℝ · and(H, I)",
+            "units": [
+              "^G",
+              "H",
+              "I"
+            ],
+            "mode": "whole_subtree",
+            "features": {
+              "symbols": [
+                "r",
+                "ℝ"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [],
+              "operators": [],
+              "formulas": [],
+              "cues": [
+                "exists"
+              ]
+            },
+            "names": [
+              "M",
+              "chart",
+              "r"
+            ]
+          },
+          "K": {
+            "kind": "atom",
+            "role": "condition",
+            "within": "J",
+            "refs": [
+              "parameter.0",
+              "goal.1.binder",
+              "goal.1.body.1.1.1.0.binder"
+            ],
+            "scope": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "parameter.3",
+              "parameter.4",
+              "goal.1.binder",
+              "goal.1.body.1.1.1.0.binder"
+            ],
+            "binders": [],
+            "paths": [
+              "goal.1.body.1.1.1.0.body.premise"
+            ],
+            "predicate": "Membership.mem",
+            "children": [],
+            "body": null,
+            "value": null,
+            "text": "a ∈ chart.chart.target",
+            "units": [
+              "K"
+            ],
+            "mode": "whole_subtree",
+            "features": {
+              "symbols": [],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "chart",
+                "target"
+              ],
+              "operators": [
+                "∈"
+              ],
+              "formulas": [
+                "a ∈ chart.chart.target"
+              ],
+              "cues": []
+            },
+            "names": [
+              "M",
+              "chart",
+              "a"
+            ]
+          },
+          "M": {
+            "kind": "atom",
+            "role": "conclusion",
+            "within": "L",
+            "refs": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "goal.1.body.1.1.1.0.body.body.binder",
+              "goal.1.body.1.1.1.0.body.body.body.binder"
+            ],
+            "scope": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "parameter.3",
+              "parameter.4",
+              "goal.1.binder",
+              "goal.1.body.1.1.1.0.binder",
+              "goal.1.body.1.1.1.0.body.body.binder",
+              "goal.1.body.1.1.1.0.body.body.body.binder"
+            ],
+            "binders": [],
+            "paths": [
+              "goal.1.body.1.1.1.0.body.body.body.body.0"
+            ],
+            "predicate": "ReferenceDataset15.IntegralManifold",
+            "children": [],
+            "body": null,
+            "value": null,
+            "text": "IntegralManifold M D N ι",
+            "units": [
+              "M"
+            ],
+            "mode": "whole_subtree",
+            "features": {
+              "symbols": [
+                "D",
+                "M",
+                "N",
+                "ι"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "integral",
+                "manifold"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": []
+            },
+            "names": [
+              "M",
+              "c",
+              "D",
+              "N",
+              "ι"
+            ]
+          },
+          "N": {
+            "kind": "atom",
+            "role": "conclusion",
+            "within": "L",
+            "refs": [
+              "parameter.0",
+              "parameter.1",
+              "goal.1.binder",
+              "goal.1.body.1.1.1.0.binder",
+              "goal.1.body.1.1.1.0.body.body.binder",
+              "goal.1.body.1.1.1.0.body.body.body.binder"
+            ],
+            "scope": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "parameter.3",
+              "parameter.4",
+              "goal.1.binder",
+              "goal.1.body.1.1.1.0.binder",
+              "goal.1.body.1.1.1.0.body.body.binder",
+              "goal.1.body.1.1.1.0.body.body.body.binder"
+            ],
+            "binders": [],
+            "paths": [
+              "goal.1.body.1.1.1.0.body.body.body.body.1"
+            ],
+            "predicate": "Eq",
+            "children": [],
+            "body": null,
+            "value": null,
+            "text": "range ι = Slice M c chart a",
+            "units": [
+              "N"
+            ],
+            "mode": "whole_subtree",
+            "features": {
+              "symbols": [
+                "M",
+                "c",
+                "ι"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "chart",
+                "range",
+                "slice"
+              ],
+              "operators": [
+                "="
+              ],
+              "formulas": [
+                "range ι = Slice M c chart a"
+              ],
+              "cues": []
+            },
+            "names": [
+              "M",
+              "c",
+              "chart",
+              "a",
+              "N",
+              "ι"
+            ]
+          },
+          "^L": {
+            "kind": "exists",
+            "role": "conclusion",
+            "within": "J",
+            "refs": [],
+            "scope": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "parameter.3",
+              "parameter.4",
+              "goal.1.binder",
+              "goal.1.body.1.1.1.0.binder"
+            ],
+            "binders": [
+              "goal.1.body.1.1.1.0.body.body.binder",
+              "goal.1.body.1.1.1.0.body.body.body.binder"
+            ],
+            "paths": [
+              "goal.1.body.1.1.1.0.body.body",
+              "goal.1.body.1.1.1.0.body.body.body"
+            ],
+            "predicate": null,
+            "children": [],
+            "body": null,
+            "value": null,
+            "text": "∃ N : SmoothManifold, ι : N.carrier → M.carrier",
+            "units": [
+              "^L"
+            ],
+            "mode": "head_only",
+            "features": {
+              "symbols": [
+                "M",
+                "N",
+                "ι"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "carrier",
+                "manifold",
+                "smooth"
+              ],
+              "operators": [
+                "→"
+              ],
+              "formulas": [
+                "ι : N.carrier → M.carrier"
+              ],
+              "cues": [
+                "exists"
+              ]
+            },
+            "names": [
+              "N",
+              "ι"
+            ]
+          },
+          "L": {
+            "kind": "exists",
+            "role": "conclusion",
+            "within": "J",
+            "refs": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "goal.1.binder",
+              "goal.1.body.1.1.1.0.binder"
+            ],
+            "scope": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "parameter.3",
+              "parameter.4",
+              "goal.1.binder",
+              "goal.1.body.1.1.1.0.binder"
+            ],
+            "binders": [
+              "goal.1.body.1.1.1.0.body.body.binder",
+              "goal.1.body.1.1.1.0.body.body.body.binder"
+            ],
+            "paths": [
+              "goal.1.body.1.1.1.0.body.body"
+            ],
+            "predicate": null,
+            "children": [
+              "M",
+              "N"
+            ],
+            "body": "and(M, N)",
+            "value": null,
+            "text": "∃ N : SmoothManifold, ι : N.carrier → M.carrier · and(M, N)",
+            "units": [
+              "^L",
+              "M",
+              "N"
+            ],
+            "mode": "whole_subtree",
+            "features": {
+              "symbols": [
+                "M",
+                "N",
+                "ι"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "carrier",
+                "manifold",
+                "smooth"
+              ],
+              "operators": [
+                "→"
+              ],
+              "formulas": [
+                "ι : N.carrier → M.carrier"
+              ],
+              "cues": [
+                "exists"
+              ]
+            },
+            "names": [
+              "M",
+              "c",
+              "D",
+              "chart",
+              "a",
+              "N",
+              "ι"
+            ]
+          },
+          "^J": {
+            "kind": "forall",
+            "role": "conclusion",
+            "within": "D",
+            "refs": [],
+            "scope": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "parameter.3",
+              "parameter.4",
+              "goal.1.binder"
+            ],
+            "binders": [
+              "goal.1.body.1.1.1.0.binder"
+            ],
+            "paths": [
+              "goal.1.body.1.1.1.0"
+            ],
+            "predicate": null,
+            "children": [],
+            "body": null,
+            "value": null,
+            "text": "∀ a : Euclidean M.dim",
+            "units": [
+              "^J"
+            ],
+            "mode": "head_only",
+            "features": {
+              "symbols": [
+                "M"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "dim",
+                "euclidean"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": [
+                "forall"
+              ]
+            },
+            "names": [
+              "a"
+            ]
+          },
+          "J": {
+            "kind": "forall",
+            "role": "conclusion",
+            "within": "D",
+            "refs": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "goal.1.binder"
+            ],
+            "scope": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "parameter.3",
+              "parameter.4",
+              "goal.1.binder"
+            ],
+            "binders": [
+              "goal.1.body.1.1.1.0.binder"
+            ],
+            "paths": [
+              "goal.1.body.1.1.1.0"
+            ],
+            "predicate": null,
+            "children": [
+              "K",
+              "L"
+            ],
+            "body": "implies(K, L)",
+            "value": null,
+            "text": "∀ a : Euclidean M.dim · implies(K, L)",
+            "units": [
+              "^J",
+              "K",
+              "^L",
+              "M",
+              "N"
+            ],
+            "mode": "whole_subtree",
+            "features": {
+              "symbols": [
+                "M"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "dim",
+                "euclidean"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": [
+                "forall"
+              ]
+            },
+            "names": [
+              "M",
+              "c",
+              "D",
+              "chart",
+              "a"
+            ]
+          },
+          "P": {
+            "kind": "atom",
+            "role": "condition",
+            "within": "O",
+            "refs": [
+              "goal.1.body.1.1.1.1.binder"
+            ],
+            "scope": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "parameter.3",
+              "parameter.4",
+              "goal.1.binder",
+              "goal.1.body.1.1.1.1.binder",
+              "goal.1.body.1.1.1.1.body.binder"
+            ],
+            "binders": [],
+            "paths": [
+              "goal.1.body.1.1.1.1.body.body.premise"
+            ],
+            "predicate": "ConnectedSpace",
+            "children": [],
+            "body": null,
+            "value": null,
+            "text": "ConnectedSpace N.carrier",
+            "units": [
+              "P"
+            ],
+            "mode": "whole_subtree",
+            "features": {
+              "symbols": [
+                "N"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "carrier",
+                "connected",
+                "space"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": []
+            },
+            "names": [
+              "N"
+            ]
+          },
+          "Q": {
+            "kind": "atom",
+            "role": "condition",
+            "within": "O",
+            "refs": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "goal.1.body.1.1.1.1.binder",
+              "goal.1.body.1.1.1.1.body.binder"
+            ],
+            "scope": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "parameter.3",
+              "parameter.4",
+              "goal.1.binder",
+              "goal.1.body.1.1.1.1.binder",
+              "goal.1.body.1.1.1.1.body.binder"
+            ],
+            "binders": [],
+            "paths": [
+              "goal.1.body.1.1.1.1.body.body.body.premise"
+            ],
+            "predicate": "ReferenceDataset15.IntegralManifold",
+            "children": [],
+            "body": null,
+            "value": null,
+            "text": "IntegralManifold M D N ι",
+            "units": [
+              "Q"
+            ],
+            "mode": "whole_subtree",
+            "features": {
+              "symbols": [
+                "D",
+                "M",
+                "N",
+                "ι"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "integral",
+                "manifold"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": []
+            },
+            "names": [
+              "M",
+              "c",
+              "D",
+              "N",
+              "ι"
+            ]
+          },
+          "R": {
+            "kind": "atom",
+            "role": "condition",
+            "within": "O",
+            "refs": [
+              "parameter.0",
+              "goal.1.binder",
+              "goal.1.body.1.1.1.1.binder",
+              "goal.1.body.1.1.1.1.body.binder"
+            ],
+            "scope": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "parameter.3",
+              "parameter.4",
+              "goal.1.binder",
+              "goal.1.body.1.1.1.1.binder",
+              "goal.1.body.1.1.1.1.body.binder"
+            ],
+            "binders": [],
+            "paths": [
+              "goal.1.body.1.1.1.1.body.body.body.body.premise"
+            ],
+            "predicate": "LE.le",
+            "children": [],
+            "body": null,
+            "value": null,
+            "text": "range ι ⊆ chart.chart.source",
+            "units": [
+              "R"
+            ],
+            "mode": "whole_subtree",
+            "features": {
+              "symbols": [
+                "ι"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "chart",
+                "range",
+                "source"
+              ],
+              "operators": [
+                "⊆"
+              ],
+              "formulas": [
+                "range ι ⊆ chart.chart.source"
+              ],
+              "cues": []
+            },
+            "names": [
+              "M",
+              "chart",
+              "N",
+              "ι"
+            ]
+          },
+          "T": {
+            "kind": "atom",
+            "role": "conclusion",
+            "within": "S",
+            "refs": [
+              "parameter.0",
+              "goal.1.binder",
+              "goal.1.body.1.1.1.1.body.body.body.body.body.binder"
+            ],
+            "scope": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "parameter.3",
+              "parameter.4",
+              "goal.1.binder",
+              "goal.1.body.1.1.1.1.binder",
+              "goal.1.body.1.1.1.1.body.binder",
+              "goal.1.body.1.1.1.1.body.body.body.body.body.binder"
+            ],
+            "binders": [],
+            "paths": [
+              "goal.1.body.1.1.1.1.body.body.body.body.body.body.0"
+            ],
+            "predicate": "Membership.mem",
+            "children": [],
+            "body": null,
+            "value": null,
+            "text": "a ∈ chart.chart.target",
+            "units": [
+              "T"
+            ],
+            "mode": "whole_subtree",
+            "features": {
+              "symbols": [],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "chart",
+                "target"
+              ],
+              "operators": [
+                "∈"
+              ],
+              "formulas": [
+                "a ∈ chart.chart.target"
+              ],
+              "cues": []
+            },
+            "names": [
+              "M",
+              "chart",
+              "a"
+            ]
+          },
+          "U": {
+            "kind": "atom",
+            "role": "conclusion",
+            "within": "S",
+            "refs": [
+              "parameter.0",
+              "parameter.1",
+              "goal.1.binder",
+              "goal.1.body.1.1.1.1.binder",
+              "goal.1.body.1.1.1.1.body.binder",
+              "goal.1.body.1.1.1.1.body.body.body.body.body.binder"
+            ],
+            "scope": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "parameter.3",
+              "parameter.4",
+              "goal.1.binder",
+              "goal.1.body.1.1.1.1.binder",
+              "goal.1.body.1.1.1.1.body.binder",
+              "goal.1.body.1.1.1.1.body.body.body.body.body.binder"
+            ],
+            "binders": [],
+            "paths": [
+              "goal.1.body.1.1.1.1.body.body.body.body.body.body.1"
+            ],
+            "predicate": "LE.le",
+            "children": [],
+            "body": null,
+            "value": null,
+            "text": "range ι ⊆ Slice M c chart a",
+            "units": [
+              "U"
+            ],
+            "mode": "whole_subtree",
+            "features": {
+              "symbols": [
+                "M",
+                "c",
+                "ι"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "chart",
+                "range",
+                "slice"
+              ],
+              "operators": [
+                "⊆"
+              ],
+              "formulas": [
+                "range ι ⊆ Slice M c chart a"
+              ],
+              "cues": []
+            },
+            "names": [
+              "M",
+              "c",
+              "chart",
+              "N",
+              "ι",
+              "a"
+            ]
+          },
+          "^S": {
+            "kind": "exists",
+            "role": "conclusion",
+            "within": "O",
+            "refs": [],
+            "scope": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "parameter.3",
+              "parameter.4",
+              "goal.1.binder",
+              "goal.1.body.1.1.1.1.binder",
+              "goal.1.body.1.1.1.1.body.binder"
+            ],
+            "binders": [
+              "goal.1.body.1.1.1.1.body.body.body.body.body.binder"
+            ],
+            "paths": [
+              "goal.1.body.1.1.1.1.body.body.body.body.body"
+            ],
+            "predicate": null,
+            "children": [],
+            "body": null,
+            "value": null,
+            "text": "∃ a : Euclidean M.dim",
+            "units": [
+              "^S"
+            ],
+            "mode": "head_only",
+            "features": {
+              "symbols": [
+                "M"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "dim",
+                "euclidean"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": [
+                "exists"
+              ]
+            },
+            "names": [
+              "a"
+            ]
+          },
+          "S": {
+            "kind": "exists",
+            "role": "conclusion",
+            "within": "O",
+            "refs": [
+              "parameter.0",
+              "parameter.1",
+              "goal.1.binder",
+              "goal.1.body.1.1.1.1.binder",
+              "goal.1.body.1.1.1.1.body.binder"
+            ],
+            "scope": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "parameter.3",
+              "parameter.4",
+              "goal.1.binder",
+              "goal.1.body.1.1.1.1.binder",
+              "goal.1.body.1.1.1.1.body.binder"
+            ],
+            "binders": [
+              "goal.1.body.1.1.1.1.body.body.body.body.body.binder"
+            ],
+            "paths": [
+              "goal.1.body.1.1.1.1.body.body.body.body.body"
+            ],
+            "predicate": null,
+            "children": [
+              "T",
+              "U"
+            ],
+            "body": "and(T, U)",
+            "value": null,
+            "text": "∃ a : Euclidean M.dim · and(T, U)",
+            "units": [
+              "^S",
+              "T",
+              "U"
+            ],
+            "mode": "whole_subtree",
+            "features": {
+              "symbols": [
+                "M"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "dim",
+                "euclidean"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": [
+                "exists"
+              ]
+            },
+            "names": [
+              "M",
+              "c",
+              "chart",
+              "N",
+              "ι",
+              "a"
+            ]
+          },
+          "^O": {
+            "kind": "forall",
+            "role": "conclusion",
+            "within": "D",
+            "refs": [],
+            "scope": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "parameter.3",
+              "parameter.4",
+              "goal.1.binder"
+            ],
+            "binders": [
+              "goal.1.body.1.1.1.1.binder",
+              "goal.1.body.1.1.1.1.body.binder"
+            ],
+            "paths": [
+              "goal.1.body.1.1.1.1",
+              "goal.1.body.1.1.1.1.body"
+            ],
+            "predicate": null,
+            "children": [],
+            "body": null,
+            "value": null,
+            "text": "∀ N : SmoothManifold, ι : N.carrier → M.carrier",
+            "units": [
+              "^O"
+            ],
+            "mode": "head_only",
+            "features": {
+              "symbols": [
+                "M",
+                "N",
+                "ι"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "carrier",
+                "manifold",
+                "smooth"
+              ],
+              "operators": [
+                "→"
+              ],
+              "formulas": [
+                "ι : N.carrier → M.carrier"
+              ],
+              "cues": [
+                "forall"
+              ]
+            },
+            "names": [
+              "N",
+              "ι"
+            ]
+          },
+          "O": {
+            "kind": "forall",
+            "role": "conclusion",
+            "within": "D",
+            "refs": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "goal.1.binder"
+            ],
+            "scope": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "parameter.3",
+              "parameter.4",
+              "goal.1.binder"
+            ],
+            "binders": [
+              "goal.1.body.1.1.1.1.binder",
+              "goal.1.body.1.1.1.1.body.binder"
+            ],
+            "paths": [
+              "goal.1.body.1.1.1.1"
+            ],
+            "predicate": null,
+            "children": [
+              "P",
+              "Q",
+              "R",
+              "S"
+            ],
+            "body": "implies(and(P, Q, R), S)",
+            "value": null,
+            "text": "∀ N : SmoothManifold, ι : N.carrier → M.carrier · implies(and(P, Q, R), S)",
+            "units": [
+              "^O",
+              "P",
+              "Q",
+              "R",
+              "^S",
+              "T",
+              "U"
+            ],
+            "mode": "whole_subtree",
+            "features": {
+              "symbols": [
+                "M",
+                "N",
+                "ι"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "carrier",
+                "manifold",
+                "smooth"
+              ],
+              "operators": [
+                "→"
+              ],
+              "formulas": [
+                "ι : N.carrier → M.carrier"
+              ],
+              "cues": [
+                "forall"
+              ]
+            },
+            "names": [
+              "M",
+              "c",
+              "D",
+              "chart",
+              "N",
+              "ι"
+            ]
+          },
+          "^D": {
+            "kind": "exists",
+            "role": "conclusion",
+            "within": null,
+            "refs": [],
+            "scope": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "parameter.3",
+              "parameter.4"
+            ],
+            "binders": [
+              "goal.1.binder"
+            ],
+            "paths": [
+              "goal.1"
+            ],
+            "predicate": null,
+            "children": [],
+            "body": null,
+            "value": null,
+            "text": "∃ chart : SmoothChart M",
+            "units": [
+              "^D"
+            ],
+            "mode": "head_only",
+            "features": {
+              "symbols": [
+                "M"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "chart",
+                "smooth"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": [
+                "exists"
+              ]
+            },
+            "names": [
+              "chart"
+            ]
+          },
+          "D": {
+            "kind": "exists",
+            "role": "conclusion",
+            "within": null,
+            "refs": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "parameter.4"
+            ],
+            "scope": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "parameter.3",
+              "parameter.4"
+            ],
+            "binders": [
+              "goal.1.binder"
+            ],
+            "paths": [
+              "goal.1"
+            ],
+            "predicate": null,
+            "children": [
+              "E",
+              "F",
+              "G",
+              "J",
+              "O"
+            ],
+            "body": "and(E, F, G, J, O)",
+            "value": null,
+            "text": "∃ chart : SmoothChart M · and(E, F, G, J, O)",
+            "units": [
+              "^D",
+              "E",
+              "F",
+              "^G",
+              "H",
+              "I",
+              "^J",
+              "K",
+              "^L",
+              "M",
+              "N",
+              "^O",
+              "P",
+              "Q",
+              "R",
+              "^S",
+              "T",
+              "U"
+            ],
+            "mode": "whole_subtree",
+            "features": {
+              "symbols": [
+                "M"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "chart",
+                "smooth"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": [
+                "exists"
+              ]
+            },
+            "names": [
+              "M",
+              "c",
+              "D",
+              "m",
+              "chart"
+            ]
+          }
+        },
+        "relations": [
+          {
+            "id": "r1",
+            "kind": "and",
+            "args": [
+              "B",
+              "C"
+            ],
+            "within": "A",
+            "source_node_ids": [
+              "goal.0.body.body"
+            ],
+            "transformation": "associative_flatten"
+          },
+          {
+            "id": "r2",
+            "kind": "and",
+            "args": [
+              "H",
+              "I"
+            ],
+            "within": "G",
+            "source_node_ids": [
+              "goal.1.body.1.1.0.body"
+            ],
+            "transformation": "associative_flatten"
+          },
+          {
+            "id": "r3",
+            "kind": "and",
+            "args": [
+              "M",
+              "N"
+            ],
+            "within": "L",
+            "source_node_ids": [
+              "goal.1.body.1.1.1.0.body.body.body.body"
+            ],
+            "transformation": "associative_flatten"
+          },
+          {
+            "id": "r4",
+            "kind": "implies",
+            "args": [
+              "K",
+              "L"
+            ],
+            "within": "J",
+            "source_node_ids": [
+              "goal.1.body.1.1.1.0.body"
+            ],
+            "transformation": "curry_to_joint_premises"
+          },
+          {
+            "id": "r5",
+            "kind": "and",
+            "args": [
+              "P",
+              "Q",
+              "R"
+            ],
+            "within": "O",
+            "source_node_ids": [],
+            "transformation": "joint_premises"
+          },
+          {
+            "id": "r6",
+            "kind": "and",
+            "args": [
+              "T",
+              "U"
+            ],
+            "within": "S",
+            "source_node_ids": [
+              "goal.1.body.1.1.1.1.body.body.body.body.body.body"
+            ],
+            "transformation": "associative_flatten"
+          },
+          {
+            "id": "r7",
+            "kind": "implies",
+            "args": [
+              "r5",
+              "S"
+            ],
+            "within": "O",
+            "source_node_ids": [
+              "goal.1.body.1.1.1.1.body.body",
+              "goal.1.body.1.1.1.1.body.body.body",
+              "goal.1.body.1.1.1.1.body.body.body.body"
+            ],
+            "transformation": "curry_to_joint_premises"
+          },
+          {
+            "id": "r8",
+            "kind": "and",
+            "args": [
+              "E",
+              "F",
+              "G",
+              "J",
+              "O"
+            ],
+            "within": "D",
+            "source_node_ids": [
+              "goal.1.body",
+              "goal.1.body.1",
+              "goal.1.body.1.1",
+              "goal.1.body.1.1.1"
+            ],
+            "transformation": "associative_flatten"
+          },
+          {
+            "id": "r9",
+            "kind": "and",
+            "args": [
+              "A",
+              "D"
+            ],
+            "within": null,
+            "source_node_ids": [
+              "goal"
+            ],
+            "transformation": "associative_flatten"
+          }
+        ],
+        "bindings": {
+          "parameter.0": {
+            "binder_info": "Lean.BinderInfo.default",
+            "id": "parameter.0",
+            "is_proposition": false,
+            "name": "M",
+            "role": "declaration",
+            "type": "SmoothManifold",
+            "display_name": "M"
+          },
+          "parameter.1": {
+            "binder_info": "Lean.BinderInfo.default",
+            "id": "parameter.1",
+            "is_proposition": false,
+            "name": "c",
+            "role": "declaration",
+            "type": "ℕ",
+            "display_name": "c"
+          },
+          "parameter.2": {
+            "binder_info": "Lean.BinderInfo.default",
+            "id": "parameter.2",
+            "is_proposition": false,
+            "name": "D",
+            "role": "declaration",
+            "type": "Distribution M c",
+            "display_name": "D"
+          },
+          "parameter.3": {
+            "binder_info": "Lean.BinderInfo.default",
+            "id": "parameter.3",
+            "is_proposition": true,
+            "name": "hD",
+            "role": "condition",
+            "type": "Involutive M D",
+            "display_name": "hD"
+          },
+          "parameter.4": {
+            "binder_info": "Lean.BinderInfo.default",
+            "id": "parameter.4",
+            "is_proposition": false,
+            "name": "m",
+            "role": "declaration",
+            "type": "M.carrier",
+            "display_name": "m"
+          },
+          "goal.0.binder": {
+            "binder_info": "Lean.BinderInfo.default",
+            "id": "goal.0.binder",
+            "is_proposition": false,
+            "name": "N",
+            "role": "declaration",
+            "type": "SmoothManifold"
+          },
+          "goal.0.body.binder": {
+            "binder_info": "Lean.BinderInfo.default",
+            "id": "goal.0.body.binder",
+            "is_proposition": false,
+            "name": "ι",
+            "role": "declaration",
+            "type": "N.carrier → M.carrier"
+          },
+          "goal.1.binder": {
+            "binder_info": "Lean.BinderInfo.default",
+            "id": "goal.1.binder",
+            "is_proposition": false,
+            "name": "chart",
+            "role": "declaration",
+            "type": "SmoothChart M"
+          },
+          "goal.1.body.1.1.0.binder": {
+            "binder_info": "Lean.BinderInfo.default",
+            "id": "goal.1.body.1.1.0.binder",
+            "is_proposition": false,
+            "name": "r",
+            "role": "declaration",
+            "type": "ℝ"
+          },
+          "goal.1.body.1.1.1.0.binder": {
+            "binder_info": "Lean.BinderInfo.default",
+            "id": "goal.1.body.1.1.1.0.binder",
+            "is_proposition": false,
+            "name": "a",
+            "role": "declaration",
+            "type": "Euclidean M.dim"
+          },
+          "goal.1.body.1.1.1.0.body.body.binder": {
+            "binder_info": "Lean.BinderInfo.default",
+            "id": "goal.1.body.1.1.1.0.body.body.binder",
+            "is_proposition": false,
+            "name": "N",
+            "role": "declaration",
+            "type": "SmoothManifold"
+          },
+          "goal.1.body.1.1.1.0.body.body.body.binder": {
+            "binder_info": "Lean.BinderInfo.default",
+            "id": "goal.1.body.1.1.1.0.body.body.body.binder",
+            "is_proposition": false,
+            "name": "ι",
+            "role": "declaration",
+            "type": "N.carrier → M.carrier"
+          },
+          "goal.1.body.1.1.1.1.binder": {
+            "binder_info": "Lean.BinderInfo.default",
+            "id": "goal.1.body.1.1.1.1.binder",
+            "is_proposition": false,
+            "name": "N",
+            "role": "declaration",
+            "type": "SmoothManifold"
+          },
+          "goal.1.body.1.1.1.1.body.binder": {
+            "binder_info": "Lean.BinderInfo.default",
+            "id": "goal.1.body.1.1.1.1.body.binder",
+            "is_proposition": false,
+            "name": "ι",
+            "role": "declaration",
+            "type": "N.carrier → M.carrier"
+          },
+          "goal.1.body.1.1.1.1.body.body.body.body.body.binder": {
+            "binder_info": "Lean.BinderInfo.default",
+            "id": "goal.1.body.1.1.1.1.body.body.body.body.body.binder",
+            "is_proposition": false,
+            "name": "a",
+            "role": "declaration",
+            "type": "Euclidean M.dim"
+          }
+        }
+      }
+    },
+    "active": "original",
+    "input_hashes": {
+      "../nl-logic-tree-cleanup-archive-2026-12-08/逻辑块规则测试_v0.8.5-r3_2026-12-08/agent_b/p01.json": "0cceb7600380dd1ab9930559cc1d2db2e7b1665acf99bd34801347c422766b56",
+      "../形式化侧方法复核_2026-12-08/formal_pipeline/runs/20261209-135849-5ede89/p01/structure.json": "f9b93881e2327b3d448ce7061ccf526f2a7f90fd09e037f79e391a2f878cff7d",
+      "../形式化侧方法复核_2026-12-08/formal_pipeline/runs/20261209-135849-5ede89/p01/conclusion/conclusion.json": "d9890887c188b39915df9787216ba44d7281098243801a72bbd61b9ae1545ac2"
+    }
+  },
+  "candidates": {
+    "b1": {
+      "ranked": [
+        {
+          "key": "parameter.2",
+          "score": 17.2641,
+          "shared": {
+            "terms": [
+              "distribution"
+            ],
+            "symbols": [
+              "D",
+              "M",
+              "c"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "parameter.3",
+          "score": 16.7641,
+          "shared": {
+            "terms": [
+              "involutive"
+            ],
+            "symbols": [
+              "D",
+              "M",
+              "c"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "B",
+          "score": 5.9892,
+          "shared": {
+            "symbols": [
+              "D",
+              "M",
+              "c"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "M",
+          "score": 5.9892,
+          "shared": {
+            "symbols": [
+              "D",
+              "M",
+              "c"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "Q",
+          "score": 5.9892,
+          "shared": {
+            "symbols": [
+              "D",
+              "M",
+              "c"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "A",
+          "score": 5.4344,
+          "shared": {
+            "symbols": [
+              "D",
+              "M",
+              "c"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "L",
+          "score": 5.4344,
+          "shared": {
+            "symbols": [
+              "D",
+              "M",
+              "c"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "J",
+          "score": 5.1765,
+          "shared": {
+            "symbols": [
+              "D",
+              "M",
+              "c"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "O",
+          "score": 5.0066,
+          "shared": {
+            "symbols": [
+              "D",
+              "M",
+              "c"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "D",
+          "score": 4.5297,
+          "shared": {
+            "symbols": [
+              "D",
+              "M",
+              "c"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "N",
+          "score": 3.3611,
+          "shared": {
+            "symbols": [
+              "M",
+              "c"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "U",
+          "score": 3.3611,
+          "shared": {
+            "symbols": [
+              "M",
+              "c"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.1",
+          "score": 3.2806,
+          "shared": {
+            "symbols": [
+              "c"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "S",
+          "score": 2.8064,
+          "shared": {
+            "symbols": [
+              "M",
+              "c"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.0",
+          "score": 2.2806,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "parameter.4",
+          "score": 2.2806,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "C",
+          "score": 1.1806,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "E",
+          "score": 1.1806,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "F",
+          "score": 1.1806,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "I",
+          "score": 1.1806,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "K",
+          "score": 1.1806,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "R",
+          "score": 1.1806,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "T",
+          "score": 1.1806,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "^A",
+          "score": 1.1806,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "^D",
+          "score": 1.1806,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "^J",
+          "score": 1.1806,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "^L",
+          "score": 1.1806,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "^O",
+          "score": 1.1806,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "^S",
+          "score": 1.1806,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "G",
+          "score": 0.6258,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "H",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "P",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "^G",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        }
+      ],
+      "combinations": [
+        {
+          "targets": [
+            "^A",
+            "B"
+          ],
+          "reason": "绑定头与单个完整性质分支"
+        },
+        {
+          "targets": [
+            "^A",
+            "C"
+          ],
+          "reason": "绑定头与单个完整性质分支"
+        },
+        {
+          "targets": [
+            "^L",
+            "M"
+          ],
+          "reason": "量词头或别名与单个分支"
+        },
+        {
+          "targets": [
+            "^O",
+            "Q"
+          ],
+          "reason": "量词头或别名与单个分支"
+        },
+        {
+          "targets": [
+            "B",
+            "parameter.2",
+            "parameter.3"
+          ],
+          "reason": "内容与显式声明或外层限制"
+        },
+        {
+          "targets": [
+            "M",
+            "parameter.2",
+            "parameter.3"
+          ],
+          "reason": "内容与显式声明或外层限制"
+        },
+        {
+          "targets": [
+            "Q",
+            "parameter.2",
+            "parameter.3"
+          ],
+          "reason": "内容与显式声明或外层限制"
+        },
+        {
+          "targets": [
+            "A",
+            "parameter.2",
+            "parameter.3"
+          ],
+          "reason": "内容与显式声明或外层限制"
+        }
+      ],
+      "attached": []
+    },
+    "b2": {
+      "ranked": [
+        {
+          "key": "C",
+          "score": 6.3966,
+          "shared": {
+            "symbols": [
+              "M",
+              "m"
+            ],
+            "operators": [
+              "∈"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "E",
+          "score": 6.3966,
+          "shared": {
+            "symbols": [
+              "M",
+              "m"
+            ],
+            "operators": [
+              "∈"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "A",
+          "score": 5.8418,
+          "shared": {
+            "symbols": [
+              "M",
+              "m"
+            ],
+            "operators": [
+              "∈"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.4",
+          "score": 5.5607,
+          "shared": {
+            "symbols": [
+              "M",
+              "m"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "D",
+          "score": 4.9371,
+          "shared": {
+            "symbols": [
+              "M",
+              "m"
+            ],
+            "operators": [
+              "∈"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "F",
+          "score": 4.4607,
+          "shared": {
+            "symbols": [
+              "M",
+              "m"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "K",
+          "score": 3.1164,
+          "shared": {
+            "symbols": [
+              "M"
+            ],
+            "operators": [
+              "∈"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "T",
+          "score": 3.1164,
+          "shared": {
+            "symbols": [
+              "M"
+            ],
+            "operators": [
+              "∈"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "S",
+          "score": 2.5617,
+          "shared": {
+            "symbols": [
+              "M"
+            ],
+            "operators": [
+              "∈"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "J",
+          "score": 2.3038,
+          "shared": {
+            "symbols": [
+              "M"
+            ],
+            "operators": [
+              "∈"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.0",
+          "score": 2.2806,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "parameter.2",
+          "score": 2.2806,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "O",
+          "score": 2.1339,
+          "shared": {
+            "symbols": [
+              "M"
+            ],
+            "operators": [
+              "∈"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.3",
+          "score": 1.7806,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "B",
+          "score": 1.1806,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "I",
+          "score": 1.1806,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "M",
+          "score": 1.1806,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "N",
+          "score": 1.1806,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "Q",
+          "score": 1.1806,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "R",
+          "score": 1.1806,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "U",
+          "score": 1.1806,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "^A",
+          "score": 1.1806,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "^D",
+          "score": 1.1806,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "^J",
+          "score": 1.1806,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "^L",
+          "score": 1.1806,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "^O",
+          "score": 1.1806,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "^S",
+          "score": 1.1806,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.1",
+          "score": 1.1,
+          "shared": {},
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "G",
+          "score": 0.6258,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "L",
+          "score": 0.6258,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "H",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "P",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "^G",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        }
+      ],
+      "combinations": [
+        {
+          "targets": [
+            "^A",
+            "B"
+          ],
+          "reason": "绑定头与单个完整性质分支"
+        },
+        {
+          "targets": [
+            "^A",
+            "C"
+          ],
+          "reason": "绑定头与单个完整性质分支"
+        },
+        {
+          "targets": [
+            "^D",
+            "E"
+          ],
+          "reason": "绑定头与单个完整性质分支"
+        },
+        {
+          "targets": [
+            "^D",
+            "F"
+          ],
+          "reason": "绑定头与单个完整性质分支"
+        },
+        {
+          "targets": [
+            "^D",
+            "G"
+          ],
+          "reason": "绑定头与单个完整性质分支"
+        },
+        {
+          "targets": [
+            "^D",
+            "J"
+          ],
+          "reason": "绑定头与单个完整性质分支"
+        },
+        {
+          "targets": [
+            "^D",
+            "O"
+          ],
+          "reason": "绑定头与单个完整性质分支"
+        },
+        {
+          "targets": [
+            "E",
+            "F",
+            "G",
+            "J",
+            "O"
+          ],
+          "reason": "同域合取分组"
+        },
+        {
+          "targets": [
+            "A",
+            "D"
+          ],
+          "reason": "同域合取分组"
+        },
+        {
+          "targets": [
+            "C",
+            "parameter.4"
+          ],
+          "reason": "内容与显式声明或外层限制"
+        },
+        {
+          "targets": [
+            "E",
+            "parameter.4"
+          ],
+          "reason": "内容与显式声明或外层限制"
+        },
+        {
+          "targets": [
+            "A",
+            "parameter.4"
+          ],
+          "reason": "内容与显式声明或外层限制"
+        },
+        {
+          "targets": [
+            "D",
+            "parameter.4"
+          ],
+          "reason": "内容与显式声明或外层限制"
+        },
+        {
+          "targets": [
+            "F",
+            "parameter.4"
+          ],
+          "reason": "内容与显式声明或外层限制"
+        }
+      ],
+      "attached": []
+    },
+    "b3": {
+      "ranked": [
+        {
+          "key": "A",
+          "score": 19.4625,
+          "shared": {
+            "terms": [
+              "integral",
+              "manifold"
+            ],
+            "symbols": [
+              "D",
+              "m"
+            ]
+          },
+          "reasons": [
+            "角色相同",
+            "量词提示",
+            "量词和正文可合看"
+          ]
+        },
+        {
+          "key": "D",
+          "score": 18.5578,
+          "shared": {
+            "terms": [
+              "integral",
+              "manifold"
+            ],
+            "symbols": [
+              "D",
+              "m"
+            ]
+          },
+          "reasons": [
+            "角色相同",
+            "量词提示",
+            "量词和正文可合看"
+          ]
+        },
+        {
+          "key": "L",
+          "score": 16.1824,
+          "shared": {
+            "terms": [
+              "integral",
+              "manifold"
+            ],
+            "symbols": [
+              "D"
+            ]
+          },
+          "reasons": [
+            "角色相同",
+            "量词提示",
+            "量词和正文可合看"
+          ]
+        },
+        {
+          "key": "J",
+          "score": 13.9245,
+          "shared": {
+            "terms": [
+              "integral",
+              "manifold"
+            ],
+            "symbols": [
+              "D"
+            ]
+          },
+          "reasons": [
+            "角色相同",
+            "量词和正文可合看"
+          ]
+        },
+        {
+          "key": "O",
+          "score": 13.7546,
+          "shared": {
+            "terms": [
+              "integral",
+              "manifold"
+            ],
+            "symbols": [
+              "D"
+            ]
+          },
+          "reasons": [
+            "角色相同",
+            "量词和正文可合看"
+          ]
+        },
+        {
+          "key": "B",
+          "score": 13.7372,
+          "shared": {
+            "terms": [
+              "integral",
+              "manifold"
+            ],
+            "symbols": [
+              "D"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "M",
+          "score": 13.7372,
+          "shared": {
+            "terms": [
+              "integral",
+              "manifold"
+            ],
+            "symbols": [
+              "D"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "Q",
+          "score": 13.2372,
+          "shared": {
+            "terms": [
+              "integral",
+              "manifold"
+            ],
+            "symbols": [
+              "D"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "^A",
+          "score": 7.274,
+          "shared": {
+            "terms": [
+              "manifold"
+            ]
+          },
+          "reasons": [
+            "角色相同",
+            "量词提示"
+          ]
+        },
+        {
+          "key": "^L",
+          "score": 7.274,
+          "shared": {
+            "terms": [
+              "manifold"
+            ]
+          },
+          "reasons": [
+            "角色相同",
+            "量词提示"
+          ]
+        },
+        {
+          "key": "^O",
+          "score": 5.274,
+          "shared": {
+            "terms": [
+              "manifold"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "parameter.0",
+          "score": 4.774,
+          "shared": {
+            "terms": [
+              "manifold"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "C",
+          "score": 3.7801,
+          "shared": {
+            "symbols": [
+              "m"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "E",
+          "score": 3.7801,
+          "shared": {
+            "symbols": [
+              "m"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "F",
+          "score": 3.7801,
+          "shared": {
+            "symbols": [
+              "m"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "parameter.4",
+          "score": 3.2801,
+          "shared": {
+            "symbols": [
+              "m"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "G",
+          "score": 2.9453,
+          "shared": {},
+          "reasons": [
+            "角色相同",
+            "量词提示",
+            "量词和正文可合看"
+          ]
+        },
+        {
+          "key": "S",
+          "score": 2.9453,
+          "shared": {},
+          "reasons": [
+            "角色相同",
+            "量词提示",
+            "量词和正文可合看"
+          ]
+        },
+        {
+          "key": "parameter.2",
+          "score": 2.628,
+          "shared": {
+            "symbols": [
+              "D"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.3",
+          "score": 2.628,
+          "shared": {
+            "symbols": [
+              "D"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "^D",
+          "score": 2.5,
+          "shared": {},
+          "reasons": [
+            "角色相同",
+            "量词提示"
+          ]
+        },
+        {
+          "key": "^G",
+          "score": 2.5,
+          "shared": {},
+          "reasons": [
+            "角色相同",
+            "量词提示"
+          ]
+        },
+        {
+          "key": "^S",
+          "score": 2.5,
+          "shared": {},
+          "reasons": [
+            "角色相同",
+            "量词提示"
+          ]
+        },
+        {
+          "key": "H",
+          "score": 0.5,
+          "shared": {},
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "I",
+          "score": 0.5,
+          "shared": {},
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "N",
+          "score": 0.5,
+          "shared": {},
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "T",
+          "score": 0.5,
+          "shared": {},
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "U",
+          "score": 0.5,
+          "shared": {},
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "^J",
+          "score": 0.5,
+          "shared": {},
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "K",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "P",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "R",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "parameter.1",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        }
+      ],
+      "combinations": [
+        {
+          "targets": [
+            "^A",
+            "B"
+          ],
+          "reason": "绑定头与单个完整性质分支"
+        },
+        {
+          "targets": [
+            "^A",
+            "C"
+          ],
+          "reason": "绑定头与单个完整性质分支"
+        },
+        {
+          "targets": [
+            "^D",
+            "E"
+          ],
+          "reason": "绑定头与单个完整性质分支"
+        },
+        {
+          "targets": [
+            "^D",
+            "F"
+          ],
+          "reason": "绑定头与单个完整性质分支"
+        },
+        {
+          "targets": [
+            "^D",
+            "G"
+          ],
+          "reason": "绑定头与单个完整性质分支"
+        },
+        {
+          "targets": [
+            "^D",
+            "J"
+          ],
+          "reason": "绑定头与单个完整性质分支"
+        },
+        {
+          "targets": [
+            "^D",
+            "O"
+          ],
+          "reason": "绑定头与单个完整性质分支"
+        },
+        {
+          "targets": [
+            "^L",
+            "M"
+          ],
+          "reason": "绑定头与单个完整性质分支"
+        },
+        {
+          "targets": [
+            "^L",
+            "N"
+          ],
+          "reason": "绑定头与单个完整性质分支"
+        },
+        {
+          "targets": [
+            "^J",
+            "K"
+          ],
+          "reason": "绑定头与单个完整性质分支"
+        },
+        {
+          "targets": [
+            "^J",
+            "L"
+          ],
+          "reason": "绑定头与单个完整性质分支"
+        },
+        {
+          "targets": [
+            "^O",
+            "P"
+          ],
+          "reason": "绑定头与单个完整性质分支"
+        },
+        {
+          "targets": [
+            "^O",
+            "Q"
+          ],
+          "reason": "绑定头与单个完整性质分支"
+        },
+        {
+          "targets": [
+            "^O",
+            "R"
+          ],
+          "reason": "绑定头与单个完整性质分支"
+        },
+        {
+          "targets": [
+            "^O",
+            "S"
+          ],
+          "reason": "绑定头与单个完整性质分支"
+        },
+        {
+          "targets": [
+            "E",
+            "F",
+            "G",
+            "J",
+            "O"
+          ],
+          "reason": "同域合取分组"
+        },
+        {
+          "targets": [
+            "A",
+            "D"
+          ],
+          "reason": "同域合取分组"
+        }
+      ],
+      "attached": []
+    },
+    "b4": {
+      "ranked": [
+        {
+          "key": "A",
+          "score": 5.2254,
+          "shared": {
+            "symbols": [
+              "m"
+            ]
+          },
+          "reasons": [
+            "角色相同",
+            "量词提示"
+          ]
+        },
+        {
+          "key": "^A",
+          "score": 4.5,
+          "shared": {},
+          "reasons": [
+            "角色相同",
+            "量词提示",
+            "原文另有附属块"
+          ]
+        },
+        {
+          "key": "^D",
+          "score": 4.5,
+          "shared": {},
+          "reasons": [
+            "角色相同",
+            "量词提示",
+            "原文另有附属块"
+          ]
+        },
+        {
+          "key": "^G",
+          "score": 4.5,
+          "shared": {},
+          "reasons": [
+            "角色相同",
+            "量词提示",
+            "原文另有附属块"
+          ]
+        },
+        {
+          "key": "^L",
+          "score": 4.5,
+          "shared": {},
+          "reasons": [
+            "角色相同",
+            "量词提示",
+            "原文另有附属块"
+          ]
+        },
+        {
+          "key": "^S",
+          "score": 4.5,
+          "shared": {},
+          "reasons": [
+            "角色相同",
+            "量词提示",
+            "原文另有附属块"
+          ]
+        },
+        {
+          "key": "D",
+          "score": 4.3206,
+          "shared": {
+            "symbols": [
+              "m"
+            ]
+          },
+          "reasons": [
+            "角色相同",
+            "量词提示"
+          ]
+        },
+        {
+          "key": "C",
+          "score": 3.7801,
+          "shared": {
+            "symbols": [
+              "m"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "E",
+          "score": 3.7801,
+          "shared": {
+            "symbols": [
+              "m"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "F",
+          "score": 3.7801,
+          "shared": {
+            "symbols": [
+              "m"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "parameter.4",
+          "score": 3.2801,
+          "shared": {
+            "symbols": [
+              "m"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "^J",
+          "score": 2.5,
+          "shared": {},
+          "reasons": [
+            "角色相同",
+            "原文另有附属块"
+          ]
+        },
+        {
+          "key": "^O",
+          "score": 2.5,
+          "shared": {},
+          "reasons": [
+            "角色相同",
+            "原文另有附属块"
+          ]
+        },
+        {
+          "key": "G",
+          "score": 1.9453,
+          "shared": {},
+          "reasons": [
+            "角色相同",
+            "量词提示"
+          ]
+        },
+        {
+          "key": "L",
+          "score": 1.9453,
+          "shared": {},
+          "reasons": [
+            "角色相同",
+            "量词提示"
+          ]
+        },
+        {
+          "key": "S",
+          "score": 1.9453,
+          "shared": {},
+          "reasons": [
+            "角色相同",
+            "量词提示"
+          ]
+        },
+        {
+          "key": "B",
+          "score": 0.5,
+          "shared": {},
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "H",
+          "score": 0.5,
+          "shared": {},
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "I",
+          "score": 0.5,
+          "shared": {},
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "M",
+          "score": 0.5,
+          "shared": {},
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "N",
+          "score": 0.5,
+          "shared": {},
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "T",
+          "score": 0.5,
+          "shared": {},
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "U",
+          "score": 0.5,
+          "shared": {},
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "K",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "P",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "Q",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "R",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "parameter.0",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "parameter.1",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "parameter.2",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "parameter.3",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "J",
+          "score": -0.3127,
+          "shared": {},
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "O",
+          "score": -0.4826,
+          "shared": {},
+          "reasons": [
+            "角色相同"
+          ]
+        }
+      ],
+      "combinations": [
+        {
+          "targets": [
+            "^A",
+            "B"
+          ],
+          "reason": "绑定头与单个完整性质分支"
+        },
+        {
+          "targets": [
+            "^A",
+            "C"
+          ],
+          "reason": "绑定头与单个完整性质分支"
+        }
+      ],
+      "attached": [
+        "b5"
+      ]
+    },
+    "b5": {
+      "ranked": [
+        {
+          "key": "D",
+          "score": 18.3688,
+          "shared": {
+            "terms": [
+              "integral"
+            ],
+            "symbols": [
+              "D",
+              "c",
+              "i"
+            ],
+            "operators": [
+              "=",
+              "∈"
+            ]
+          },
+          "reasons": [
+            "量词和正文可合看"
+          ]
+        },
+        {
+          "key": "J",
+          "score": 16.9281,
+          "shared": {
+            "terms": [
+              "integral"
+            ],
+            "symbols": [
+              "D",
+              "c"
+            ],
+            "operators": [
+              "=",
+              "∈"
+            ]
+          },
+          "reasons": [
+            "量词提示",
+            "量词和正文可合看"
+          ]
+        },
+        {
+          "key": "O",
+          "score": 14.597,
+          "shared": {
+            "terms": [
+              "integral"
+            ],
+            "symbols": [
+              "D",
+              "c"
+            ],
+            "operators": [
+              "∈"
+            ]
+          },
+          "reasons": [
+            "量词提示",
+            "量词和正文可合看"
+          ]
+        },
+        {
+          "key": "L",
+          "score": 13.2502,
+          "shared": {
+            "terms": [
+              "integral"
+            ],
+            "symbols": [
+              "D",
+              "c"
+            ],
+            "operators": [
+              "="
+            ]
+          },
+          "reasons": [
+            "量词和正文可合看"
+          ]
+        },
+        {
+          "key": "A",
+          "score": 13.0248,
+          "shared": {
+            "terms": [
+              "integral"
+            ],
+            "symbols": [
+              "D",
+              "c"
+            ],
+            "operators": [
+              "∈"
+            ]
+          },
+          "reasons": [
+            "量词和正文可合看"
+          ]
+        },
+        {
+          "key": "Q",
+          "score": 11.1437,
+          "shared": {
+            "terms": [
+              "integral"
+            ],
+            "symbols": [
+              "D",
+              "c"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "B",
+          "score": 10.6437,
+          "shared": {
+            "terms": [
+              "integral"
+            ],
+            "symbols": [
+              "D",
+              "c"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "M",
+          "score": 10.6437,
+          "shared": {
+            "terms": [
+              "integral"
+            ],
+            "symbols": [
+              "D",
+              "c"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "G",
+          "score": 6.6939,
+          "shared": {
+            "symbols": [
+              "i"
+            ],
+            "operators": [
+              "="
+            ]
+          },
+          "reasons": [
+            "量词和正文可合看"
+          ]
+        },
+        {
+          "key": "I",
+          "score": 6.2487,
+          "shared": {
+            "symbols": [
+              "i"
+            ],
+            "operators": [
+              "="
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.3",
+          "score": 5.3086,
+          "shared": {
+            "symbols": [
+              "D",
+              "c"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "parameter.2",
+          "score": 4.8086,
+          "shared": {
+            "symbols": [
+              "D",
+              "c"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "S",
+          "score": 4.5617,
+          "shared": {
+            "symbols": [
+              "c"
+            ],
+            "operators": [
+              "∈"
+            ]
+          },
+          "reasons": [
+            "量词和正文可合看"
+          ]
+        },
+        {
+          "key": "N",
+          "score": 4.3418,
+          "shared": {
+            "symbols": [
+              "c"
+            ],
+            "operators": [
+              "="
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "K",
+          "score": 2.4359,
+          "shared": {
+            "operators": [
+              "∈"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "U",
+          "score": 2.1806,
+          "shared": {
+            "symbols": [
+              "c"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.1",
+          "score": 2.1806,
+          "shared": {
+            "symbols": [
+              "c"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "F",
+          "score": 2.1612,
+          "shared": {
+            "operators": [
+              "="
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "^J",
+          "score": 2,
+          "shared": {},
+          "reasons": [
+            "量词提示"
+          ]
+        },
+        {
+          "key": "^O",
+          "score": 2,
+          "shared": {},
+          "reasons": [
+            "量词提示"
+          ]
+        },
+        {
+          "key": "C",
+          "score": 1.9359,
+          "shared": {
+            "operators": [
+              "∈"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "E",
+          "score": 1.9359,
+          "shared": {
+            "operators": [
+              "∈"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "T",
+          "score": 1.9359,
+          "shared": {
+            "operators": [
+              "∈"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "P",
+          "score": 0.5,
+          "shared": {},
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "R",
+          "score": 0.5,
+          "shared": {},
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "H",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "^A",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "^D",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "^G",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "^L",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "^S",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "parameter.0",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "parameter.4",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        }
+      ],
+      "combinations": [
+        {
+          "targets": [
+            "^D",
+            "E"
+          ],
+          "reason": "绑定头与单个完整性质分支"
+        },
+        {
+          "targets": [
+            "^D",
+            "F"
+          ],
+          "reason": "绑定头与单个完整性质分支"
+        },
+        {
+          "targets": [
+            "^D",
+            "G"
+          ],
+          "reason": "绑定头与单个完整性质分支"
+        },
+        {
+          "targets": [
+            "^D",
+            "J"
+          ],
+          "reason": "绑定头与单个完整性质分支"
+        },
+        {
+          "targets": [
+            "^D",
+            "O"
+          ],
+          "reason": "绑定头与单个完整性质分支"
+        },
+        {
+          "targets": [
+            "^J",
+            "K"
+          ],
+          "reason": "绑定头与单个完整性质分支"
+        },
+        {
+          "targets": [
+            "^J",
+            "L"
+          ],
+          "reason": "绑定头与单个完整性质分支"
+        },
+        {
+          "targets": [
+            "^O",
+            "P"
+          ],
+          "reason": "绑定头与单个完整性质分支"
+        },
+        {
+          "targets": [
+            "^O",
+            "Q"
+          ],
+          "reason": "绑定头与单个完整性质分支"
+        },
+        {
+          "targets": [
+            "^O",
+            "R"
+          ],
+          "reason": "绑定头与单个完整性质分支"
+        },
+        {
+          "targets": [
+            "^O",
+            "S"
+          ],
+          "reason": "绑定头与单个完整性质分支"
+        },
+        {
+          "targets": [
+            "^L",
+            "M"
+          ],
+          "reason": "绑定头与单个完整性质分支"
+        },
+        {
+          "targets": [
+            "^L",
+            "N"
+          ],
+          "reason": "绑定头与单个完整性质分支"
+        },
+        {
+          "targets": [
+            "^A",
+            "B"
+          ],
+          "reason": "绑定头与单个完整性质分支"
+        },
+        {
+          "targets": [
+            "^A",
+            "C"
+          ],
+          "reason": "绑定头与单个完整性质分支"
+        },
+        {
+          "targets": [
+            "E",
+            "F",
+            "G",
+            "J",
+            "O"
+          ],
+          "reason": "同域合取分组"
+        },
+        {
+          "targets": [
+            "A",
+            "D"
+          ],
+          "reason": "同域合取分组"
+        }
+      ],
+      "attached": []
+    },
+    "b6": {
+      "ranked": [
+        {
+          "key": "O",
+          "score": 22.347,
+          "shared": {
+            "terms": [
+              "connected",
+              "integral",
+              "manifold"
+            ],
+            "symbols": [
+              "D",
+              "N"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "D",
+          "score": 21.8701,
+          "shared": {
+            "terms": [
+              "connected",
+              "integral",
+              "manifold"
+            ],
+            "symbols": [
+              "D",
+              "N"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "Q",
+          "score": 15.6547,
+          "shared": {
+            "terms": [
+              "integral",
+              "manifold"
+            ],
+            "symbols": [
+              "D",
+              "N"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "B",
+          "score": 15.1547,
+          "shared": {
+            "terms": [
+              "integral",
+              "manifold"
+            ],
+            "symbols": [
+              "D",
+              "N"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "M",
+          "score": 15.1547,
+          "shared": {
+            "terms": [
+              "integral",
+              "manifold"
+            ],
+            "symbols": [
+              "D",
+              "N"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "A",
+          "score": 14.6,
+          "shared": {
+            "terms": [
+              "integral",
+              "manifold"
+            ],
+            "symbols": [
+              "D",
+              "N"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "L",
+          "score": 14.6,
+          "shared": {
+            "terms": [
+              "integral",
+              "manifold"
+            ],
+            "symbols": [
+              "D",
+              "N"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "J",
+          "score": 14.342,
+          "shared": {
+            "terms": [
+              "integral",
+              "manifold"
+            ],
+            "symbols": [
+              "D",
+              "N"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "P",
+          "score": 10.5925,
+          "shared": {
+            "terms": [
+              "connected"
+            ],
+            "symbols": [
+              "N"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "^A",
+          "score": 6.6916,
+          "shared": {
+            "terms": [
+              "manifold"
+            ],
+            "symbols": [
+              "N"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "^L",
+          "score": 6.6916,
+          "shared": {
+            "terms": [
+              "manifold"
+            ],
+            "symbols": [
+              "N"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "^O",
+          "score": 6.6916,
+          "shared": {
+            "terms": [
+              "manifold"
+            ],
+            "symbols": [
+              "N"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.0",
+          "score": 4.774,
+          "shared": {
+            "terms": [
+              "manifold"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.3",
+          "score": 3.128,
+          "shared": {
+            "symbols": [
+              "D"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "parameter.2",
+          "score": 2.628,
+          "shared": {
+            "symbols": [
+              "D"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "R",
+          "score": 2.4175,
+          "shared": {
+            "symbols": [
+              "N"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "C",
+          "score": 1.9175,
+          "shared": {
+            "symbols": [
+              "N"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "N",
+          "score": 1.9175,
+          "shared": {
+            "symbols": [
+              "N"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "U",
+          "score": 1.9175,
+          "shared": {
+            "symbols": [
+              "N"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "S",
+          "score": 1.3628,
+          "shared": {
+            "symbols": [
+              "N"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "K",
+          "score": 0.5,
+          "shared": {},
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "E",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "F",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "H",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "I",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "T",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "^D",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "^G",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "^J",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "^S",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "parameter.1",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "parameter.4",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "G",
+          "score": -0.5547,
+          "shared": {},
+          "reasons": []
+        }
+      ],
+      "combinations": [
+        {
+          "targets": [
+            "^O",
+            "P"
+          ],
+          "reason": "绑定头与单个完整性质分支"
+        },
+        {
+          "targets": [
+            "^O",
+            "Q"
+          ],
+          "reason": "绑定头与单个完整性质分支"
+        },
+        {
+          "targets": [
+            "^O",
+            "R"
+          ],
+          "reason": "绑定头与单个完整性质分支"
+        },
+        {
+          "targets": [
+            "^O",
+            "S"
+          ],
+          "reason": "绑定头与单个完整性质分支"
+        },
+        {
+          "targets": [
+            "^D",
+            "E"
+          ],
+          "reason": "绑定头与单个完整性质分支"
+        },
+        {
+          "targets": [
+            "^D",
+            "F"
+          ],
+          "reason": "绑定头与单个完整性质分支"
+        },
+        {
+          "targets": [
+            "^D",
+            "G"
+          ],
+          "reason": "绑定头与单个完整性质分支"
+        },
+        {
+          "targets": [
+            "^D",
+            "J"
+          ],
+          "reason": "绑定头与单个完整性质分支"
+        },
+        {
+          "targets": [
+            "^D",
+            "O"
+          ],
+          "reason": "绑定头与单个完整性质分支"
+        },
+        {
+          "targets": [
+            "^A",
+            "B"
+          ],
+          "reason": "绑定头与单个完整性质分支"
+        },
+        {
+          "targets": [
+            "^A",
+            "C"
+          ],
+          "reason": "绑定头与单个完整性质分支"
+        },
+        {
+          "targets": [
+            "^L",
+            "M"
+          ],
+          "reason": "量词头或别名与单个分支"
+        },
+        {
+          "targets": [
+            "A",
+            "D"
+          ],
+          "reason": "同域合取分组"
+        }
+      ],
+      "attached": []
+    },
+    "b7": {
+      "ranked": [
+        {
+          "key": "P",
+          "score": 2.4175,
+          "shared": {
+            "symbols": [
+              "N"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "Q",
+          "score": 2.4175,
+          "shared": {
+            "symbols": [
+              "N"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "R",
+          "score": 2.4175,
+          "shared": {
+            "symbols": [
+              "N"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "B",
+          "score": 1.9175,
+          "shared": {
+            "symbols": [
+              "N"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "C",
+          "score": 1.9175,
+          "shared": {
+            "symbols": [
+              "N"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "M",
+          "score": 1.9175,
+          "shared": {
+            "symbols": [
+              "N"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "N",
+          "score": 1.9175,
+          "shared": {
+            "symbols": [
+              "N"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "U",
+          "score": 1.9175,
+          "shared": {
+            "symbols": [
+              "N"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "^A",
+          "score": 1.4175,
+          "shared": {
+            "symbols": [
+              "N"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "^L",
+          "score": 1.4175,
+          "shared": {
+            "symbols": [
+              "N"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "^O",
+          "score": 1.4175,
+          "shared": {
+            "symbols": [
+              "N"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "A",
+          "score": 1.3628,
+          "shared": {
+            "symbols": [
+              "N"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "L",
+          "score": 1.3628,
+          "shared": {
+            "symbols": [
+              "N"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "S",
+          "score": 1.3628,
+          "shared": {
+            "symbols": [
+              "N"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "J",
+          "score": 1.1049,
+          "shared": {
+            "symbols": [
+              "N"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "O",
+          "score": 0.935,
+          "shared": {
+            "symbols": [
+              "N"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "K",
+          "score": 0.5,
+          "shared": {},
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "parameter.3",
+          "score": 0.5,
+          "shared": {},
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "D",
+          "score": 0.4581,
+          "shared": {
+            "symbols": [
+              "N"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "E",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "F",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "H",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "I",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "T",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "parameter.0",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "parameter.1",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "parameter.2",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "parameter.4",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "^D",
+          "score": -0.5,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "^G",
+          "score": -0.5,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "^J",
+          "score": -0.5,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "^S",
+          "score": -0.5,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "G",
+          "score": -0.5547,
+          "shared": {},
+          "reasons": []
+        }
+      ],
+      "combinations": [
+        {
+          "targets": [
+            "^O",
+            "P"
+          ],
+          "reason": "量词头或别名与单个分支"
+        },
+        {
+          "targets": [
+            "^O",
+            "Q"
+          ],
+          "reason": "量词头或别名与单个分支"
+        },
+        {
+          "targets": [
+            "^O",
+            "R"
+          ],
+          "reason": "量词头或别名与单个分支"
+        },
+        {
+          "targets": [
+            "^A",
+            "B"
+          ],
+          "reason": "量词头或别名与单个分支"
+        },
+        {
+          "targets": [
+            "^A",
+            "C"
+          ],
+          "reason": "量词头或别名与单个分支"
+        },
+        {
+          "targets": [
+            "^L",
+            "M"
+          ],
+          "reason": "量词头或别名与单个分支"
+        },
+        {
+          "targets": [
+            "B",
+            "C"
+          ],
+          "reason": "同域合取分组"
+        },
+        {
+          "targets": [
+            "P",
+            "Q",
+            "R"
+          ],
+          "reason": "同域合取分组"
+        },
+        {
+          "targets": [
+            "^O",
+            "P",
+            "Q",
+            "R"
+          ],
+          "reason": "局部绑定与合取分支"
+        }
+      ],
+      "attached": []
+    },
+    "b8": {
+      "ranked": [
+        {
+          "key": "B",
+          "score": 2.4175,
+          "shared": {
+            "symbols": [
+              "N"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "C",
+          "score": 2.4175,
+          "shared": {
+            "symbols": [
+              "N"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "M",
+          "score": 2.4175,
+          "shared": {
+            "symbols": [
+              "N"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "N",
+          "score": 2.4175,
+          "shared": {
+            "symbols": [
+              "N"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "U",
+          "score": 2.4175,
+          "shared": {
+            "symbols": [
+              "N"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "P",
+          "score": 1.9175,
+          "shared": {
+            "symbols": [
+              "N"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "Q",
+          "score": 1.9175,
+          "shared": {
+            "symbols": [
+              "N"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "R",
+          "score": 1.9175,
+          "shared": {
+            "symbols": [
+              "N"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "^A",
+          "score": 1.9175,
+          "shared": {
+            "symbols": [
+              "N"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "^L",
+          "score": 1.9175,
+          "shared": {
+            "symbols": [
+              "N"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "^O",
+          "score": 1.9175,
+          "shared": {
+            "symbols": [
+              "N"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "A",
+          "score": 1.8628,
+          "shared": {
+            "symbols": [
+              "N"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "L",
+          "score": 1.8628,
+          "shared": {
+            "symbols": [
+              "N"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "S",
+          "score": 1.8628,
+          "shared": {
+            "symbols": [
+              "N"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "J",
+          "score": 1.6049,
+          "shared": {
+            "symbols": [
+              "N"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "O",
+          "score": 1.435,
+          "shared": {
+            "symbols": [
+              "N"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "D",
+          "score": 0.9581,
+          "shared": {
+            "symbols": [
+              "N"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "E",
+          "score": 0.5,
+          "shared": {},
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "F",
+          "score": 0.5,
+          "shared": {},
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "H",
+          "score": 0.5,
+          "shared": {},
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "I",
+          "score": 0.5,
+          "shared": {},
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "T",
+          "score": 0.5,
+          "shared": {},
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "K",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "^D",
+          "score": 0,
+          "shared": {},
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "^G",
+          "score": 0,
+          "shared": {},
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "^J",
+          "score": 0,
+          "shared": {},
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "^S",
+          "score": 0,
+          "shared": {},
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "parameter.0",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "parameter.1",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "parameter.2",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "parameter.3",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "parameter.4",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "G",
+          "score": -0.0547,
+          "shared": {},
+          "reasons": [
+            "角色相同"
+          ]
+        }
+      ],
+      "combinations": [
+        {
+          "targets": [
+            "^A",
+            "B"
+          ],
+          "reason": "量词头或别名与单个分支"
+        },
+        {
+          "targets": [
+            "^A",
+            "C"
+          ],
+          "reason": "量词头或别名与单个分支"
+        },
+        {
+          "targets": [
+            "^L",
+            "M"
+          ],
+          "reason": "量词头或别名与单个分支"
+        },
+        {
+          "targets": [
+            "^L",
+            "N"
+          ],
+          "reason": "量词头或别名与单个分支"
+        },
+        {
+          "targets": [
+            "^S",
+            "U"
+          ],
+          "reason": "量词头或别名与单个分支"
+        },
+        {
+          "targets": [
+            "^O",
+            "P"
+          ],
+          "reason": "量词头或别名与单个分支"
+        },
+        {
+          "targets": [
+            "B",
+            "C"
+          ],
+          "reason": "同域合取分组"
+        },
+        {
+          "targets": [
+            "M",
+            "N"
+          ],
+          "reason": "同域合取分组"
+        }
+      ],
+      "attached": []
+    }
+  },
+  "matches": [
+    {
+      "blocks": [
+        "b1"
+      ],
+      "targets": [
+        "parameter.0",
+        "parameter.1",
+        "parameter.2",
+        "parameter.3"
+      ],
+      "status": "matched",
+      "by": "model",
+      "reason": "“on M^d”引入 M，“c-dimensional”给出 c，“distribution”引入 D，且 D : Distribution M c 承载 C∞ 分布类型，“involutive”对应条件 hD : Involutive M D。",
+      "remaining": "",
+      "locations": [
+        {
+          "key": "parameter.0",
+          "mode": "type_or_context",
+          "view": "original",
+          "paths": [
+            "parameter.0"
+          ],
+          "within": null,
+          "scope": [],
+          "binders": [
+            "parameter.0"
+          ],
+          "units": [
+            "parameter.0"
+          ],
+          "shared": false
+        },
+        {
+          "key": "parameter.1",
+          "mode": "type_or_context",
+          "view": "original",
+          "paths": [
+            "parameter.1"
+          ],
+          "within": null,
+          "scope": [],
+          "binders": [
+            "parameter.1"
+          ],
+          "units": [
+            "parameter.1"
+          ],
+          "shared": false
+        },
+        {
+          "key": "parameter.2",
+          "mode": "type_or_context",
+          "view": "original",
+          "paths": [
+            "parameter.2"
+          ],
+          "within": null,
+          "scope": [],
+          "binders": [
+            "parameter.2"
+          ],
+          "units": [
+            "parameter.2"
+          ],
+          "shared": false
+        },
+        {
+          "key": "parameter.3",
+          "mode": "type_or_context",
+          "view": "original",
+          "paths": [
+            "parameter.3"
+          ],
+          "within": null,
+          "scope": [],
+          "binders": [
+            "parameter.3"
+          ],
+          "units": [
+            "parameter.3"
+          ],
+          "shared": false
+        }
+      ]
+    },
+    {
+      "blocks": [
+        "b2"
+      ],
+      "targets": [
+        "parameter.4"
+      ],
+      "status": "matched",
+      "by": "model",
+      "reason": "“m ∈ M”首次引入点 m，对应 parameter.4 的 m : M.carrier。",
+      "remaining": "",
+      "locations": [
+        {
+          "key": "parameter.4",
+          "mode": "type_or_context",
+          "view": "original",
+          "paths": [
+            "parameter.4"
+          ],
+          "within": null,
+          "scope": [],
+          "binders": [
+            "parameter.4"
+          ],
+          "units": [
+            "parameter.4"
+          ],
+          "shared": false
+        }
+      ]
+    },
+    {
+      "blocks": [
+        "b3"
+      ],
+      "targets": [
+        "A"
+      ],
+      "status": "matched",
+      "by": "model",
+      "reason": "“there exists an integral manifold of D passing through m”同时包含存在量词、IntegralManifold M D N ι 以及 m ∈ range ι，对应完整的 ∃ 子树 A。",
+      "remaining": "",
+      "locations": [
+        {
+          "key": "A",
+          "mode": "whole_subtree",
+          "view": "original",
+          "paths": [
+            "goal.0"
+          ],
+          "within": null,
+          "scope": [
+            "parameter.0",
+            "parameter.1",
+            "parameter.2",
+            "parameter.3",
+            "parameter.4"
+          ],
+          "binders": [
+            "goal.0.binder",
+            "goal.0.body.binder"
+          ],
+          "units": [
+            "^A",
+            "B",
+            "C"
+          ],
+          "shared": false
+        }
+      ]
+    },
+    {
+      "blocks": [
+        "b4"
+      ],
+      "targets": [
+        "^D",
+        "E",
+        "F",
+        "G"
+      ],
+      "status": "matched",
+      "by": "model",
+      "reason": "“there exists ... coordinate system (U,φ)”对应 chart 的存在绑定 ^D；“centered at m”对应来源包含 m 的 E 与 φ(m)=0 的 F；“cubic”对应给出坐标立方体目标的 G，坐标函数由 SmoothChart 绑定承载。",
+      "remaining": "",
+      "locations": [
+        {
+          "key": "^D",
+          "mode": "head_only",
+          "view": "original",
+          "paths": [
+            "goal.1"
+          ],
+          "within": null,
+          "scope": [
+            "parameter.0",
+            "parameter.1",
+            "parameter.2",
+            "parameter.3",
+            "parameter.4"
+          ],
+          "binders": [
+            "goal.1.binder"
+          ],
+          "units": [
+            "^D"
+          ],
+          "shared": false
+        },
+        {
+          "key": "E",
+          "mode": "whole_subtree",
+          "view": "original",
+          "paths": [
+            "goal.1.body.0"
+          ],
+          "within": "D",
+          "scope": [
+            "parameter.0",
+            "parameter.1",
+            "parameter.2",
+            "parameter.3",
+            "parameter.4",
+            "goal.1.binder"
+          ],
+          "binders": [],
+          "units": [
+            "E"
+          ],
+          "shared": false
+        },
+        {
+          "key": "F",
+          "mode": "whole_subtree",
+          "view": "original",
+          "paths": [
+            "goal.1.body.1.0"
+          ],
+          "within": "D",
+          "scope": [
+            "parameter.0",
+            "parameter.1",
+            "parameter.2",
+            "parameter.3",
+            "parameter.4",
+            "goal.1.binder"
+          ],
+          "binders": [],
+          "units": [
+            "F"
+          ],
+          "shared": false
+        },
+        {
+          "key": "G",
+          "mode": "whole_subtree",
+          "view": "original",
+          "paths": [
+            "goal.1.body.1.1.0"
+          ],
+          "within": "D",
+          "scope": [
+            "parameter.0",
+            "parameter.1",
+            "parameter.2",
+            "parameter.3",
+            "parameter.4",
+            "goal.1.binder"
+          ],
+          "binders": [
+            "goal.1.body.1.1.0.binder"
+          ],
+          "units": [
+            "^G",
+            "H",
+            "I"
+          ],
+          "shared": false
+        }
+      ]
+    },
+    {
+      "blocks": [
+        "b5"
+      ],
+      "targets": [
+        "J"
+      ],
+      "status": "matched",
+      "by": "model",
+      "reason": "各余坐标恒定的切片为 D 的积分流形，对应 J 中遍历 chart 目标内参数 a，并断言存在 IntegralManifold 且其像等于 Slice M c chart a。",
+      "remaining": "",
+      "locations": [
+        {
+          "key": "J",
+          "mode": "whole_subtree",
+          "view": "original",
+          "paths": [
+            "goal.1.body.1.1.1.0"
+          ],
+          "within": "D",
+          "scope": [
+            "parameter.0",
+            "parameter.1",
+            "parameter.2",
+            "parameter.3",
+            "parameter.4",
+            "goal.1.binder"
+          ],
+          "binders": [
+            "goal.1.body.1.1.1.0.binder"
+          ],
+          "units": [
+            "^J",
+            "K",
+            "^L",
+            "M",
+            "N"
+          ],
+          "shared": false
+        }
+      ]
+    },
+    {
+      "blocks": [
+        "b6"
+      ],
+      "targets": [
+        "^O",
+        "P",
+        "Q"
+      ],
+      "status": "matched",
+      "by": "model",
+      "reason": "条件句引入任意流形及映射，对应 ^O 中的 N 与 ι 绑定；“connected”对应 P 的 ConnectedSpace N.carrier，“integral manifold of D”对应 Q 的 IntegralManifold M D N ι。",
+      "remaining": "",
+      "locations": [
+        {
+          "key": "^O",
+          "mode": "head_only",
+          "view": "original",
+          "paths": [
+            "goal.1.body.1.1.1.1",
+            "goal.1.body.1.1.1.1.body"
+          ],
+          "within": "D",
+          "scope": [
+            "parameter.0",
+            "parameter.1",
+            "parameter.2",
+            "parameter.3",
+            "parameter.4",
+            "goal.1.binder"
+          ],
+          "binders": [
+            "goal.1.body.1.1.1.1.binder",
+            "goal.1.body.1.1.1.1.body.binder"
+          ],
+          "units": [
+            "^O"
+          ],
+          "shared": false
+        },
+        {
+          "key": "P",
+          "mode": "whole_subtree",
+          "view": "original",
+          "paths": [
+            "goal.1.body.1.1.1.1.body.body.premise"
+          ],
+          "within": "O",
+          "scope": [
+            "parameter.0",
+            "parameter.1",
+            "parameter.2",
+            "parameter.3",
+            "parameter.4",
+            "goal.1.binder",
+            "goal.1.body.1.1.1.1.binder",
+            "goal.1.body.1.1.1.1.body.binder"
+          ],
+          "binders": [],
+          "units": [
+            "P"
+          ],
+          "shared": false
+        },
+        {
+          "key": "Q",
+          "mode": "whole_subtree",
+          "view": "original",
+          "paths": [
+            "goal.1.body.1.1.1.1.body.body.body.premise"
+          ],
+          "within": "O",
+          "scope": [
+            "parameter.0",
+            "parameter.1",
+            "parameter.2",
+            "parameter.3",
+            "parameter.4",
+            "goal.1.binder",
+            "goal.1.body.1.1.1.1.binder",
+            "goal.1.body.1.1.1.1.body.binder"
+          ],
+          "binders": [],
+          "units": [
+            "Q"
+          ],
+          "shared": false
+        }
+      ]
+    },
+    {
+      "blocks": [
+        "b7"
+      ],
+      "targets": [
+        "R"
+      ],
+      "status": "matched",
+      "by": "model",
+      "reason": "“(N,φ) 的像包含于 U”对应 R 中的 range ι ⊆ chart.chart.source。",
+      "remaining": "",
+      "locations": [
+        {
+          "key": "R",
+          "mode": "whole_subtree",
+          "view": "original",
+          "paths": [
+            "goal.1.body.1.1.1.1.body.body.body.body.premise"
+          ],
+          "within": "O",
+          "scope": [
+            "parameter.0",
+            "parameter.1",
+            "parameter.2",
+            "parameter.3",
+            "parameter.4",
+            "goal.1.binder",
+            "goal.1.body.1.1.1.1.binder",
+            "goal.1.body.1.1.1.1.body.binder"
+          ],
+          "binders": [],
+          "units": [
+            "R"
+          ],
+          "shared": false
+        }
+      ]
+    },
+    {
+      "blocks": [
+        "b8"
+      ],
+      "targets": [
+        "S"
+      ],
+      "status": "matched",
+      "by": "model",
+      "reason": "“lies in one of these slices”包含某个切片参数 a ∈ 坐标目标以及 range ι ⊆ Slice M c chart a，正是完整的 ∃ 子树 S。",
+      "remaining": "",
+      "locations": [
+        {
+          "key": "S",
+          "mode": "whole_subtree",
+          "view": "original",
+          "paths": [
+            "goal.1.body.1.1.1.1.body.body.body.body.body"
+          ],
+          "within": "O",
+          "scope": [
+            "parameter.0",
+            "parameter.1",
+            "parameter.2",
+            "parameter.3",
+            "parameter.4",
+            "goal.1.binder",
+            "goal.1.body.1.1.1.1.binder",
+            "goal.1.body.1.1.1.1.body.binder"
+          ],
+          "binders": [
+            "goal.1.body.1.1.1.1.body.body.body.body.body.binder"
+          ],
+          "units": [
+            "^S",
+            "T",
+            "U"
+          ],
+          "shared": false
+        }
+      ]
+    }
+  ],
+  "model": {
+    "mode": "replay",
+    "request_sha256": "025cd92110ffb07be31161e04503685a26dd3b5dd602791b35a2fba756ececfd",
+    "replayed_from": "runs/20261214-190933-04e6dfaa/B/p01",
+    "nonce": "WAPW-AZJ",
+    "usage": "deepseek-flash | 3709 in / 7252 out",
+    "repairs": 0
+  },
+  "unreferenced": [],
+  "errors": []
+}

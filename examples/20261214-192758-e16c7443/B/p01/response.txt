@@ -1,0 +1,69 @@
+✅ 回答好了。验证码:WAPW-AZJ
+
+DeepSeek 的回答:
+────────────
+{
+  "matches": [
+    {
+      "blocks": ["b1"],
+      "targets": ["parameter.0", "parameter.1", "parameter.2", "parameter.3"],
+      "status": "matched",
+      "reason": "“on M^d”引入 M，“c-dimensional”给出 c，“distribution”引入 D，且 D : Distribution M c 承载 C∞ 分布类型，“involutive”对应条件 hD : Involutive M D。",
+      "remaining": ""
+    },
+    {
+      "blocks": ["b2"],
+      "targets": ["parameter.4"],
+      "status": "matched",
+      "reason": "“m ∈ M”首次引入点 m，对应 parameter.4 的 m : M.carrier。",
+      "remaining": ""
+    },
+    {
+      "blocks": ["b3"],
+      "targets": ["A"],
+      "status": "matched",
+      "reason": "“there exists an integral manifold of D passing through m”同时包含存在量词、IntegralManifold M D N ι 以及 m ∈ range ι，对应完整的 ∃ 子树 A。",
+      "remaining": ""
+    },
+    {
+      "blocks": ["b4"],
+      "targets": ["^D", "E", "F", "G"],
+      "status": "matched",
+      "reason": "“there exists ... coordinate system (U,φ)”对应 chart 的存在绑定 ^D；“centered at m”对应来源包含 m 的 E 与 φ(m)=0 的 F；“cubic”对应给出坐标立方体目标的 G，坐标函数由 SmoothChart 绑定承载。",
+      "remaining": ""
+    },
+    {
+      "blocks": ["b5"],
+      "targets": ["J"],
+      "status": "matched",
+      "reason": "各余坐标恒定的切片为 D 的积分流形，对应 J 中遍历 chart 目标内参数 a，并断言存在 IntegralManifold 且其像等于 Slice M c chart a。",
+      "remaining": ""
+    },
+    {
+      "blocks": ["b6"],
+      "targets": ["^O", "P", "Q"],
+      "status": "matched",
+      "reason": "条件句引入任意流形及映射，对应 ^O 中的 N 与 ι 绑定；“connected”对应 P 的 ConnectedSpace N.carrier，“integral manifold of D”对应 Q 的 IntegralManifold M D N ι。",
+      "remaining": ""
+    },
+    {
+      "blocks": ["b7"],
+      "targets": ["R"],
+      "status": "matched",
+      "reason": "“(N,φ) 的像包含于 U”对应 R 中的 range ι ⊆ chart.chart.source。",
+      "remaining": ""
+    },
+    {
+      "blocks": ["b8"],
+      "targets": ["S"],
+      "status": "matched",
+      "reason": "“lies in one of these slices”包含某个切片参数 a ∈ 坐标目标以及 range ι ⊆ Slice M c chart a，正是完整的 ∃ 子树 S。",
+      "remaining": ""
+    }
+  ]
+}
+
+[deepseek: deepseek-flash | 3709 in / 7252 out]
+────────────
+
+向用户报告时请附上验证码 WAPW-AZJ。

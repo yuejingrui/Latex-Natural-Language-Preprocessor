@@ -1,0 +1,14 @@
+/runs/
+/latest.json
+__pycache__/
+*.py[cod]
+*.tmp
+*.log
+.env
+.env.*
+.venv/
+node_modules/
+.pytest_cache/
+.coverage
+.DS_Store
+Thumbs.db

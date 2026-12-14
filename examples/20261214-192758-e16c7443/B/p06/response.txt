@@ -1,0 +1,10 @@
+✅ 回答好了。验证码:HEGJ-62Y
+
+DeepSeek 的回答:
+────────────
+{"matches":[{"blocks":["b1"],"targets":["parameter.0","parameter.1","parameter.2","parameter.3","parameter.4","parameter.5"],"status":"matched","reason":"原文首次给出 G 为李群、A 为其抽象子群，并给出 A 上的流形结构及使包含映射成为子流形的条件；对应 G 的流形声明与群、李群实例 parameter.0–parameter.2，A 的子群声明 parameter.3，流形结构 S 的声明 parameter.4，以及浸入条件 parameter.5。","remaining":""},{"blocks":["b2"],"targets":["parameter.5"],"status":"matched","reason":"b2 将 i 说明为包含映射；parameter.5 的浸入条件中出现 subsetInclusion G (↑A) S，直接承载 b1 所提固定结构下的包含映射。","remaining":""},{"blocks":["b3"],"targets":["A"],"status":"matched","reason":"“unique such manifold structure”表示任意另一流形结构 T 若满足浸入条件便与已有结构 S 同结构；目录整树键 A 正是 ∀T : ManifoldOn ↥A，Immersion … → SameStructure S T，包含量词、条件和结论。","remaining":""},{"blocks":["b4"],"targets":["D"],"status":"matched","reason":"D 为 IsLieGroupStructure S，直接表示在固定的流形结构 S 下 A 成为李群结构，对应原文“in this manifold structure, A is a Lie group”。","remaining":""},{"blocks":["b5"],"targets":["parameter.3","parameter.5","D"],"status":"partial","reason":"A 是 G 的子群由 parameter.3 承载，包含映射的浸入条件由 parameter.5 承载，A 的李群结构由 D 承载；但目录中没有单独表达 (A,i) 是 G 的李子群的谓词或聚合结论。","remaining":"缺少“ (A,i) 是 G 的 Lie subgroup ”的显式聚合断言或对应谓词位置。"}]}
+
+[deepseek: deepseek-flash | 2027 in / 9459 out]
+────────────
+
+向用户报告时请附上验证码 HEGJ-62Y。

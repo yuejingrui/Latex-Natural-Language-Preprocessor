@@ -1,0 +1,10 @@
+✅ 回答好了。验证码:NEPM-BNQ
+
+DeepSeek 的回答:
+────────────
+{"matches":[{"blocks":["b1"],"targets":["parameter.0","parameter.2"],"status":"matched","reason":"R 首次声明对应 parameter.0 的 R : Type；semisimple 性质对应 parameter.2 的 IsSemisimpleRing R。","remaining":""},{"blocks":["b2"],"targets":["^A","B","D","G"],"status":"matched","reason":"^A 引入有限下标 s 及 L_i 的映射；B 表达各 L_i 为简单左理想，D 表达不同下标代表不同构，G 表达任一简单左理想同构于某个 L_i。","remaining":""},{"blocks":["b3"],"targets":["^K"],"status":"partial","reason":"^K 的 let 定义 I : Fin s → Ideal R := fun i => isotypicComponent R R ↥(L i) 对应 R_i 的引入和定义值。","remaining":"isotypicComponent 内部“与 L_i 同构的所有简单左理想之和”的展开未在目录中显示，内部结构未逐项判定。"},{"blocks":["b4"],"targets":["M"],"status":"partial","reason":"M 的 ∀ i, (I i).IsTwoSided 对应 R_i 是双边理想；“由 R 诱导运算的环”依赖 Ideal R 的子类型环结构。","remaining":"R_i 作为环的诱导运算及环实例未在目录中作为单独位置展开。"},{"blocks":["b5"],"targets":["AC"],"status":"matched","reason":"AC 给出 Φ : R ≃+ ((i : Fin s) → ↥(I i))，其 AD 保证逐分量乘法保持、AF 给出 Φ 1 i = e i，合起来表达 R 环同构于直积 ∏ R_i。","remaining":""},{"blocks":["b6"],"targets":["O"],"status":"matched","reason":"O 的 ∀ i : Fin s, SimpleComponent (I i) 对应每个 R_i 是简单环。","remaining":""},{"blocks":["b7"],"targets":["^L","Q","S"],"status":"matched","reason":"^L 首次引入 e : Fin s → R；Q 给出 e i ∈ I i；S 的 e i * x = x 与 x * e i = x（对 x ∈ I i）表达 e_i 是 R_i 的单位元。","remaining":""},{"blocks":["b8"],"targets":["W"],"status":"matched","reason":"W 的 ∑ i, e i = 1 对应 1 = e_1 + ... + e_s。","remaining":""},{"blocks":["b9"],"targets":["X"],"status":"matched","reason":"X 的 ∀ i : Fin s, ↑(I i) = Set.range (fun r => r * e i) 对应 R_i = R e_i。","remaining":""},{"blocks":["b10","b11"],"targets":["Z"],"status":"matched","reason":"Z 的 ∀ i j : Fin s, (i ≠ j → e i * e j = 0) 完整对应该句“e_i e_j = 0 if i ≠ j”，其中 AA 为 i ≠ j、AB 为 e i * e j = 0。","remaining":""}]}
+
+[deepseek: deepseek-flash | 5683 in / 15747 out]
+────────────
+
+向用户报告时请附上验证码 NEPM-BNQ。

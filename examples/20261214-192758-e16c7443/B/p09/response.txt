@@ -1,0 +1,10 @@
+✅ 回答好了。验证码:QJYL-UDA
+
+DeepSeek 的回答:
+────────────
+{"matches":[{"blocks":["b1"],"targets":["A"],"status":"matched","reason":"原文“Any Clifford operations… can be simulated efficiently in the strong sense”是整条命题的总述：A 包含表示模拟器及复杂度常数的存在量词，并通过 B 的全称量词覆盖任意 Clifford 线路，再由 C 及 D、E、F、G 表达强模拟、运行时间界与测量输出概率。","remaining":""}]}
+
+[deepseek: deepseek-flash | 1984 in / 729 out]
+────────────
+
+向用户报告时请附上验证码 QJYL-UDA。

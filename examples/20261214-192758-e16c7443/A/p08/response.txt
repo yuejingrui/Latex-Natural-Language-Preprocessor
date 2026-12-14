@@ -1,0 +1,10 @@
+✅ 回答好了。验证码:ZH4W-HGC
+
+DeepSeek 的回答:
+────────────
+{"matches":[{"blocks":["b1"],"targets":["parameter.0"],"status":"partial","reason":"原文首次明写维数 n，目录 parameter.0 正是 n : ℕ；但 U、开单位球及欧氏空间的定义未在目录出现。","remaining":"缺少 U、开单位球及 ℝ^n 的形式定义位置。"},{"blocks":["b2"],"targets":[],"status":"undetermined","reason":"目录没有 E^k(U) 或微分 k-形式空间的独立声明；BallForm n k 只出现在映射类型和 ballD 等表达中，不能据此确认其就是该空间声明。","remaining":"缺少可独立对应 E^k(U) 定义的位置，也缺少 E^k(U) 与 BallForm n k 关系的明示。"},{"blocks":["b3"],"targets":["^A","^B"],"status":"partial","reason":"^A 的存在绑定及类型 BallForm n (k + 1) →ₗ[ℝ] BallForm n k 承载存在线性变换族 h 及其源、目标类型，^B 的 ∀ k 对应“for each k”的量词；但目录使用 k : ℕ，未体现 k ≥ 1 的起始限制。","remaining":"k ≥ 1 的限制在目录中无对应；E^k(U) 与 BallForm n k 的逐项对应亦未在材料中明示。"},{"blocks":["b4"],"targets":["C"],"status":"matched","reason":"C 的复合、加法与恒等映射等式 h (k + 1) ∘ₗ ballD n (k + 1) + ballD n k ∘ₗ h k = LinearMap.id 直接承载原文的 h_(k+1)∘d + d∘h_k = id。","remaining":""}]}
+
+[deepseek: deepseek-flash | 1772 in / 6305 out]
+────────────
+
+向用户报告时请附上验证码 ZH4W-HGC。

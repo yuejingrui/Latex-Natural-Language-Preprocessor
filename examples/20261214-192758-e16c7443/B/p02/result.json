@@ -1,0 +1,2561 @@
+{
+  "case": {
+    "id": "p02",
+    "round": "B",
+    "title": "相关向量场的 Lie 括号仍然相关",
+    "baseline": "v0.8.5-r3",
+    "nl": {
+      "blocks": [
+        {
+          "id": "b1",
+          "role": "declaration",
+          "text": "Let \\varphi: M\\toN be C^\\infty.",
+          "subject_from": null,
+          "explanations": [],
+          "introduces_variable": true,
+          "declaration_spans": [
+            "\\varphi"
+          ],
+          "sentence": "s1",
+          "span": [
+            0,
+            27
+          ],
+          "source_span": [
+            0,
+            31
+          ],
+          "features": {
+            "symbols": [
+              "C",
+              "M",
+              "N",
+              "φ"
+            ],
+            "index_bases": [],
+            "declared": [
+              "φ"
+            ],
+            "terms": [],
+            "operators": [
+              "^",
+              "→",
+              "∞"
+            ],
+            "formulas": [
+              "Let \\varphi: M\\toN be C^\\infty."
+            ],
+            "cues": []
+          }
+        },
+        {
+          "id": "b2",
+          "role": "declaration",
+          "text": "Let X and X1 be smooth vector fields on M,",
+          "subject_from": null,
+          "explanations": [],
+          "introduces_variable": true,
+          "declaration_spans": [
+            "X",
+            "X1"
+          ],
+          "sentence": "s2",
+          "span": [
+            27,
+            60
+          ],
+          "source_span": [
+            32,
+            74
+          ],
+          "features": {
+            "symbols": [
+              "M",
+              "X",
+              "X1"
+            ],
+            "index_bases": [],
+            "declared": [
+              "X",
+              "X1"
+            ],
+            "terms": [
+              "fields",
+              "smooth",
+              "vector"
+            ],
+            "operators": [],
+            "formulas": [],
+            "cues": []
+          }
+        },
+        {
+          "id": "b3",
+          "role": "declaration",
+          "text": "and let Y and Y1 be smooth vector fields on N.",
+          "subject_from": null,
+          "explanations": [],
+          "introduces_variable": true,
+          "declaration_spans": [
+            "Y",
+            "Y1"
+          ],
+          "sentence": "s2",
+          "span": [
+            60,
+            96
+          ],
+          "source_span": [
+            75,
+            121
+          ],
+          "features": {
+            "symbols": [
+              "N",
+              "Y",
+              "Y1"
+            ],
+            "index_bases": [],
+            "declared": [
+              "Y",
+              "Y1"
+            ],
+            "terms": [
+              "fields",
+              "smooth",
+              "vector"
+            ],
+            "operators": [],
+            "formulas": [],
+            "cues": []
+          }
+        },
+        {
+          "id": "b4",
+          "role": "condition",
+          "text": "If X is \\varphi-related to Y,",
+          "subject_from": null,
+          "explanations": [],
+          "introduces_variable": false,
+          "declaration_spans": [],
+          "sentence": "s3",
+          "span": [
+            96,
+            120
+          ],
+          "source_span": [
+            122,
+            151
+          ],
+          "features": {
+            "symbols": [
+              "X",
+              "Y",
+              "φ"
+            ],
+            "index_bases": [],
+            "declared": [],
+            "terms": [
+              "related"
+            ],
+            "operators": [],
+            "formulas": [],
+            "cues": [
+              "condition"
+            ]
+          }
+        },
+        {
+          "id": "b5",
+          "role": "condition",
+          "text": "and if X1 is \\varphi-related to Y1,",
+          "subject_from": null,
+          "explanations": [],
+          "introduces_variable": false,
+          "declaration_spans": [],
+          "sentence": "s3",
+          "span": [
+            120,
+            149
+          ],
+          "source_span": [
+            152,
+            187
+          ],
+          "features": {
+            "symbols": [
+              "X1",
+              "Y1",
+              "φ"
+            ],
+            "index_bases": [],
+            "declared": [],
+            "terms": [
+              "related"
+            ],
+            "operators": [],
+            "formulas": [],
+            "cues": [
+              "condition"
+            ]
+          }
+        },
+        {
+          "id": "b6",
+          "role": "conclusion",
+          "text": "then [X,X1] is \\varphi-related to [Y,Y1].",
+          "subject_from": null,
+          "explanations": [],
+          "introduces_variable": false,
+          "declaration_spans": [],
+          "sentence": "s3",
+          "span": [
+            149,
+            185
+          ],
+          "source_span": [
+            188,
+            229
+          ],
+          "features": {
+            "symbols": [
+              "X",
+              "X1",
+              "Y",
+              "Y1",
+              "φ"
+            ],
+            "index_bases": [],
+            "declared": [],
+            "terms": [
+              "related"
+            ],
+            "operators": [],
+            "formulas": [],
+            "cues": [
+              "result"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "id": "r1",
+          "kind": "and",
+          "args": [
+            "b4",
+            "b5"
+          ],
+          "within": null
+        },
+        {
+          "id": "r2",
+          "kind": "implies",
+          "args": [
+            "r1",
+            "b6"
+          ],
+          "within": null
+        }
+      ],
+      "warnings": [],
+      "prefixes": {
+        "s1": "",
+        "s2": "",
+        "s3": ""
+      },
+      "source": "Let \\varphi: M\\toN be C^\\infty. Let X and X1 be smooth vector fields on M, and let Y and Y1 be smooth vector fields on N. If X is \\varphi-related to Y, and if X1 is \\varphi-related to Y1, then [X,X1] is \\varphi-related to [Y,Y1].",
+      "issues": []
+    },
+    "views": {
+      "original": {
+        "view": "original",
+        "formula": "A",
+        "roots": [
+          "A"
+        ],
+        "catalog": {
+          "parameter.0": {
+            "kind": "outer",
+            "role": "declaration",
+            "text": "M : SmoothManifold",
+            "expression": "SmoothManifold",
+            "units": [
+              "parameter.0"
+            ],
+            "paths": [
+              "parameter.0"
+            ],
+            "scope": [],
+            "refs": [],
+            "binders": [
+              "parameter.0"
+            ],
+            "within": null,
+            "predicate": "ReferenceDataset15.SmoothManifold",
+            "children": [],
+            "mode": "type_or_context",
+            "features": {
+              "symbols": [
+                "M"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "manifold",
+                "smooth"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": []
+            },
+            "names": [
+              "M"
+            ]
+          },
+          "parameter.1": {
+            "kind": "outer",
+            "role": "declaration",
+            "text": "N : SmoothManifold",
+            "expression": "SmoothManifold",
+            "units": [
+              "parameter.1"
+            ],
+            "paths": [
+              "parameter.1"
+            ],
+            "scope": [],
+            "refs": [],
+            "binders": [
+              "parameter.1"
+            ],
+            "within": null,
+            "predicate": "ReferenceDataset15.SmoothManifold",
+            "children": [],
+            "mode": "type_or_context",
+            "features": {
+              "symbols": [
+                "N"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "manifold",
+                "smooth"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": []
+            },
+            "names": [
+              "N"
+            ]
+          },
+          "parameter.2": {
+            "kind": "outer",
+            "role": "declaration",
+            "text": "φ : M.carrier → N.carrier",
+            "expression": "M.carrier → N.carrier",
+            "units": [
+              "parameter.2"
+            ],
+            "paths": [
+              "parameter.2"
+            ],
+            "scope": [],
+            "refs": [
+              "parameter.0",
+              "parameter.1"
+            ],
+            "binders": [
+              "parameter.2"
+            ],
+            "within": null,
+            "predicate": null,
+            "children": [],
+            "mode": "type_or_context",
+            "features": {
+              "symbols": [
+                "M",
+                "N",
+                "φ"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "carrier"
+              ],
+              "operators": [
+                "→"
+              ],
+              "formulas": [
+                "φ : M.carrier → N.carrier"
+              ],
+              "cues": []
+            },
+            "names": [
+              "M",
+              "N",
+              "φ"
+            ]
+          },
+          "parameter.3": {
+            "kind": "outer",
+            "role": "condition",
+            "text": "hφ : SmoothMap M N φ",
+            "expression": "SmoothMap M N φ",
+            "units": [
+              "parameter.3"
+            ],
+            "paths": [
+              "parameter.3"
+            ],
+            "scope": [],
+            "refs": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2"
+            ],
+            "binders": [
+              "parameter.3"
+            ],
+            "within": null,
+            "predicate": "ReferenceDataset15.SmoothMap",
+            "children": [],
+            "mode": "type_or_context",
+            "features": {
+              "symbols": [
+                "M",
+                "N",
+                "h",
+                "φ"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "map",
+                "smooth"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": []
+            },
+            "names": [
+              "M",
+              "N",
+              "φ",
+              "hφ"
+            ]
+          },
+          "parameter.4": {
+            "kind": "outer",
+            "role": "declaration",
+            "text": "X : Field M",
+            "expression": "Field M",
+            "units": [
+              "parameter.4"
+            ],
+            "paths": [
+              "parameter.4"
+            ],
+            "scope": [],
+            "refs": [
+              "parameter.0"
+            ],
+            "binders": [
+              "parameter.4"
+            ],
+            "within": null,
+            "predicate": "ReferenceDataset15.Field",
+            "children": [],
+            "mode": "type_or_context",
+            "features": {
+              "symbols": [
+                "M",
+                "X"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "field"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": []
+            },
+            "names": [
+              "M",
+              "X"
+            ]
+          },
+          "parameter.5": {
+            "kind": "outer",
+            "role": "declaration",
+            "text": "X₁ : Field M",
+            "expression": "Field M",
+            "units": [
+              "parameter.5"
+            ],
+            "paths": [
+              "parameter.5"
+            ],
+            "scope": [],
+            "refs": [
+              "parameter.0"
+            ],
+            "binders": [
+              "parameter.5"
+            ],
+            "within": null,
+            "predicate": "ReferenceDataset15.Field",
+            "children": [],
+            "mode": "type_or_context",
+            "features": {
+              "symbols": [
+                "M",
+                "X1"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "field"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": []
+            },
+            "names": [
+              "M",
+              "X₁"
+            ]
+          },
+          "parameter.6": {
+            "kind": "outer",
+            "role": "declaration",
+            "text": "Y : Field N",
+            "expression": "Field N",
+            "units": [
+              "parameter.6"
+            ],
+            "paths": [
+              "parameter.6"
+            ],
+            "scope": [],
+            "refs": [
+              "parameter.1"
+            ],
+            "binders": [
+              "parameter.6"
+            ],
+            "within": null,
+            "predicate": "ReferenceDataset15.Field",
+            "children": [],
+            "mode": "type_or_context",
+            "features": {
+              "symbols": [
+                "N",
+                "Y"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "field"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": []
+            },
+            "names": [
+              "N",
+              "Y"
+            ]
+          },
+          "parameter.7": {
+            "kind": "outer",
+            "role": "declaration",
+            "text": "Y₁ : Field N",
+            "expression": "Field N",
+            "units": [
+              "parameter.7"
+            ],
+            "paths": [
+              "parameter.7"
+            ],
+            "scope": [],
+            "refs": [
+              "parameter.1"
+            ],
+            "binders": [
+              "parameter.7"
+            ],
+            "within": null,
+            "predicate": "ReferenceDataset15.Field",
+            "children": [],
+            "mode": "type_or_context",
+            "features": {
+              "symbols": [
+                "N",
+                "Y1"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "field"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": []
+            },
+            "names": [
+              "N",
+              "Y₁"
+            ]
+          },
+          "parameter.8": {
+            "kind": "outer",
+            "role": "condition",
+            "text": "hX : SmoothField M X",
+            "expression": "SmoothField M X",
+            "units": [
+              "parameter.8"
+            ],
+            "paths": [
+              "parameter.8"
+            ],
+            "scope": [],
+            "refs": [
+              "parameter.0",
+              "parameter.4"
+            ],
+            "binders": [
+              "parameter.8"
+            ],
+            "within": null,
+            "predicate": "ReferenceDataset15.SmoothField",
+            "children": [],
+            "mode": "type_or_context",
+            "features": {
+              "symbols": [
+                "M",
+                "X"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "field",
+                "smooth"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": []
+            },
+            "names": [
+              "M",
+              "X",
+              "hX"
+            ]
+          },
+          "parameter.9": {
+            "kind": "outer",
+            "role": "condition",
+            "text": "hX₁ : SmoothField M X₁",
+            "expression": "SmoothField M X₁",
+            "units": [
+              "parameter.9"
+            ],
+            "paths": [
+              "parameter.9"
+            ],
+            "scope": [],
+            "refs": [
+              "parameter.0",
+              "parameter.5"
+            ],
+            "binders": [
+              "parameter.9"
+            ],
+            "within": null,
+            "predicate": "ReferenceDataset15.SmoothField",
+            "children": [],
+            "mode": "type_or_context",
+            "features": {
+              "symbols": [
+                "M",
+                "X1"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "field",
+                "smooth"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": []
+            },
+            "names": [
+              "M",
+              "X₁",
+              "hX₁"
+            ]
+          },
+          "parameter.10": {
+            "kind": "outer",
+            "role": "condition",
+            "text": "hY : SmoothField N Y",
+            "expression": "SmoothField N Y",
+            "units": [
+              "parameter.10"
+            ],
+            "paths": [
+              "parameter.10"
+            ],
+            "scope": [],
+            "refs": [
+              "parameter.1",
+              "parameter.6"
+            ],
+            "binders": [
+              "parameter.10"
+            ],
+            "within": null,
+            "predicate": "ReferenceDataset15.SmoothField",
+            "children": [],
+            "mode": "type_or_context",
+            "features": {
+              "symbols": [
+                "N",
+                "Y"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "field",
+                "smooth"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": []
+            },
+            "names": [
+              "N",
+              "Y",
+              "hY"
+            ]
+          },
+          "parameter.11": {
+            "kind": "outer",
+            "role": "condition",
+            "text": "hY₁ : SmoothField N Y₁",
+            "expression": "SmoothField N Y₁",
+            "units": [
+              "parameter.11"
+            ],
+            "paths": [
+              "parameter.11"
+            ],
+            "scope": [],
+            "refs": [
+              "parameter.1",
+              "parameter.7"
+            ],
+            "binders": [
+              "parameter.11"
+            ],
+            "within": null,
+            "predicate": "ReferenceDataset15.SmoothField",
+            "children": [],
+            "mode": "type_or_context",
+            "features": {
+              "symbols": [
+                "N",
+                "Y1"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "field",
+                "smooth"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": []
+            },
+            "names": [
+              "N",
+              "Y₁",
+              "hY₁"
+            ]
+          },
+          "parameter.12": {
+            "kind": "outer",
+            "role": "condition",
+            "text": "hXY : Related M N φ X Y",
+            "expression": "Related M N φ X Y",
+            "units": [
+              "parameter.12"
+            ],
+            "paths": [
+              "parameter.12"
+            ],
+            "scope": [],
+            "refs": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "parameter.4",
+              "parameter.6"
+            ],
+            "binders": [
+              "parameter.12"
+            ],
+            "within": null,
+            "predicate": "ReferenceDataset15.Related",
+            "children": [],
+            "mode": "type_or_context",
+            "features": {
+              "symbols": [
+                "M",
+                "N",
+                "X",
+                "Y",
+                "φ"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "related",
+                "xy"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": []
+            },
+            "names": [
+              "M",
+              "N",
+              "φ",
+              "X",
+              "Y",
+              "hXY"
+            ]
+          },
+          "parameter.13": {
+            "kind": "outer",
+            "role": "condition",
+            "text": "hXY₁ : Related M N φ X₁ Y₁",
+            "expression": "Related M N φ X₁ Y₁",
+            "units": [
+              "parameter.13"
+            ],
+            "paths": [
+              "parameter.13"
+            ],
+            "scope": [],
+            "refs": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "parameter.5",
+              "parameter.7"
+            ],
+            "binders": [
+              "parameter.13"
+            ],
+            "within": null,
+            "predicate": "ReferenceDataset15.Related",
+            "children": [],
+            "mode": "type_or_context",
+            "features": {
+              "symbols": [
+                "M",
+                "N",
+                "X1",
+                "Y1",
+                "φ"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "related",
+                "xy"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": []
+            },
+            "names": [
+              "M",
+              "N",
+              "φ",
+              "X₁",
+              "Y₁",
+              "hXY₁"
+            ]
+          },
+          "A": {
+            "kind": "atom",
+            "role": "conclusion",
+            "within": null,
+            "refs": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "parameter.4",
+              "parameter.5",
+              "parameter.6",
+              "parameter.7"
+            ],
+            "scope": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "parameter.3",
+              "parameter.4",
+              "parameter.5",
+              "parameter.6",
+              "parameter.7",
+              "parameter.8",
+              "parameter.9",
+              "parameter.10",
+              "parameter.11",
+              "parameter.12",
+              "parameter.13"
+            ],
+            "binders": [],
+            "paths": [
+              "goal"
+            ],
+            "predicate": "ReferenceDataset15.Related",
+            "children": [],
+            "body": null,
+            "value": null,
+            "text": "Related M N φ (VectorField.mlieBracket (model M.dim) X X₁) (VectorField.mlieBracket (model N.dim) Y Y₁)",
+            "units": [
+              "A"
+            ],
+            "mode": "whole_subtree",
+            "features": {
+              "symbols": [
+                "M",
+                "N",
+                "X",
+                "X1",
+                "Y",
+                "Y1",
+                "φ"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "bracket",
+                "dim",
+                "field",
+                "mlie",
+                "model",
+                "related",
+                "vector"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": []
+            },
+            "names": [
+              "M",
+              "N",
+              "φ",
+              "X",
+              "X₁",
+              "Y",
+              "Y₁"
+            ]
+          }
+        },
+        "relations": [],
+        "bindings": {
+          "parameter.0": {
+            "binder_info": "Lean.BinderInfo.default",
+            "id": "parameter.0",
+            "is_proposition": false,
+            "name": "M",
+            "role": "declaration",
+            "type": "SmoothManifold",
+            "display_name": "M"
+          },
+          "parameter.1": {
+            "binder_info": "Lean.BinderInfo.default",
+            "id": "parameter.1",
+            "is_proposition": false,
+            "name": "N",
+            "role": "declaration",
+            "type": "SmoothManifold",
+            "display_name": "N"
+          },
+          "parameter.2": {
+            "binder_info": "Lean.BinderInfo.default",
+            "id": "parameter.2",
+            "is_proposition": false,
+            "name": "φ",
+            "role": "declaration",
+            "type": "M.carrier → N.carrier",
+            "display_name": "φ"
+          },
+          "parameter.3": {
+            "binder_info": "Lean.BinderInfo.default",
+            "id": "parameter.3",
+            "is_proposition": true,
+            "name": "hφ",
+            "role": "condition",
+            "type": "SmoothMap M N φ",
+            "display_name": "hφ"
+          },
+          "parameter.4": {
+            "binder_info": "Lean.BinderInfo.default",
+            "id": "parameter.4",
+            "is_proposition": false,
+            "name": "X",
+            "role": "declaration",
+            "type": "Field M",
+            "display_name": "X"
+          },
+          "parameter.5": {
+            "binder_info": "Lean.BinderInfo.default",
+            "id": "parameter.5",
+            "is_proposition": false,
+            "name": "X₁",
+            "role": "declaration",
+            "type": "Field M",
+            "display_name": "X₁"
+          },
+          "parameter.6": {
+            "binder_info": "Lean.BinderInfo.default",
+            "id": "parameter.6",
+            "is_proposition": false,
+            "name": "Y",
+            "role": "declaration",
+            "type": "Field N",
+            "display_name": "Y"
+          },
+          "parameter.7": {
+            "binder_info": "Lean.BinderInfo.default",
+            "id": "parameter.7",
+            "is_proposition": false,
+            "name": "Y₁",
+            "role": "declaration",
+            "type": "Field N",
+            "display_name": "Y₁"
+          },
+          "parameter.8": {
+            "binder_info": "Lean.BinderInfo.default",
+            "id": "parameter.8",
+            "is_proposition": true,
+            "name": "hX",
+            "role": "condition",
+            "type": "SmoothField M X",
+            "display_name": "hX"
+          },
+          "parameter.9": {
+            "binder_info": "Lean.BinderInfo.default",
+            "id": "parameter.9",
+            "is_proposition": true,
+            "name": "hX₁",
+            "role": "condition",
+            "type": "SmoothField M X₁",
+            "display_name": "hX₁"
+          },
+          "parameter.10": {
+            "binder_info": "Lean.BinderInfo.default",
+            "id": "parameter.10",
+            "is_proposition": true,
+            "name": "hY",
+            "role": "condition",
+            "type": "SmoothField N Y",
+            "display_name": "hY"
+          },
+          "parameter.11": {
+            "binder_info": "Lean.BinderInfo.default",
+            "id": "parameter.11",
+            "is_proposition": true,
+            "name": "hY₁",
+            "role": "condition",
+            "type": "SmoothField N Y₁",
+            "display_name": "hY₁"
+          },
+          "parameter.12": {
+            "binder_info": "Lean.BinderInfo.default",
+            "id": "parameter.12",
+            "is_proposition": true,
+            "name": "hXY",
+            "role": "condition",
+            "type": "Related M N φ X Y",
+            "display_name": "hXY"
+          },
+          "parameter.13": {
+            "binder_info": "Lean.BinderInfo.default",
+            "id": "parameter.13",
+            "is_proposition": true,
+            "name": "hXY₁",
+            "role": "condition",
+            "type": "Related M N φ X₁ Y₁",
+            "display_name": "hXY₁"
+          }
+        }
+      }
+    },
+    "active": "original",
+    "input_hashes": {
+      "../nl-logic-tree-cleanup-archive-2026-12-08/逻辑块规则测试_v0.8.5-r3_2026-12-08/agent_b/p02.json": "516804410428d9f8959f75429f5f2f626a0e1568c48e60a9beada5317f75194f",
+      "../形式化侧方法复核_2026-12-08/formal_pipeline/runs/20261209-135849-5ede89/p02/structure.json": "333d1a4f6f1f50431c904c87f03abb68c949f273ff26574fb8ce5690c24c6956",
+      "../形式化侧方法复核_2026-12-08/formal_pipeline/runs/20261209-135849-5ede89/p02/conclusion/conclusion.json": "3b78f1100eaacc16da8daf3e093d67eeb185d4e7a5668fbfe48719d928e32cbd"
+    }
+  },
+  "candidates": {
+    "b1": {
+      "ranked": [
+        {
+          "key": "parameter.2",
+          "score": 9.3962,
+          "shared": {
+            "symbols": [
+              "M",
+              "N",
+              "φ"
+            ],
+            "operators": [
+              "→"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "parameter.12",
+          "score": 6.0962,
+          "shared": {
+            "symbols": [
+              "M",
+              "N",
+              "φ"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.13",
+          "score": 6.0962,
+          "shared": {
+            "symbols": [
+              "M",
+              "N",
+              "φ"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.3",
+          "score": 6.0962,
+          "shared": {
+            "symbols": [
+              "M",
+              "N",
+              "φ"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "A",
+          "score": 5.4962,
+          "shared": {
+            "symbols": [
+              "M",
+              "N",
+              "φ"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.0",
+          "score": 2.6406,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "parameter.1",
+          "score": 2.6406,
+          "shared": {
+            "symbols": [
+              "N"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "parameter.4",
+          "score": 2.6406,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "parameter.5",
+          "score": 2.6406,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "parameter.6",
+          "score": 2.6406,
+          "shared": {
+            "symbols": [
+              "N"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "parameter.7",
+          "score": 2.6406,
+          "shared": {
+            "symbols": [
+              "N"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "parameter.10",
+          "score": 2.1406,
+          "shared": {
+            "symbols": [
+              "N"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.11",
+          "score": 2.1406,
+          "shared": {
+            "symbols": [
+              "N"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.8",
+          "score": 2.1406,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.9",
+          "score": 2.1406,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": []
+        }
+      ],
+      "combinations": [
+        {
+          "targets": [
+            "A",
+            "parameter.0",
+            "parameter.2",
+            "parameter.12",
+            "parameter.13",
+            "parameter.3"
+          ],
+          "reason": "内容与显式声明或外层限制"
+        }
+      ],
+      "attached": []
+    },
+    "b2": {
+      "ranked": [
+        {
+          "key": "A",
+          "score": 14.8967,
+          "shared": {
+            "terms": [
+              "vector"
+            ],
+            "symbols": [
+              "M",
+              "X",
+              "X1"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.8",
+          "score": 8.8186,
+          "shared": {
+            "terms": [
+              "smooth"
+            ],
+            "symbols": [
+              "M",
+              "X"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.9",
+          "score": 8.8186,
+          "shared": {
+            "terms": [
+              "smooth"
+            ],
+            "symbols": [
+              "M",
+              "X1"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.0",
+          "score": 6.6406,
+          "shared": {
+            "terms": [
+              "smooth"
+            ],
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "parameter.3",
+          "score": 6.1406,
+          "shared": {
+            "terms": [
+              "smooth"
+            ],
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.4",
+          "score": 5.3186,
+          "shared": {
+            "symbols": [
+              "M",
+              "X"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "parameter.5",
+          "score": 5.3186,
+          "shared": {
+            "symbols": [
+              "M",
+              "X1"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "parameter.1",
+          "score": 5.1,
+          "shared": {
+            "terms": [
+              "smooth"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "parameter.12",
+          "score": 4.8186,
+          "shared": {
+            "symbols": [
+              "M",
+              "X"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.13",
+          "score": 4.8186,
+          "shared": {
+            "symbols": [
+              "M",
+              "X1"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.10",
+          "score": 4.6,
+          "shared": {
+            "terms": [
+              "smooth"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.11",
+          "score": 4.6,
+          "shared": {
+            "terms": [
+              "smooth"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.2",
+          "score": 2.6406,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "parameter.6",
+          "score": 1.1,
+          "shared": {},
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "parameter.7",
+          "score": 1.1,
+          "shared": {},
+          "reasons": [
+            "角色相同"
+          ]
+        }
+      ],
+      "combinations": [
+        {
+          "targets": [
+            "A",
+            "parameter.0",
+            "parameter.4",
+            "parameter.3",
+            "parameter.8",
+            "parameter.9"
+          ],
+          "reason": "内容与显式声明或外层限制"
+        }
+      ],
+      "attached": []
+    },
+    "b3": {
+      "ranked": [
+        {
+          "key": "A",
+          "score": 14.8967,
+          "shared": {
+            "terms": [
+              "vector"
+            ],
+            "symbols": [
+              "N",
+              "Y",
+              "Y1"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.10",
+          "score": 8.8186,
+          "shared": {
+            "terms": [
+              "smooth"
+            ],
+            "symbols": [
+              "N",
+              "Y"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.11",
+          "score": 8.8186,
+          "shared": {
+            "terms": [
+              "smooth"
+            ],
+            "symbols": [
+              "N",
+              "Y1"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.1",
+          "score": 6.6406,
+          "shared": {
+            "terms": [
+              "smooth"
+            ],
+            "symbols": [
+              "N"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "parameter.3",
+          "score": 6.1406,
+          "shared": {
+            "terms": [
+              "smooth"
+            ],
+            "symbols": [
+              "N"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.6",
+          "score": 5.3186,
+          "shared": {
+            "symbols": [
+              "N",
+              "Y"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "parameter.7",
+          "score": 5.3186,
+          "shared": {
+            "symbols": [
+              "N",
+              "Y1"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "parameter.0",
+          "score": 5.1,
+          "shared": {
+            "terms": [
+              "smooth"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "parameter.12",
+          "score": 4.8186,
+          "shared": {
+            "symbols": [
+              "N",
+              "Y"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.13",
+          "score": 4.8186,
+          "shared": {
+            "symbols": [
+              "N",
+              "Y1"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.8",
+          "score": 4.6,
+          "shared": {
+            "terms": [
+              "smooth"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.9",
+          "score": 4.6,
+          "shared": {
+            "terms": [
+              "smooth"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.2",
+          "score": 2.6406,
+          "shared": {
+            "symbols": [
+              "N"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "parameter.4",
+          "score": 1.1,
+          "shared": {},
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "parameter.5",
+          "score": 1.1,
+          "shared": {},
+          "reasons": [
+            "角色相同"
+          ]
+        }
+      ],
+      "combinations": [
+        {
+          "targets": [
+            "A",
+            "parameter.1",
+            "parameter.6",
+            "parameter.10",
+            "parameter.11",
+            "parameter.3"
+          ],
+          "reason": "内容与显式声明或外层限制"
+        }
+      ],
+      "attached": []
+    },
+    "b4": {
+      "ranked": [
+        {
+          "key": "parameter.12",
+          "score": 14.2712,
+          "shared": {
+            "terms": [
+              "related"
+            ],
+            "symbols": [
+              "X",
+              "Y",
+              "φ"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "A",
+          "score": 13.7712,
+          "shared": {
+            "terms": [
+              "related"
+            ],
+            "symbols": [
+              "X",
+              "Y",
+              "φ"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.13",
+          "score": 8.915,
+          "shared": {
+            "terms": [
+              "related"
+            ],
+            "symbols": [
+              "φ"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "parameter.10",
+          "score": 3.1781,
+          "shared": {
+            "symbols": [
+              "Y"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "parameter.8",
+          "score": 3.1781,
+          "shared": {
+            "symbols": [
+              "X"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "parameter.3",
+          "score": 2.915,
+          "shared": {
+            "symbols": [
+              "φ"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "parameter.4",
+          "score": 2.6781,
+          "shared": {
+            "symbols": [
+              "X"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.6",
+          "score": 2.6781,
+          "shared": {
+            "symbols": [
+              "Y"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.2",
+          "score": 2.415,
+          "shared": {
+            "symbols": [
+              "φ"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.11",
+          "score": 0.5,
+          "shared": {},
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "parameter.9",
+          "score": 0.5,
+          "shared": {},
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "parameter.0",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "parameter.1",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "parameter.5",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "parameter.7",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        }
+      ],
+      "combinations": [],
+      "attached": []
+    },
+    "b5": {
+      "ranked": [
+        {
+          "key": "parameter.13",
+          "score": 14.2712,
+          "shared": {
+            "terms": [
+              "related"
+            ],
+            "symbols": [
+              "X1",
+              "Y1",
+              "φ"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "A",
+          "score": 13.7712,
+          "shared": {
+            "terms": [
+              "related"
+            ],
+            "symbols": [
+              "X1",
+              "Y1",
+              "φ"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.12",
+          "score": 8.915,
+          "shared": {
+            "terms": [
+              "related"
+            ],
+            "symbols": [
+              "φ"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "parameter.11",
+          "score": 3.1781,
+          "shared": {
+            "symbols": [
+              "Y1"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "parameter.9",
+          "score": 3.1781,
+          "shared": {
+            "symbols": [
+              "X1"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "parameter.3",
+          "score": 2.915,
+          "shared": {
+            "symbols": [
+              "φ"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "parameter.5",
+          "score": 2.6781,
+          "shared": {
+            "symbols": [
+              "X1"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.7",
+          "score": 2.6781,
+          "shared": {
+            "symbols": [
+              "Y1"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.2",
+          "score": 2.415,
+          "shared": {
+            "symbols": [
+              "φ"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.10",
+          "score": 0.5,
+          "shared": {},
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "parameter.8",
+          "score": 0.5,
+          "shared": {},
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "parameter.0",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "parameter.1",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "parameter.4",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "parameter.6",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        }
+      ],
+      "combinations": [],
+      "attached": []
+    },
+    "b6": {
+      "ranked": [
+        {
+          "key": "A",
+          "score": 19.6273,
+          "shared": {
+            "terms": [
+              "related"
+            ],
+            "symbols": [
+              "X",
+              "X1",
+              "Y",
+              "Y1",
+              "φ"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "parameter.12",
+          "score": 13.7712,
+          "shared": {
+            "terms": [
+              "related"
+            ],
+            "symbols": [
+              "X",
+              "Y",
+              "φ"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.13",
+          "score": 13.7712,
+          "shared": {
+            "terms": [
+              "related"
+            ],
+            "symbols": [
+              "X1",
+              "Y1",
+              "φ"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.10",
+          "score": 2.6781,
+          "shared": {
+            "symbols": [
+              "Y"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.11",
+          "score": 2.6781,
+          "shared": {
+            "symbols": [
+              "Y1"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.4",
+          "score": 2.6781,
+          "shared": {
+            "symbols": [
+              "X"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.5",
+          "score": 2.6781,
+          "shared": {
+            "symbols": [
+              "X1"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.6",
+          "score": 2.6781,
+          "shared": {
+            "symbols": [
+              "Y"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.7",
+          "score": 2.6781,
+          "shared": {
+            "symbols": [
+              "Y1"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.8",
+          "score": 2.6781,
+          "shared": {
+            "symbols": [
+              "X"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.9",
+          "score": 2.6781,
+          "shared": {
+            "symbols": [
+              "X1"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.2",
+          "score": 2.415,
+          "shared": {
+            "symbols": [
+              "φ"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.3",
+          "score": 2.415,
+          "shared": {
+            "symbols": [
+              "φ"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.0",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "parameter.1",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        }
+      ],
+      "combinations": [],
+      "attached": []
+    }
+  },
+  "matches": [
+    {
+      "blocks": [
+        "b1"
+      ],
+      "targets": [
+        "parameter.0",
+        "parameter.1",
+        "parameter.2",
+        "parameter.3"
+      ],
+      "status": "matched",
+      "by": "model",
+      "reason": "原文首次明写 M、N 以及映射 φ: M→N，并要求 φ 为 C∞；对应流形声明 parameter.0、parameter.1，函数声明 parameter.2，以及光滑性条件 parameter.3。",
+      "remaining": "",
+      "locations": [
+        {
+          "key": "parameter.0",
+          "mode": "type_or_context",
+          "view": "original",
+          "paths": [
+            "parameter.0"
+          ],
+          "within": null,
+          "scope": [],
+          "binders": [
+            "parameter.0"
+          ],
+          "units": [
+            "parameter.0"
+          ],
+          "shared": false
+        },
+        {
+          "key": "parameter.1",
+          "mode": "type_or_context",
+          "view": "original",
+          "paths": [
+            "parameter.1"
+          ],
+          "within": null,
+          "scope": [],
+          "binders": [
+            "parameter.1"
+          ],
+          "units": [
+            "parameter.1"
+          ],
+          "shared": false
+        },
+        {
+          "key": "parameter.2",
+          "mode": "type_or_context",
+          "view": "original",
+          "paths": [
+            "parameter.2"
+          ],
+          "within": null,
+          "scope": [],
+          "binders": [
+            "parameter.2"
+          ],
+          "units": [
+            "parameter.2"
+          ],
+          "shared": false
+        },
+        {
+          "key": "parameter.3",
+          "mode": "type_or_context",
+          "view": "original",
+          "paths": [
+            "parameter.3"
+          ],
+          "within": null,
+          "scope": [],
+          "binders": [
+            "parameter.3"
+          ],
+          "units": [
+            "parameter.3"
+          ],
+          "shared": false
+        }
+      ]
+    },
+    {
+      "blocks": [
+        "b2"
+      ],
+      "targets": [
+        "parameter.4",
+        "parameter.5",
+        "parameter.8",
+        "parameter.9"
+      ],
+      "status": "matched",
+      "by": "model",
+      "reason": "原文声明 X、X₁，并说明二者是 M 上的光滑向量场；对应两个向量场声明 parameter.4、parameter.5 及光滑性条件 parameter.8、parameter.9。",
+      "remaining": "",
+      "locations": [
+        {
+          "key": "parameter.4",
+          "mode": "type_or_context",
+          "view": "original",
+          "paths": [
+            "parameter.4"
+          ],
+          "within": null,
+          "scope": [],
+          "binders": [
+            "parameter.4"
+          ],
+          "units": [
+            "parameter.4"
+          ],
+          "shared": false
+        },
+        {
+          "key": "parameter.5",
+          "mode": "type_or_context",
+          "view": "original",
+          "paths": [
+            "parameter.5"
+          ],
+          "within": null,
+          "scope": [],
+          "binders": [
+            "parameter.5"
+          ],
+          "units": [
+            "parameter.5"
+          ],
+          "shared": false
+        },
+        {
+          "key": "parameter.8",
+          "mode": "type_or_context",
+          "view": "original",
+          "paths": [
+            "parameter.8"
+          ],
+          "within": null,
+          "scope": [],
+          "binders": [
+            "parameter.8"
+          ],
+          "units": [
+            "parameter.8"
+          ],
+          "shared": false
+        },
+        {
+          "key": "parameter.9",
+          "mode": "type_or_context",
+          "view": "original",
+          "paths": [
+            "parameter.9"
+          ],
+          "within": null,
+          "scope": [],
+          "binders": [
+            "parameter.9"
+          ],
+          "units": [
+            "parameter.9"
+          ],
+          "shared": false
+        }
+      ]
+    },
+    {
+      "blocks": [
+        "b3"
+      ],
+      "targets": [
+        "parameter.6",
+        "parameter.7",
+        "parameter.10",
+        "parameter.11"
+      ],
+      "status": "matched",
+      "by": "model",
+      "reason": "原文声明 Y、Y₁，并说明二者是 N 上的光滑向量场；对应两个向量场声明 parameter.6、parameter.7 及光滑性条件 parameter.10、parameter.11。",
+      "remaining": "",
+      "locations": [
+        {
+          "key": "parameter.6",
+          "mode": "type_or_context",
+          "view": "original",
+          "paths": [
+            "parameter.6"
+          ],
+          "within": null,
+          "scope": [],
+          "binders": [
+            "parameter.6"
+          ],
+          "units": [
+            "parameter.6"
+          ],
+          "shared": false
+        },
+        {
+          "key": "parameter.7",
+          "mode": "type_or_context",
+          "view": "original",
+          "paths": [
+            "parameter.7"
+          ],
+          "within": null,
+          "scope": [],
+          "binders": [
+            "parameter.7"
+          ],
+          "units": [
+            "parameter.7"
+          ],
+          "shared": false
+        },
+        {
+          "key": "parameter.10",
+          "mode": "type_or_context",
+          "view": "original",
+          "paths": [
+            "parameter.10"
+          ],
+          "within": null,
+          "scope": [],
+          "binders": [
+            "parameter.10"
+          ],
+          "units": [
+            "parameter.10"
+          ],
+          "shared": false
+        },
+        {
+          "key": "parameter.11",
+          "mode": "type_or_context",
+          "view": "original",
+          "paths": [
+            "parameter.11"
+          ],
+          "within": null,
+          "scope": [],
+          "binders": [
+            "parameter.11"
+          ],
+          "units": [
+            "parameter.11"
+          ],
+          "shared": false
+        }
+      ]
+    },
+    {
+      "blocks": [
+        "b4"
+      ],
+      "targets": [
+        "parameter.12"
+      ],
+      "status": "matched",
+      "by": "program",
+      "reason": "完整关系词 related 与有序参数 φ, X, Y 一致，前置参数限于类型背景",
+      "remaining": "",
+      "locations": [
+        {
+          "key": "parameter.12",
+          "mode": "type_or_context",
+          "view": "original",
+          "paths": [
+            "parameter.12"
+          ],
+          "within": null,
+          "scope": [],
+          "binders": [
+            "parameter.12"
+          ],
+          "units": [
+            "parameter.12"
+          ],
+          "shared": false
+        }
+      ]
+    },
+    {
+      "blocks": [
+        "b5"
+      ],
+      "targets": [
+        "parameter.13"
+      ],
+      "status": "matched",
+      "by": "program",
+      "reason": "完整关系词 related 与有序参数 φ, X1, Y1 一致，前置参数限于类型背景",
+      "remaining": "",
+      "locations": [
+        {
+          "key": "parameter.13",
+          "mode": "type_or_context",
+          "view": "original",
+          "paths": [
+            "parameter.13"
+          ],
+          "within": null,
+          "scope": [],
+          "binders": [
+            "parameter.13"
+          ],
+          "units": [
+            "parameter.13"
+          ],
+          "shared": false
+        }
+      ]
+    },
+    {
+      "blocks": [
+        "b6"
+      ],
+      "targets": [
+        "A"
+      ],
+      "status": "matched",
+      "by": "model",
+      "reason": "结论的完整形式断言 A：Related M N φ 作用于两个对应括号 [X,X₁] 与 [Y,Y₁]，目录中 A 正是该完整结论表达式。",
+      "remaining": "",
+      "locations": [
+        {
+          "key": "A",
+          "mode": "whole_subtree",
+          "view": "original",
+          "paths": [
+            "goal"
+          ],
+          "within": null,
+          "scope": [
+            "parameter.0",
+            "parameter.1",
+            "parameter.2",
+            "parameter.3",
+            "parameter.4",
+            "parameter.5",
+            "parameter.6",
+            "parameter.7",
+            "parameter.8",
+            "parameter.9",
+            "parameter.10",
+            "parameter.11",
+            "parameter.12",
+            "parameter.13"
+          ],
+          "binders": [],
+          "units": [
+            "A"
+          ],
+          "shared": false
+        }
+      ]
+    }
+  ],
+  "model": {
+    "mode": "replay",
+    "request_sha256": "f27f6518e84395fd21cc4e28bcd11483f3ade439f63728a5ec7ed0a5a52ae7e8",
+    "replayed_from": "runs/20261214-190933-04e6dfaa/B/p02",
+    "nonce": "789L-8SL",
+    "usage": "deepseek-flash | 2167 in / 1054 out",
+    "repairs": 0
+  },
+  "unreferenced": [],
+  "errors": []
+}

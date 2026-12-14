@@ -1,0 +1,10 @@
+✅ 回答好了。验证码:D4M2-MQK
+
+DeepSeek 的回答:
+────────────
+{"matches":[{"blocks":["b1"],"targets":["^A","B"],"status":"matched","reason":"原文“存在唯一……次数 +1”对应 ^A 的 ∃! D 及类型 D : (k : ℕ) → Form M k →ₗ[ℝ] Form M (k + 1)；“anti-derivation”的乘积求导律由 B 所辖的 C 承载，即对任意 p、q、α、β 的楔积求导等式。","remaining":""},{"blocks":["b2"],"targets":["D"],"status":"matched","reason":"原文“d^2 = 0”对应 D 所辖的 E：对任意 k : ℕ、w : Form M k，有 (D (k + 1)) ((D k) w) = 0；D 含所需的 k、w 绑定，是该条件的完整子树。","remaining":""},{"blocks":["b3"],"targets":["F"],"status":"matched","reason":"原文“f∈C∞(M) = E^0(M)，df 是 f 的微分”对应 F 所辖的 G：对 w : Form M 0 及 x、v，((D 0) w) 在 x 处对 v 的取值等于 evalZeroForm M w 的 mfderiv 在 x 处对 v 的取值。","remaining":""}]}
+
+[deepseek: deepseek-flash | 2317 in / 2395 out]
+────────────
+
+向用户报告时请附上验证码 D4M2-MQK。

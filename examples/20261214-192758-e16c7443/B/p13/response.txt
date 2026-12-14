@@ -1,0 +1,10 @@
+✅ 回答好了。验证码:B5GX-S4H
+
+DeepSeek 的回答:
+────────────
+{"matches":[{"blocks":["b1"],"targets":["parameter.0","parameter.1","parameter.2"],"status":"matched","reason":"R 在此首次显式出现；“R be semisimple”对应类型声明 R、环实例 Ring R 以及半单条件 IsSemisimpleRing R。","remaining":""},{"blocks":["b2"],"targets":["^A","B","D","G"],"status":"matched","reason":"^A 引入有限索引 s 和 L_1,…,L_s；B 表示每个 L_i 是简单左理想；D 表示不同 i 的 L_i 互不同构；G 表示任一简单左理想都同构于某个 L_i，从而给出“只有有限个非同构类”。K 的 R_i 定义由 b3 单独处理。","remaining":""},{"blocks":["b3"],"targets":["^K"],"status":"matched","reason":"R_i 被定义为所有与 L_i 同构的简单左理想之和，对应 let 定义值 isotypicComponent R R ↥(L i)；^K 只取其 let 头、绑定和定义值。","remaining":""},{"blocks":["b4"],"targets":["M"],"status":"matched","reason":"“R_i is a two-sided ideal”对应 M 中对每个 i 的 (I i).IsTwoSided；R_i 即 I i。","remaining":""},{"blocks":["b5"],"targets":["P"],"status":"partial","reason":"“also a ring”指 R_i 作为带诱导运算的环；目录中 SimpleComponent (I i) 是唯一可能聚合其环与简单分量性质的位置。","remaining":"SimpleComponent 的定义未展开，无法逐项确认“运算是 R 所诱导的”这一内部环结构。"},{"blocks":["b6"],"targets":["AC"],"status":"matched","reason":"“R is ring isomorphic to the direct product”对应 AC 中存在的映射 Φ : R ≃ ((i : Fin s) → ↥(I i))，并由 AD、AF 分别给出乘法保持和单位保持。","remaining":""},{"blocks":["b7"],"targets":["O"],"status":"matched","reason":"“Each R_i is a simple ring”对应 O 中对每个 i 的 SimpleComponent (I i)。","remaining":""},{"blocks":["b8"],"targets":["^L","Q","S"],"status":"matched","reason":"e_i 首次在此出现，^L 引入 e : Fin s → R；Q 给出 e i ∈ I i；S 对 x ∈ I i 给出 e i * x = x 且 x * e i = x，正是 e_i 在 R_i 上作为单位元的条件。","remaining":""},{"blocks":["b9"],"targets":["W"],"status":"matched","reason":"“1=e_1+...+e_s”对应 W 中的 ∑ i, e i = 1。","remaining":""},{"blocks":["b10"],"targets":["X"],"status":"matched","reason":"“R_i=Re_i”对应 X 中对每个 i 的 ↑(I i) = Set.range (fun r => r * e i)，即 I_i 等于 R e_i。","remaining":""},{"blocks":["b11","b12"],"targets":["Z"],"status":"matched","reason":"b11 给出方程 e_i e_j=0 作为后件，b12 给出条件 i≠j；合看正好对应 Z 的 ∀ i j, i ≠ j → e i * e j = 0。","remaining":""}]}
+
+[deepseek: deepseek-flash | 5760 in / 14958 out]
+────────────
+
+向用户报告时请附上验证码 B5GX-S4H。

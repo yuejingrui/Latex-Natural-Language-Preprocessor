@@ -1,0 +1,10 @@
+✅ 回答好了。验证码:N8RU-2X4
+
+DeepSeek 的回答:
+────────────
+{"matches":[{"blocks":["b1"],"targets":["parameter.0","parameter.1","parameter.2","parameter.3","parameter.4","parameter.5"],"status":"partial","reason":"原文首次写明 Lie 群 G 与抽象子群 A，并把某个流形结构及包含映射 i 的子流形/浸入条件作为前提；这对应 G 的光滑流形类型、Group 与 LieGroup 实例、A : Subgroup G.carrier、S : ManifoldOn ↥A，以及 hS 中的 Immersion 与 subsetInclusion。","remaining":"目录只显示 ManifoldOn ↥A 这一聚合类型，无法逐项看到括号内“第二可数、局部欧氏拓扑和可微结构”的展开；原文“submanifold”与形式中 Immersion 的完整子流形关系也未单独显示。"},{"blocks":["b2"],"targets":["A"],"status":"matched","reason":"“唯一这样的流形结构”对应整棵 A 树：对任意 T : ManifoldOn ↥A，若满足 B 中的 Immersion 前提，则 C 给出 SameStructure S T，故须保留量词头以及前提和结论。","remaining":""},{"blocks":["b3"],"targets":["D"],"status":"matched","reason":"“在这个流形结构下 A 是 Lie 群”直接对应 D 的 IsLieGroupStructure S，其中 S 即前文确定的流形结构。","remaining":""},{"blocks":["b4"],"targets":["D","parameter.5"],"status":"partial","reason":"“Lie subgroup of G”可分别联系到 D 的 Lie 群结构以及 parameter.5 中含 subsetInclusion 并浸入 G 的条件。","remaining":"目录没有独立的 Lie 子群谓词，也没有把 A、S 与 G 组合成 Lie subgroup 结论的形式分支，因而该复合结论的整体位置无法判定。"}]}
+
+[deepseek: deepseek-flash | 1963 in / 12759 out]
+────────────
+
+向用户报告时请附上验证码 N8RU-2X4。

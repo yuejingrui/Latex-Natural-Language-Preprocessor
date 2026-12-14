@@ -1,0 +1,1191 @@
+{
+  "case": {
+    "id": "p11",
+    "round": "A",
+    "title": "一般环上平坦性的 Tor 刻画",
+    "baseline": "v0.8.5-r3",
+    "nl": {
+      "blocks": [
+        {
+          "id": "b1",
+          "role": "conclusion",
+          "text": "The following three conditions are equivalent concerning a module M. (i) M is flat.",
+          "subject_from": null,
+          "explanations": [],
+          "introduces_variable": true,
+          "declaration_spans": [
+            "M"
+          ],
+          "sentence": "s1",
+          "span": [
+            0,
+            70
+          ],
+          "source_span": [
+            0,
+            83
+          ],
+          "features": {
+            "symbols": [
+              "M",
+              "i"
+            ],
+            "index_bases": [],
+            "declared": [
+              "M"
+            ],
+            "terms": [
+              "conditions",
+              "flat",
+              "module",
+              "three"
+            ],
+            "operators": [],
+            "formulas": [],
+            "cues": []
+          }
+        },
+        {
+          "id": "b2",
+          "role": "conclusion",
+          "text": "(ii) Tor_1(M,N) = 0 for all N.",
+          "subject_from": null,
+          "explanations": [],
+          "introduces_variable": true,
+          "declaration_spans": [
+            "N"
+          ],
+          "sentence": "s1",
+          "span": [
+            70,
+            94
+          ],
+          "source_span": [
+            84,
+            114
+          ],
+          "features": {
+            "symbols": [
+              "M",
+              "N"
+            ],
+            "index_bases": [],
+            "declared": [
+              "N"
+            ],
+            "terms": [
+              "tor"
+            ],
+            "operators": [
+              "="
+            ],
+            "formulas": [
+              "(ii) Tor_1(M,N) = 0 for all N."
+            ],
+            "cues": [
+              "forall"
+            ]
+          }
+        },
+        {
+          "id": "b3",
+          "role": "conclusion",
+          "text": "(iii) Tor_i(M,N) = 0 for all i\\geq1 and all N, in other words, M has Tor-dimension 0.",
+          "subject_from": null,
+          "explanations": [
+            "in other words, M has Tor-dimension 0"
+          ],
+          "introduces_variable": true,
+          "declaration_spans": [
+            "i"
+          ],
+          "sentence": "s1",
+          "span": [
+            94,
+            163
+          ],
+          "source_span": [
+            115,
+            200
+          ],
+          "features": {
+            "symbols": [
+              "M",
+              "N",
+              "i"
+            ],
+            "index_bases": [],
+            "declared": [
+              "i"
+            ],
+            "terms": [
+              "dimension",
+              "other",
+              "tor",
+              "words"
+            ],
+            "operators": [
+              "=",
+              "≥"
+            ],
+            "formulas": [
+              "(iii) Tor_i(M,N) = 0 for all i\\geq1"
+            ],
+            "cues": [
+              "forall"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "id": "r1",
+          "kind": "iff",
+          "args": [
+            "b1",
+            "b2"
+          ],
+          "within": null
+        },
+        {
+          "id": "r2",
+          "kind": "iff",
+          "args": [
+            "b2",
+            "b3"
+          ],
+          "within": null
+        },
+        {
+          "id": "r3",
+          "kind": "and",
+          "args": [
+            "r1",
+            "r2"
+          ],
+          "within": null
+        }
+      ],
+      "warnings": [],
+      "prefixes": {
+        "s1": ""
+      },
+      "source": "The following three conditions are equivalent concerning a module M. (i) M is flat. (ii) Tor_1(M,N) = 0 for all N. (iii) Tor_i(M,N) = 0 for all i\\geq1 and all N, in other words, M has Tor-dimension 0.",
+      "issues": []
+    },
+    "views": {
+      "original": {
+        "view": "original",
+        "formula": "and(iff(A, B), iff(B, C))",
+        "roots": [
+          "A",
+          "B",
+          "B",
+          "C"
+        ],
+        "catalog": {
+          "parameter.0": {
+            "kind": "outer",
+            "role": "declaration",
+            "text": "R : Type u",
+            "expression": "Type u",
+            "units": [
+              "parameter.0"
+            ],
+            "paths": [
+              "parameter.0"
+            ],
+            "scope": [],
+            "refs": [],
+            "binders": [
+              "parameter.0"
+            ],
+            "within": null,
+            "predicate": null,
+            "children": [],
+            "mode": "type_or_context",
+            "features": {
+              "symbols": [
+                "R",
+                "u"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "type"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": []
+            },
+            "names": [
+              "R"
+            ]
+          },
+          "parameter.1": {
+            "kind": "outer",
+            "role": "declaration",
+            "text": "M : Type u",
+            "expression": "Type u",
+            "units": [
+              "parameter.1"
+            ],
+            "paths": [
+              "parameter.1"
+            ],
+            "scope": [],
+            "refs": [],
+            "binders": [
+              "parameter.1"
+            ],
+            "within": null,
+            "predicate": null,
+            "children": [],
+            "mode": "type_or_context",
+            "features": {
+              "symbols": [
+                "M",
+                "u"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "type"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": []
+            },
+            "names": [
+              "M"
+            ]
+          },
+          "parameter.2": {
+            "kind": "outer",
+            "role": "declaration",
+            "text": "实例 2 : Ring R",
+            "expression": "Ring R",
+            "units": [
+              "parameter.2"
+            ],
+            "paths": [
+              "parameter.2"
+            ],
+            "scope": [],
+            "refs": [
+              "parameter.0"
+            ],
+            "binders": [
+              "parameter.2"
+            ],
+            "within": null,
+            "predicate": "Ring",
+            "children": [],
+            "mode": "type_or_context",
+            "features": {
+              "symbols": [
+                "R"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "ring",
+                "实例"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": []
+            },
+            "names": [
+              "R",
+              "实例 2"
+            ]
+          },
+          "parameter.3": {
+            "kind": "outer",
+            "role": "declaration",
+            "text": "实例 3 : AddCommGroup M",
+            "expression": "AddCommGroup M",
+            "units": [
+              "parameter.3"
+            ],
+            "paths": [
+              "parameter.3"
+            ],
+            "scope": [],
+            "refs": [
+              "parameter.1"
+            ],
+            "binders": [
+              "parameter.3"
+            ],
+            "within": null,
+            "predicate": "AddCommGroup",
+            "children": [],
+            "mode": "type_or_context",
+            "features": {
+              "symbols": [
+                "M"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "add",
+                "comm",
+                "group",
+                "实例"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": []
+            },
+            "names": [
+              "M",
+              "实例 3"
+            ]
+          },
+          "parameter.4": {
+            "kind": "outer",
+            "role": "declaration",
+            "text": "实例 4 : Module R M",
+            "expression": "Module R M",
+            "units": [
+              "parameter.4"
+            ],
+            "paths": [
+              "parameter.4"
+            ],
+            "scope": [],
+            "refs": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "parameter.3"
+            ],
+            "binders": [
+              "parameter.4"
+            ],
+            "within": null,
+            "predicate": "Module",
+            "children": [],
+            "mode": "type_or_context",
+            "features": {
+              "symbols": [
+                "M",
+                "R"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "module",
+                "实例"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": []
+            },
+            "names": [
+              "R",
+              "M",
+              "实例 2",
+              "实例 3",
+              "实例 4"
+            ]
+          },
+          "A": {
+            "kind": "atom",
+            "role": "conclusion",
+            "within": null,
+            "refs": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "parameter.3",
+              "parameter.4"
+            ],
+            "scope": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "parameter.3",
+              "parameter.4"
+            ],
+            "binders": [],
+            "paths": [
+              "goal.0.0"
+            ],
+            "predicate": "ReferenceDataset15.GeneralRing.Flat",
+            "children": [],
+            "body": null,
+            "value": null,
+            "text": "GeneralRing.Flat R M",
+            "units": [
+              "A"
+            ],
+            "mode": "whole_subtree",
+            "features": {
+              "symbols": [
+                "M",
+                "R"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "flat",
+                "general",
+                "ring"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": []
+            },
+            "names": [
+              "R",
+              "M",
+              "实例 2",
+              "实例 3",
+              "实例 4"
+            ]
+          },
+          "B": {
+            "kind": "atom",
+            "role": "conclusion",
+            "within": null,
+            "refs": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "parameter.3",
+              "parameter.4"
+            ],
+            "scope": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "parameter.3",
+              "parameter.4"
+            ],
+            "binders": [],
+            "paths": [
+              "goal.0.1",
+              "goal.1.0"
+            ],
+            "predicate": "ReferenceDataset15.GeneralRing.TorOneVanishes",
+            "children": [],
+            "body": null,
+            "value": null,
+            "text": "GeneralRing.TorOneVanishes R M",
+            "units": [
+              "B"
+            ],
+            "mode": "whole_subtree",
+            "features": {
+              "symbols": [
+                "M",
+                "R"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "general",
+                "ring",
+                "tor",
+                "vanishes"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": []
+            },
+            "names": [
+              "R",
+              "M",
+              "实例 2",
+              "实例 3",
+              "实例 4"
+            ]
+          },
+          "C": {
+            "kind": "atom",
+            "role": "conclusion",
+            "within": null,
+            "refs": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "parameter.3",
+              "parameter.4"
+            ],
+            "scope": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "parameter.3",
+              "parameter.4"
+            ],
+            "binders": [],
+            "paths": [
+              "goal.1.1"
+            ],
+            "predicate": "ReferenceDataset15.GeneralRing.AllPositiveTorVanish",
+            "children": [],
+            "body": null,
+            "value": null,
+            "text": "GeneralRing.AllPositiveTorVanish R M",
+            "units": [
+              "C"
+            ],
+            "mode": "whole_subtree",
+            "features": {
+              "symbols": [
+                "M",
+                "R"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "general",
+                "positive",
+                "ring",
+                "tor",
+                "vanish"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": []
+            },
+            "names": [
+              "R",
+              "M",
+              "实例 2",
+              "实例 3",
+              "实例 4"
+            ]
+          }
+        },
+        "relations": [
+          {
+            "id": "r1",
+            "kind": "iff",
+            "args": [
+              "A",
+              "B"
+            ],
+            "within": null,
+            "source_node_ids": [
+              "goal.0"
+            ]
+          },
+          {
+            "id": "r2",
+            "kind": "iff",
+            "args": [
+              "B",
+              "C"
+            ],
+            "within": null,
+            "source_node_ids": [
+              "goal.1"
+            ]
+          },
+          {
+            "id": "r3",
+            "kind": "and",
+            "args": [
+              "r1",
+              "r2"
+            ],
+            "within": null,
+            "source_node_ids": [
+              "goal"
+            ],
+            "transformation": "associative_flatten"
+          }
+        ],
+        "bindings": {
+          "parameter.0": {
+            "binder_info": "Lean.BinderInfo.default",
+            "id": "parameter.0",
+            "is_proposition": false,
+            "name": "R",
+            "role": "declaration",
+            "type": "Type u",
+            "display_name": "R"
+          },
+          "parameter.1": {
+            "binder_info": "Lean.BinderInfo.default",
+            "id": "parameter.1",
+            "is_proposition": false,
+            "name": "M",
+            "role": "declaration",
+            "type": "Type u",
+            "display_name": "M"
+          },
+          "parameter.2": {
+            "binder_info": "Lean.BinderInfo.instImplicit",
+            "id": "parameter.2",
+            "is_proposition": false,
+            "name": "实例 2",
+            "role": "declaration",
+            "type": "Ring R",
+            "display_name": "实例 2"
+          },
+          "parameter.3": {
+            "binder_info": "Lean.BinderInfo.instImplicit",
+            "id": "parameter.3",
+            "is_proposition": false,
+            "name": "实例 3",
+            "role": "declaration",
+            "type": "AddCommGroup M",
+            "display_name": "实例 3"
+          },
+          "parameter.4": {
+            "binder_info": "Lean.BinderInfo.instImplicit",
+            "id": "parameter.4",
+            "is_proposition": false,
+            "name": "实例 4",
+            "role": "declaration",
+            "type": "Module R M",
+            "display_name": "实例 4"
+          }
+        }
+      }
+    },
+    "active": "original",
+    "input_hashes": {
+      "../nl-logic-tree-cleanup-archive-2026-12-08/逻辑块规则测试_v0.8.5-r3_2026-12-08/agent_a/p11.json": "7fe3eeaf1ff42b0fc593b59221c1f0f752f45ffe967822be6d3baf0bc8d106b5",
+      "../形式化侧方法复核_2026-12-08/formal_pipeline/runs/20261209-135849-5ede89/p11/structure.json": "aaa5ca8bf3f3a4d96d37c824875fe08c9c206dd7c992a1e1ec0c631e557ab438",
+      "../形式化侧方法复核_2026-12-08/formal_pipeline/runs/20261209-135849-5ede89/p11/conclusion/conclusion.json": "6580c75f9db39d6f355a269d4222bda242c21214fb0a91ad87ce5cb7b3ad7e6a"
+    }
+  },
+  "candidates": {
+    "b1": {
+      "ranked": [
+        {
+          "key": "A",
+          "score": 8.2024,
+          "shared": {
+            "terms": [
+              "flat"
+            ],
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "parameter.4",
+          "score": 7.7024,
+          "shared": {
+            "terms": [
+              "module"
+            ],
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "B",
+          "score": 1.8626,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "C",
+          "score": 1.8626,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "parameter.1",
+          "score": 1.3626,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.3",
+          "score": 1.3626,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.0",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "parameter.2",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        }
+      ],
+      "combinations": [
+        {
+          "targets": [
+            "A",
+            "parameter.1",
+            "parameter.3",
+            "parameter.4"
+          ],
+          "reason": "内容与显式声明或外层限制"
+        },
+        {
+          "targets": [
+            "B",
+            "parameter.1",
+            "parameter.3",
+            "parameter.4"
+          ],
+          "reason": "内容与显式声明或外层限制"
+        },
+        {
+          "targets": [
+            "C",
+            "parameter.1",
+            "parameter.3",
+            "parameter.4"
+          ],
+          "reason": "内容与显式声明或外层限制"
+        }
+      ],
+      "attached": []
+    },
+    "b2": {
+      "ranked": [
+        {
+          "key": "B",
+          "score": 7.0325,
+          "shared": {
+            "terms": [
+              "tor"
+            ],
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "C",
+          "score": 7.0325,
+          "shared": {
+            "terms": [
+              "tor"
+            ],
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "A",
+          "score": 1.8626,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "parameter.1",
+          "score": 1.3626,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.3",
+          "score": 1.3626,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.4",
+          "score": 1.3626,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.0",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "parameter.2",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        }
+      ],
+      "combinations": [
+        {
+          "targets": [
+            "B",
+            "parameter.1",
+            "parameter.3",
+            "parameter.4"
+          ],
+          "reason": "内容与显式声明或外层限制"
+        },
+        {
+          "targets": [
+            "C",
+            "parameter.1",
+            "parameter.3",
+            "parameter.4"
+          ],
+          "reason": "内容与显式声明或外层限制"
+        },
+        {
+          "targets": [
+            "A",
+            "parameter.1",
+            "parameter.3",
+            "parameter.4"
+          ],
+          "reason": "内容与显式声明或外层限制"
+        }
+      ],
+      "attached": []
+    },
+    "b3": {
+      "ranked": [
+        {
+          "key": "B",
+          "score": 7.0325,
+          "shared": {
+            "terms": [
+              "tor"
+            ],
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "C",
+          "score": 7.0325,
+          "shared": {
+            "terms": [
+              "tor"
+            ],
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "A",
+          "score": 1.8626,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "parameter.1",
+          "score": 1.3626,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.3",
+          "score": 1.3626,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.4",
+          "score": 1.3626,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.0",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "parameter.2",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        }
+      ],
+      "combinations": [
+        {
+          "targets": [
+            "B",
+            "parameter.1",
+            "parameter.3",
+            "parameter.4"
+          ],
+          "reason": "内容与显式声明或外层限制"
+        },
+        {
+          "targets": [
+            "C",
+            "parameter.1",
+            "parameter.3",
+            "parameter.4"
+          ],
+          "reason": "内容与显式声明或外层限制"
+        },
+        {
+          "targets": [
+            "A",
+            "parameter.1",
+            "parameter.3",
+            "parameter.4"
+          ],
+          "reason": "内容与显式声明或外层限制"
+        }
+      ],
+      "attached": []
+    }
+  },
+  "matches": [
+    {
+      "blocks": [
+        "b1"
+      ],
+      "targets": [
+        "A",
+        "parameter.1",
+        "parameter.3",
+        "parameter.4"
+      ],
+      "status": "matched",
+      "by": "model",
+      "reason": "原文“a module M”首次引入对象 M，对应 parameter.1；其作为模的类型结构对应 parameter.3 的 AddCommGroup M 与 parameter.4 的 Module R M；条件“(i) M is flat”对应 A 的 Flat R M。",
+      "remaining": "",
+      "locations": [
+        {
+          "key": "A",
+          "mode": "whole_subtree",
+          "view": "original",
+          "paths": [
+            "goal.0.0"
+          ],
+          "within": null,
+          "scope": [
+            "parameter.0",
+            "parameter.1",
+            "parameter.2",
+            "parameter.3",
+            "parameter.4"
+          ],
+          "binders": [],
+          "units": [
+            "A"
+          ],
+          "shared": false
+        },
+        {
+          "key": "parameter.1",
+          "mode": "type_or_context",
+          "view": "original",
+          "paths": [
+            "parameter.1"
+          ],
+          "within": null,
+          "scope": [],
+          "binders": [
+            "parameter.1"
+          ],
+          "units": [
+            "parameter.1"
+          ],
+          "shared": false
+        },
+        {
+          "key": "parameter.3",
+          "mode": "type_or_context",
+          "view": "original",
+          "paths": [
+            "parameter.3"
+          ],
+          "within": null,
+          "scope": [],
+          "binders": [
+            "parameter.3"
+          ],
+          "units": [
+            "parameter.3"
+          ],
+          "shared": false
+        },
+        {
+          "key": "parameter.4",
+          "mode": "type_or_context",
+          "view": "original",
+          "paths": [
+            "parameter.4"
+          ],
+          "within": null,
+          "scope": [],
+          "binders": [
+            "parameter.4"
+          ],
+          "units": [
+            "parameter.4"
+          ],
+          "shared": false
+        }
+      ]
+    },
+    {
+      "blocks": [
+        "b2"
+      ],
+      "targets": [
+        "B"
+      ],
+      "status": "matched",
+      "by": "model",
+      "reason": "原文“(ii) Tor_1(M,N) = 0 for all N”与 B 的 TorOneVanishes R M 整体对应，其中对 N 的全称条件由 B 子树承载；M 在此仅为再次引用。",
+      "remaining": "",
+      "locations": [
+        {
+          "key": "B",
+          "mode": "whole_subtree",
+          "view": "original",
+          "paths": [
+            "goal.0.1",
+            "goal.1.0"
+          ],
+          "within": null,
+          "scope": [
+            "parameter.0",
+            "parameter.1",
+            "parameter.2",
+            "parameter.3",
+            "parameter.4"
+          ],
+          "binders": [],
+          "units": [
+            "B"
+          ],
+          "shared": false
+        }
+      ]
+    },
+    {
+      "blocks": [
+        "b3"
+      ],
+      "targets": [
+        "C"
+      ],
+      "status": "matched",
+      "by": "model",
+      "reason": "原文“(iii) Tor_i(M,N) = 0 for all i≥1 and all N”及“Tor-dimension 0”均对应 C 的 AllPositiveTorVanish R M，其整树承载正次数 Tor 与全称条件。",
+      "remaining": "",
+      "locations": [
+        {
+          "key": "C",
+          "mode": "whole_subtree",
+          "view": "original",
+          "paths": [
+            "goal.1.1"
+          ],
+          "within": null,
+          "scope": [
+            "parameter.0",
+            "parameter.1",
+            "parameter.2",
+            "parameter.3",
+            "parameter.4"
+          ],
+          "binders": [],
+          "units": [
+            "C"
+          ],
+          "shared": false
+        }
+      ]
+    }
+  ],
+  "model": {
+    "mode": "replay",
+    "request_sha256": "64d6f9a0f508ce341a265d2a3d7d6954d80c6344a019bb833005d632de75abdb",
+    "replayed_from": "runs/20261214-190933-04e6dfaa/A/p11",
+    "nonce": "G2HA-2JW",
+    "usage": "deepseek-flash | 1790 in / 1488 out",
+    "repairs": 0
+  },
+  "unreferenced": [
+    "parameter.0",
+    "parameter.2"
+  ],
+  "errors": []
+}

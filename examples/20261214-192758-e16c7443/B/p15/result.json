@@ -1,0 +1,2739 @@
+{
+  "case": {
+    "id": "p15",
+    "round": "B",
+    "title": "Hilbert 空间紧算子的序列刻画",
+    "baseline": "v0.8.5-r3",
+    "nl": {
+      "blocks": [
+        {
+          "id": "b1",
+          "role": "declaration",
+          "text": "Let H be a Hilbert space",
+          "subject_from": null,
+          "explanations": [],
+          "introduces_variable": true,
+          "declaration_spans": [
+            "H"
+          ],
+          "sentence": "s1",
+          "span": [
+            0,
+            19
+          ],
+          "source_span": [
+            0,
+            24
+          ],
+          "features": {
+            "symbols": [
+              "H"
+            ],
+            "index_bases": [],
+            "declared": [
+              "H"
+            ],
+            "terms": [
+              "hilbert",
+              "space"
+            ],
+            "operators": [],
+            "formulas": [],
+            "cues": []
+          }
+        },
+        {
+          "id": "b2",
+          "role": "declaration",
+          "text": "and T\\in B(H).",
+          "subject_from": null,
+          "explanations": [],
+          "introduces_variable": true,
+          "declaration_spans": [
+            "T"
+          ],
+          "sentence": "s1",
+          "span": [
+            19,
+            31
+          ],
+          "source_span": [
+            25,
+            39
+          ],
+          "features": {
+            "symbols": [
+              "B",
+              "H",
+              "T"
+            ],
+            "index_bases": [],
+            "declared": [
+              "T"
+            ],
+            "terms": [],
+            "operators": [
+              "∈"
+            ],
+            "formulas": [
+              "and T\\in B(H)."
+            ],
+            "cues": []
+          }
+        },
+        {
+          "id": "b3",
+          "role": "conclusion",
+          "text": "T is compact",
+          "subject_from": null,
+          "explanations": [],
+          "introduces_variable": false,
+          "declaration_spans": [],
+          "sentence": "s2",
+          "span": [
+            35,
+            45
+          ],
+          "source_span": [
+            45,
+            57
+          ],
+          "features": {
+            "symbols": [
+              "T"
+            ],
+            "index_bases": [],
+            "declared": [],
+            "terms": [
+              "compact"
+            ],
+            "operators": [],
+            "formulas": [],
+            "cues": []
+          }
+        },
+        {
+          "id": "b4",
+          "role": "conclusion",
+          "text": "if and only if for every weakly convergent sequence x_n\\to x, one has the strong convergence Tx_n\\to Tx.",
+          "subject_from": null,
+          "explanations": [],
+          "introduces_variable": true,
+          "declaration_spans": [
+            "x_n",
+            "x"
+          ],
+          "sentence": "s2",
+          "span": [
+            45,
+            132
+          ],
+          "source_span": [
+            58,
+            162
+          ],
+          "features": {
+            "symbols": [
+              "T",
+              "x",
+              "x_n"
+            ],
+            "index_bases": [
+              "x"
+            ],
+            "declared": [
+              "x",
+              "x_n"
+            ],
+            "terms": [
+              "convergence",
+              "convergent",
+              "sequence",
+              "strong",
+              "tx",
+              "weakly"
+            ],
+            "operators": [
+              "→"
+            ],
+            "formulas": [
+              "for every weakly convergent sequence x_n\\to x",
+              "one has the strong convergence Tx_n\\to Tx."
+            ],
+            "cues": [
+              "forall"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "id": "r1",
+          "kind": "iff",
+          "args": [
+            "b3",
+            "b4"
+          ],
+          "within": null
+        }
+      ],
+      "warnings": [],
+      "prefixes": {
+        "s1": "",
+        "s2": "Then"
+      },
+      "source": "Let H be a Hilbert space and T\\in B(H). Then T is compact if and only if for every weakly convergent sequence x_n\\to x, one has the strong convergence Tx_n\\to Tx.",
+      "issues": []
+    },
+    "views": {
+      "original": {
+        "view": "original",
+        "formula": "iff(A, B)",
+        "roots": [
+          "A",
+          "B"
+        ],
+        "catalog": {
+          "parameter.0": {
+            "kind": "outer",
+            "role": "declaration",
+            "text": "𝕜 : Type u_1",
+            "expression": "Type u_1",
+            "units": [
+              "parameter.0"
+            ],
+            "paths": [
+              "parameter.0"
+            ],
+            "scope": [],
+            "refs": [],
+            "binders": [
+              "parameter.0"
+            ],
+            "within": null,
+            "predicate": null,
+            "children": [],
+            "mode": "type_or_context",
+            "features": {
+              "symbols": [
+                "u1",
+                "𝕜"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "type"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": []
+            },
+            "names": [
+              "𝕜"
+            ]
+          },
+          "parameter.1": {
+            "kind": "outer",
+            "role": "declaration",
+            "text": "H : Type u_2",
+            "expression": "Type u_2",
+            "units": [
+              "parameter.1"
+            ],
+            "paths": [
+              "parameter.1"
+            ],
+            "scope": [],
+            "refs": [],
+            "binders": [
+              "parameter.1"
+            ],
+            "within": null,
+            "predicate": null,
+            "children": [],
+            "mode": "type_or_context",
+            "features": {
+              "symbols": [
+                "H",
+                "u2"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "type"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": []
+            },
+            "names": [
+              "H"
+            ]
+          },
+          "parameter.2": {
+            "kind": "outer",
+            "role": "declaration",
+            "text": "实例 2 : RCLike 𝕜",
+            "expression": "RCLike 𝕜",
+            "units": [
+              "parameter.2"
+            ],
+            "paths": [
+              "parameter.2"
+            ],
+            "scope": [],
+            "refs": [
+              "parameter.0"
+            ],
+            "binders": [
+              "parameter.2"
+            ],
+            "within": null,
+            "predicate": "RCLike",
+            "children": [],
+            "mode": "type_or_context",
+            "features": {
+              "symbols": [
+                "𝕜"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "like",
+                "rc",
+                "实例"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": []
+            },
+            "names": [
+              "𝕜",
+              "实例 2"
+            ]
+          },
+          "parameter.3": {
+            "kind": "outer",
+            "role": "declaration",
+            "text": "实例 3 : NormedAddCommGroup H",
+            "expression": "NormedAddCommGroup H",
+            "units": [
+              "parameter.3"
+            ],
+            "paths": [
+              "parameter.3"
+            ],
+            "scope": [],
+            "refs": [
+              "parameter.1"
+            ],
+            "binders": [
+              "parameter.3"
+            ],
+            "within": null,
+            "predicate": "NormedAddCommGroup",
+            "children": [],
+            "mode": "type_or_context",
+            "features": {
+              "symbols": [
+                "H"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "add",
+                "comm",
+                "group",
+                "normed",
+                "实例"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": []
+            },
+            "names": [
+              "H",
+              "实例 3"
+            ]
+          },
+          "parameter.4": {
+            "kind": "outer",
+            "role": "declaration",
+            "text": "实例 4 : InnerProductSpace 𝕜 H",
+            "expression": "InnerProductSpace 𝕜 H",
+            "units": [
+              "parameter.4"
+            ],
+            "paths": [
+              "parameter.4"
+            ],
+            "scope": [],
+            "refs": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "parameter.3"
+            ],
+            "binders": [
+              "parameter.4"
+            ],
+            "within": null,
+            "predicate": "InnerProductSpace",
+            "children": [],
+            "mode": "type_or_context",
+            "features": {
+              "symbols": [
+                "H",
+                "𝕜"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "inner",
+                "product",
+                "space",
+                "实例"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": []
+            },
+            "names": [
+              "𝕜",
+              "H",
+              "实例 2",
+              "实例 3",
+              "实例 4"
+            ]
+          },
+          "parameter.5": {
+            "kind": "outer",
+            "role": "condition",
+            "text": "实例 5 : CompleteSpace H",
+            "expression": "CompleteSpace H",
+            "units": [
+              "parameter.5"
+            ],
+            "paths": [
+              "parameter.5"
+            ],
+            "scope": [],
+            "refs": [
+              "parameter.1",
+              "parameter.3"
+            ],
+            "binders": [
+              "parameter.5"
+            ],
+            "within": null,
+            "predicate": "CompleteSpace",
+            "children": [],
+            "mode": "type_or_context",
+            "features": {
+              "symbols": [
+                "H"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "complete",
+                "space",
+                "实例"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": []
+            },
+            "names": [
+              "H",
+              "实例 3",
+              "实例 5"
+            ]
+          },
+          "parameter.6": {
+            "kind": "outer",
+            "role": "declaration",
+            "text": "T : H →L[𝕜] H",
+            "expression": "H →L[𝕜] H",
+            "units": [
+              "parameter.6"
+            ],
+            "paths": [
+              "parameter.6"
+            ],
+            "scope": [],
+            "refs": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "parameter.3",
+              "parameter.4"
+            ],
+            "binders": [
+              "parameter.6"
+            ],
+            "within": null,
+            "predicate": "ContinuousLinearMap",
+            "children": [],
+            "mode": "type_or_context",
+            "features": {
+              "symbols": [
+                "H",
+                "L",
+                "T",
+                "𝕜"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [],
+              "operators": [
+                "→"
+              ],
+              "formulas": [
+                "T : H →L[𝕜] H"
+              ],
+              "cues": []
+            },
+            "names": [
+              "𝕜",
+              "H",
+              "实例 2",
+              "实例 3",
+              "实例 4",
+              "T"
+            ]
+          },
+          "A": {
+            "kind": "atom",
+            "role": "conclusion",
+            "within": null,
+            "refs": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "parameter.3",
+              "parameter.4",
+              "parameter.6"
+            ],
+            "scope": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "parameter.3",
+              "parameter.4",
+              "parameter.5",
+              "parameter.6"
+            ],
+            "binders": [],
+            "paths": [
+              "goal.0"
+            ],
+            "predicate": "IsCompactOperator",
+            "children": [],
+            "body": null,
+            "value": null,
+            "text": "IsCompactOperator ⇑T",
+            "units": [
+              "A"
+            ],
+            "mode": "whole_subtree",
+            "features": {
+              "symbols": [
+                "T"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "compact",
+                "operator"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": []
+            },
+            "names": [
+              "𝕜",
+              "H",
+              "实例 2",
+              "实例 3",
+              "实例 4",
+              "T"
+            ]
+          },
+          "C": {
+            "kind": "atom",
+            "role": "condition",
+            "within": "B",
+            "refs": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "parameter.3",
+              "parameter.4",
+              "goal.1.binder",
+              "goal.1.body.binder"
+            ],
+            "scope": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "parameter.3",
+              "parameter.4",
+              "parameter.5",
+              "parameter.6",
+              "goal.1.binder",
+              "goal.1.body.binder"
+            ],
+            "binders": [],
+            "paths": [
+              "goal.1.body.body.premise"
+            ],
+            "predicate": "ReferenceDataset15.WeaklyConverges",
+            "children": [],
+            "body": null,
+            "value": null,
+            "text": "WeaklyConverges s x",
+            "units": [
+              "C"
+            ],
+            "mode": "whole_subtree",
+            "features": {
+              "symbols": [
+                "s",
+                "x"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "converges",
+                "weakly"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": []
+            },
+            "names": [
+              "𝕜",
+              "H",
+              "实例 2",
+              "实例 3",
+              "实例 4",
+              "s",
+              "x"
+            ]
+          },
+          "D": {
+            "kind": "atom",
+            "role": "conclusion",
+            "within": "B",
+            "refs": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "parameter.3",
+              "parameter.4",
+              "parameter.6",
+              "goal.1.binder",
+              "goal.1.body.binder"
+            ],
+            "scope": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "parameter.3",
+              "parameter.4",
+              "parameter.5",
+              "parameter.6",
+              "goal.1.binder",
+              "goal.1.body.binder"
+            ],
+            "binders": [],
+            "paths": [
+              "goal.1.body.body.body"
+            ],
+            "predicate": "Filter.Tendsto",
+            "children": [],
+            "body": null,
+            "value": null,
+            "text": "Tendsto (fun n => T (s n)) atTop (𝓝 (T x))",
+            "units": [
+              "D"
+            ],
+            "mode": "whole_subtree",
+            "features": {
+              "symbols": [
+                "T",
+                "n",
+                "s",
+                "x"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "fun",
+                "tendsto",
+                "top"
+              ],
+              "operators": [
+                "=",
+                ">"
+              ],
+              "formulas": [
+                "Tendsto (fun n => T (s n)) atTop (𝓝 (T x))"
+              ],
+              "cues": []
+            },
+            "names": [
+              "𝕜",
+              "H",
+              "实例 2",
+              "实例 3",
+              "实例 4",
+              "T",
+              "s",
+              "x"
+            ]
+          },
+          "^B": {
+            "kind": "forall",
+            "role": "conclusion",
+            "within": null,
+            "refs": [],
+            "scope": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "parameter.3",
+              "parameter.4",
+              "parameter.5",
+              "parameter.6"
+            ],
+            "binders": [
+              "goal.1.binder",
+              "goal.1.body.binder"
+            ],
+            "paths": [
+              "goal.1",
+              "goal.1.body"
+            ],
+            "predicate": null,
+            "children": [],
+            "body": null,
+            "value": null,
+            "text": "∀ s : ℕ → H, x : H",
+            "units": [
+              "^B"
+            ],
+            "mode": "head_only",
+            "features": {
+              "symbols": [
+                "H",
+                "s",
+                "x",
+                "ℕ"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [],
+              "operators": [
+                "→"
+              ],
+              "formulas": [
+                "∀ s : ℕ → H"
+              ],
+              "cues": [
+                "forall"
+              ]
+            },
+            "names": [
+              "s",
+              "x"
+            ]
+          },
+          "B": {
+            "kind": "forall",
+            "role": "conclusion",
+            "within": null,
+            "refs": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "parameter.3",
+              "parameter.4",
+              "parameter.6"
+            ],
+            "scope": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "parameter.3",
+              "parameter.4",
+              "parameter.5",
+              "parameter.6"
+            ],
+            "binders": [
+              "goal.1.binder",
+              "goal.1.body.binder"
+            ],
+            "paths": [
+              "goal.1"
+            ],
+            "predicate": null,
+            "children": [
+              "C",
+              "D"
+            ],
+            "body": "implies(C, D)",
+            "value": null,
+            "text": "∀ s : ℕ → H, x : H · implies(C, D)",
+            "units": [
+              "^B",
+              "C",
+              "D"
+            ],
+            "mode": "whole_subtree",
+            "features": {
+              "symbols": [
+                "H",
+                "s",
+                "x",
+                "ℕ"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [],
+              "operators": [
+                "→"
+              ],
+              "formulas": [
+                "∀ s : ℕ → H"
+              ],
+              "cues": [
+                "forall"
+              ]
+            },
+            "names": [
+              "𝕜",
+              "H",
+              "实例 2",
+              "实例 3",
+              "实例 4",
+              "T",
+              "s",
+              "x"
+            ]
+          }
+        },
+        "relations": [
+          {
+            "id": "r1",
+            "kind": "implies",
+            "args": [
+              "C",
+              "D"
+            ],
+            "within": "B",
+            "source_node_ids": [
+              "goal.1.body.body"
+            ],
+            "transformation": "curry_to_joint_premises"
+          },
+          {
+            "id": "r2",
+            "kind": "iff",
+            "args": [
+              "A",
+              "B"
+            ],
+            "within": null,
+            "source_node_ids": [
+              "goal"
+            ]
+          }
+        ],
+        "bindings": {
+          "parameter.0": {
+            "binder_info": "Lean.BinderInfo.implicit",
+            "id": "parameter.0",
+            "is_proposition": false,
+            "name": "𝕜",
+            "role": "declaration",
+            "type": "Type u_1",
+            "display_name": "𝕜"
+          },
+          "parameter.1": {
+            "binder_info": "Lean.BinderInfo.implicit",
+            "id": "parameter.1",
+            "is_proposition": false,
+            "name": "H",
+            "role": "declaration",
+            "type": "Type u_2",
+            "display_name": "H"
+          },
+          "parameter.2": {
+            "binder_info": "Lean.BinderInfo.instImplicit",
+            "id": "parameter.2",
+            "is_proposition": false,
+            "name": "实例 2",
+            "role": "declaration",
+            "type": "RCLike 𝕜",
+            "display_name": "实例 2"
+          },
+          "parameter.3": {
+            "binder_info": "Lean.BinderInfo.instImplicit",
+            "id": "parameter.3",
+            "is_proposition": false,
+            "name": "实例 3",
+            "role": "declaration",
+            "type": "NormedAddCommGroup H",
+            "display_name": "实例 3"
+          },
+          "parameter.4": {
+            "binder_info": "Lean.BinderInfo.instImplicit",
+            "id": "parameter.4",
+            "is_proposition": false,
+            "name": "实例 4",
+            "role": "declaration",
+            "type": "InnerProductSpace 𝕜 H",
+            "display_name": "实例 4"
+          },
+          "parameter.5": {
+            "binder_info": "Lean.BinderInfo.instImplicit",
+            "id": "parameter.5",
+            "is_proposition": true,
+            "name": "实例 5",
+            "role": "condition",
+            "type": "CompleteSpace H",
+            "display_name": "实例 5"
+          },
+          "parameter.6": {
+            "binder_info": "Lean.BinderInfo.default",
+            "id": "parameter.6",
+            "is_proposition": false,
+            "name": "T",
+            "role": "declaration",
+            "type": "H →L[𝕜] H",
+            "display_name": "T"
+          },
+          "goal.1.binder": {
+            "binder_info": "Lean.BinderInfo.default",
+            "id": "goal.1.binder",
+            "is_proposition": false,
+            "name": "s",
+            "role": "declaration",
+            "type": "ℕ → H"
+          },
+          "goal.1.body.binder": {
+            "binder_info": "Lean.BinderInfo.default",
+            "id": "goal.1.body.binder",
+            "is_proposition": false,
+            "name": "x",
+            "role": "declaration",
+            "type": "H"
+          }
+        }
+      },
+      "expanded": {
+        "view": "expanded",
+        "formula": "iff(A, B)",
+        "roots": [
+          "A",
+          "B"
+        ],
+        "catalog": {
+          "parameter.0": {
+            "kind": "outer",
+            "role": "declaration",
+            "text": "𝕜 : Type u_1",
+            "expression": "Type u_1",
+            "units": [
+              "parameter.0"
+            ],
+            "paths": [
+              "parameter.0"
+            ],
+            "scope": [],
+            "refs": [],
+            "binders": [
+              "parameter.0"
+            ],
+            "within": null,
+            "predicate": null,
+            "children": [],
+            "mode": "type_or_context",
+            "features": {
+              "symbols": [
+                "u1",
+                "𝕜"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "type"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": []
+            },
+            "names": [
+              "𝕜"
+            ]
+          },
+          "parameter.1": {
+            "kind": "outer",
+            "role": "declaration",
+            "text": "H : Type u_2",
+            "expression": "Type u_2",
+            "units": [
+              "parameter.1"
+            ],
+            "paths": [
+              "parameter.1"
+            ],
+            "scope": [],
+            "refs": [],
+            "binders": [
+              "parameter.1"
+            ],
+            "within": null,
+            "predicate": null,
+            "children": [],
+            "mode": "type_or_context",
+            "features": {
+              "symbols": [
+                "H",
+                "u2"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "type"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": []
+            },
+            "names": [
+              "H"
+            ]
+          },
+          "parameter.2": {
+            "kind": "outer",
+            "role": "declaration",
+            "text": "实例 2 : RCLike 𝕜",
+            "expression": "RCLike 𝕜",
+            "units": [
+              "parameter.2"
+            ],
+            "paths": [
+              "parameter.2"
+            ],
+            "scope": [],
+            "refs": [
+              "parameter.0"
+            ],
+            "binders": [
+              "parameter.2"
+            ],
+            "within": null,
+            "predicate": "RCLike",
+            "children": [],
+            "mode": "type_or_context",
+            "features": {
+              "symbols": [
+                "𝕜"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "like",
+                "rc",
+                "实例"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": []
+            },
+            "names": [
+              "𝕜",
+              "实例 2"
+            ]
+          },
+          "parameter.3": {
+            "kind": "outer",
+            "role": "declaration",
+            "text": "实例 3 : NormedAddCommGroup H",
+            "expression": "NormedAddCommGroup H",
+            "units": [
+              "parameter.3"
+            ],
+            "paths": [
+              "parameter.3"
+            ],
+            "scope": [],
+            "refs": [
+              "parameter.1"
+            ],
+            "binders": [
+              "parameter.3"
+            ],
+            "within": null,
+            "predicate": "NormedAddCommGroup",
+            "children": [],
+            "mode": "type_or_context",
+            "features": {
+              "symbols": [
+                "H"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "add",
+                "comm",
+                "group",
+                "normed",
+                "实例"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": []
+            },
+            "names": [
+              "H",
+              "实例 3"
+            ]
+          },
+          "parameter.4": {
+            "kind": "outer",
+            "role": "declaration",
+            "text": "实例 4 : InnerProductSpace 𝕜 H",
+            "expression": "InnerProductSpace 𝕜 H",
+            "units": [
+              "parameter.4"
+            ],
+            "paths": [
+              "parameter.4"
+            ],
+            "scope": [],
+            "refs": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "parameter.3"
+            ],
+            "binders": [
+              "parameter.4"
+            ],
+            "within": null,
+            "predicate": "InnerProductSpace",
+            "children": [],
+            "mode": "type_or_context",
+            "features": {
+              "symbols": [
+                "H",
+                "𝕜"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "inner",
+                "product",
+                "space",
+                "实例"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": []
+            },
+            "names": [
+              "𝕜",
+              "H",
+              "实例 2",
+              "实例 3",
+              "实例 4"
+            ]
+          },
+          "parameter.5": {
+            "kind": "outer",
+            "role": "condition",
+            "text": "实例 5 : CompleteSpace H",
+            "expression": "CompleteSpace H",
+            "units": [
+              "parameter.5"
+            ],
+            "paths": [
+              "parameter.5"
+            ],
+            "scope": [],
+            "refs": [
+              "parameter.1",
+              "parameter.3"
+            ],
+            "binders": [
+              "parameter.5"
+            ],
+            "within": null,
+            "predicate": "CompleteSpace",
+            "children": [],
+            "mode": "type_or_context",
+            "features": {
+              "symbols": [
+                "H"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "complete",
+                "space",
+                "实例"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": []
+            },
+            "names": [
+              "H",
+              "实例 3",
+              "实例 5"
+            ]
+          },
+          "parameter.6": {
+            "kind": "outer",
+            "role": "declaration",
+            "text": "T : H →L[𝕜] H",
+            "expression": "H →L[𝕜] H",
+            "units": [
+              "parameter.6"
+            ],
+            "paths": [
+              "parameter.6"
+            ],
+            "scope": [],
+            "refs": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "parameter.3",
+              "parameter.4"
+            ],
+            "binders": [
+              "parameter.6"
+            ],
+            "within": null,
+            "predicate": "ContinuousLinearMap",
+            "children": [],
+            "mode": "type_or_context",
+            "features": {
+              "symbols": [
+                "H",
+                "L",
+                "T",
+                "𝕜"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [],
+              "operators": [
+                "→"
+              ],
+              "formulas": [
+                "T : H →L[𝕜] H"
+              ],
+              "cues": []
+            },
+            "names": [
+              "𝕜",
+              "H",
+              "实例 2",
+              "实例 3",
+              "实例 4",
+              "T"
+            ]
+          },
+          "A": {
+            "kind": "atom",
+            "role": "conclusion",
+            "within": null,
+            "refs": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "parameter.3",
+              "parameter.4",
+              "parameter.6"
+            ],
+            "scope": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "parameter.3",
+              "parameter.4",
+              "parameter.5",
+              "parameter.6"
+            ],
+            "binders": [],
+            "paths": [
+              "goal.0"
+            ],
+            "predicate": "IsCompactOperator",
+            "children": [],
+            "body": null,
+            "value": null,
+            "text": "IsCompactOperator ⇑T",
+            "units": [
+              "A"
+            ],
+            "mode": "whole_subtree",
+            "features": {
+              "symbols": [
+                "T"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "compact",
+                "operator"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": []
+            },
+            "names": [
+              "𝕜",
+              "H",
+              "实例 2",
+              "实例 3",
+              "实例 4",
+              "T"
+            ]
+          },
+          "D": {
+            "kind": "atom",
+            "role": "condition",
+            "within": "C",
+            "refs": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "parameter.3",
+              "parameter.4",
+              "goal.1.binder",
+              "goal.1.body.binder",
+              "goal.1.body.body.premise.expanded.binder"
+            ],
+            "scope": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "parameter.3",
+              "parameter.4",
+              "parameter.5",
+              "parameter.6",
+              "goal.1.binder",
+              "goal.1.body.binder",
+              "goal.1.body.body.premise.expanded.binder"
+            ],
+            "binders": [],
+            "paths": [
+              "goal.1.body.body.premise.expanded.body"
+            ],
+            "predicate": "Filter.Tendsto",
+            "children": [],
+            "body": null,
+            "value": null,
+            "text": "Tendsto (fun n => ℓ (s n)) atTop (𝓝 (ℓ x))",
+            "units": [
+              "D"
+            ],
+            "mode": "whole_subtree",
+            "features": {
+              "symbols": [
+                "n",
+                "s",
+                "x",
+                "ℓ"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "fun",
+                "tendsto",
+                "top"
+              ],
+              "operators": [
+                "=",
+                ">"
+              ],
+              "formulas": [
+                "Tendsto (fun n => ℓ (s n)) atTop (𝓝 (ℓ x))"
+              ],
+              "cues": []
+            },
+            "names": [
+              "𝕜",
+              "H",
+              "实例 2",
+              "实例 3",
+              "实例 4",
+              "s",
+              "x",
+              "ℓ"
+            ]
+          },
+          "^C": {
+            "kind": "forall",
+            "role": "condition",
+            "within": "B",
+            "refs": [],
+            "scope": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "parameter.3",
+              "parameter.4",
+              "parameter.5",
+              "parameter.6",
+              "goal.1.binder",
+              "goal.1.body.binder"
+            ],
+            "binders": [
+              "goal.1.body.body.premise.expanded.binder"
+            ],
+            "paths": [
+              "goal.1.body.body.premise.expanded"
+            ],
+            "predicate": null,
+            "children": [],
+            "body": null,
+            "value": null,
+            "text": "∀ ℓ : H →L[𝕜] 𝕜",
+            "units": [
+              "^C"
+            ],
+            "mode": "head_only",
+            "features": {
+              "symbols": [
+                "H",
+                "L",
+                "ℓ",
+                "𝕜"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [],
+              "operators": [
+                "→"
+              ],
+              "formulas": [
+                "∀ ℓ : H →L[𝕜] 𝕜"
+              ],
+              "cues": [
+                "forall"
+              ]
+            },
+            "names": [
+              "ℓ"
+            ]
+          },
+          "C": {
+            "kind": "forall",
+            "role": "condition",
+            "within": "B",
+            "refs": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "parameter.3",
+              "parameter.4",
+              "goal.1.binder",
+              "goal.1.body.binder"
+            ],
+            "scope": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "parameter.3",
+              "parameter.4",
+              "parameter.5",
+              "parameter.6",
+              "goal.1.binder",
+              "goal.1.body.binder"
+            ],
+            "binders": [
+              "goal.1.body.body.premise.expanded.binder"
+            ],
+            "paths": [
+              "goal.1.body.body.premise.expanded"
+            ],
+            "predicate": null,
+            "children": [
+              "D"
+            ],
+            "body": "D",
+            "value": null,
+            "text": "∀ ℓ : H →L[𝕜] 𝕜 · D",
+            "units": [
+              "^C",
+              "D"
+            ],
+            "mode": "whole_subtree",
+            "features": {
+              "symbols": [
+                "H",
+                "L",
+                "ℓ",
+                "𝕜"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [],
+              "operators": [
+                "→"
+              ],
+              "formulas": [
+                "∀ ℓ : H →L[𝕜] 𝕜"
+              ],
+              "cues": [
+                "forall"
+              ]
+            },
+            "names": [
+              "𝕜",
+              "H",
+              "实例 2",
+              "实例 3",
+              "实例 4",
+              "s",
+              "x",
+              "ℓ"
+            ]
+          },
+          "E": {
+            "kind": "atom",
+            "role": "conclusion",
+            "within": "B",
+            "refs": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "parameter.3",
+              "parameter.4",
+              "parameter.6",
+              "goal.1.binder",
+              "goal.1.body.binder"
+            ],
+            "scope": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "parameter.3",
+              "parameter.4",
+              "parameter.5",
+              "parameter.6",
+              "goal.1.binder",
+              "goal.1.body.binder"
+            ],
+            "binders": [],
+            "paths": [
+              "goal.1.body.body.body"
+            ],
+            "predicate": "Filter.Tendsto",
+            "children": [],
+            "body": null,
+            "value": null,
+            "text": "Tendsto (fun n => T (s n)) atTop (𝓝 (T x))",
+            "units": [
+              "E"
+            ],
+            "mode": "whole_subtree",
+            "features": {
+              "symbols": [
+                "T",
+                "n",
+                "s",
+                "x"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "fun",
+                "tendsto",
+                "top"
+              ],
+              "operators": [
+                "=",
+                ">"
+              ],
+              "formulas": [
+                "Tendsto (fun n => T (s n)) atTop (𝓝 (T x))"
+              ],
+              "cues": []
+            },
+            "names": [
+              "𝕜",
+              "H",
+              "实例 2",
+              "实例 3",
+              "实例 4",
+              "T",
+              "s",
+              "x"
+            ]
+          },
+          "^B": {
+            "kind": "forall",
+            "role": "conclusion",
+            "within": null,
+            "refs": [],
+            "scope": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "parameter.3",
+              "parameter.4",
+              "parameter.5",
+              "parameter.6"
+            ],
+            "binders": [
+              "goal.1.binder",
+              "goal.1.body.binder"
+            ],
+            "paths": [
+              "goal.1",
+              "goal.1.body"
+            ],
+            "predicate": null,
+            "children": [],
+            "body": null,
+            "value": null,
+            "text": "∀ s : ℕ → H, x : H",
+            "units": [
+              "^B"
+            ],
+            "mode": "head_only",
+            "features": {
+              "symbols": [
+                "H",
+                "s",
+                "x",
+                "ℕ"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [],
+              "operators": [
+                "→"
+              ],
+              "formulas": [
+                "∀ s : ℕ → H"
+              ],
+              "cues": [
+                "forall"
+              ]
+            },
+            "names": [
+              "s",
+              "x"
+            ]
+          },
+          "B": {
+            "kind": "forall",
+            "role": "conclusion",
+            "within": null,
+            "refs": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "parameter.3",
+              "parameter.4",
+              "parameter.6"
+            ],
+            "scope": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "parameter.3",
+              "parameter.4",
+              "parameter.5",
+              "parameter.6"
+            ],
+            "binders": [
+              "goal.1.binder",
+              "goal.1.body.binder"
+            ],
+            "paths": [
+              "goal.1"
+            ],
+            "predicate": null,
+            "children": [
+              "C",
+              "E"
+            ],
+            "body": "implies(C, E)",
+            "value": null,
+            "text": "∀ s : ℕ → H, x : H · implies(C, E)",
+            "units": [
+              "^B",
+              "^C",
+              "D",
+              "E"
+            ],
+            "mode": "whole_subtree",
+            "features": {
+              "symbols": [
+                "H",
+                "s",
+                "x",
+                "ℕ"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [],
+              "operators": [
+                "→"
+              ],
+              "formulas": [
+                "∀ s : ℕ → H"
+              ],
+              "cues": [
+                "forall"
+              ]
+            },
+            "names": [
+              "𝕜",
+              "H",
+              "实例 2",
+              "实例 3",
+              "实例 4",
+              "T",
+              "s",
+              "x"
+            ]
+          }
+        },
+        "relations": [
+          {
+            "id": "r1",
+            "kind": null,
+            "args": [
+              "D"
+            ],
+            "within": "C",
+            "source_node_ids": []
+          },
+          {
+            "id": "r2",
+            "kind": "implies",
+            "args": [
+              "C",
+              "E"
+            ],
+            "within": "B",
+            "source_node_ids": [
+              "goal.1.body.body"
+            ],
+            "transformation": "curry_to_joint_premises"
+          },
+          {
+            "id": "r3",
+            "kind": "iff",
+            "args": [
+              "A",
+              "B"
+            ],
+            "within": null,
+            "source_node_ids": [
+              "goal"
+            ]
+          }
+        ],
+        "bindings": {
+          "parameter.0": {
+            "binder_info": "Lean.BinderInfo.implicit",
+            "id": "parameter.0",
+            "is_proposition": false,
+            "name": "𝕜",
+            "role": "declaration",
+            "type": "Type u_1",
+            "display_name": "𝕜"
+          },
+          "parameter.1": {
+            "binder_info": "Lean.BinderInfo.implicit",
+            "id": "parameter.1",
+            "is_proposition": false,
+            "name": "H",
+            "role": "declaration",
+            "type": "Type u_2",
+            "display_name": "H"
+          },
+          "parameter.2": {
+            "binder_info": "Lean.BinderInfo.instImplicit",
+            "id": "parameter.2",
+            "is_proposition": false,
+            "name": "实例 2",
+            "role": "declaration",
+            "type": "RCLike 𝕜",
+            "display_name": "实例 2"
+          },
+          "parameter.3": {
+            "binder_info": "Lean.BinderInfo.instImplicit",
+            "id": "parameter.3",
+            "is_proposition": false,
+            "name": "实例 3",
+            "role": "declaration",
+            "type": "NormedAddCommGroup H",
+            "display_name": "实例 3"
+          },
+          "parameter.4": {
+            "binder_info": "Lean.BinderInfo.instImplicit",
+            "id": "parameter.4",
+            "is_proposition": false,
+            "name": "实例 4",
+            "role": "declaration",
+            "type": "InnerProductSpace 𝕜 H",
+            "display_name": "实例 4"
+          },
+          "parameter.5": {
+            "binder_info": "Lean.BinderInfo.instImplicit",
+            "id": "parameter.5",
+            "is_proposition": true,
+            "name": "实例 5",
+            "role": "condition",
+            "type": "CompleteSpace H",
+            "display_name": "实例 5"
+          },
+          "parameter.6": {
+            "binder_info": "Lean.BinderInfo.default",
+            "id": "parameter.6",
+            "is_proposition": false,
+            "name": "T",
+            "role": "declaration",
+            "type": "H →L[𝕜] H",
+            "display_name": "T"
+          },
+          "goal.1.binder": {
+            "binder_info": "Lean.BinderInfo.default",
+            "id": "goal.1.binder",
+            "is_proposition": false,
+            "name": "s",
+            "role": "declaration",
+            "type": "ℕ → H"
+          },
+          "goal.1.body.binder": {
+            "binder_info": "Lean.BinderInfo.default",
+            "id": "goal.1.body.binder",
+            "is_proposition": false,
+            "name": "x",
+            "role": "declaration",
+            "type": "H"
+          },
+          "goal.1.body.body.premise.expanded.binder": {
+            "binder_info": "Lean.BinderInfo.default",
+            "id": "goal.1.body.body.premise.expanded.binder",
+            "is_proposition": false,
+            "name": "ℓ",
+            "role": "declaration",
+            "type": "H →L[𝕜] 𝕜"
+          }
+        }
+      }
+    },
+    "active": "expanded",
+    "input_hashes": {
+      "../nl-logic-tree-cleanup-archive-2026-12-08/逻辑块规则测试_v0.8.5-r3_2026-12-08/agent_b/p15.json": "5f6b6ed3b9a26a97d6fa1692ca77f1d848500480628861a5fa236bd8da35733a",
+      "../形式化侧方法复核_2026-12-08/formal_pipeline/runs/20261209-135849-5ede89/p15/structure.json": "4d5fee8dcc1615a7379cb5a8e6c146dc4072d180fde4cb67a456139cc1209e8a",
+      "../形式化侧方法复核_2026-12-08/formal_pipeline/runs/20261209-135849-5ede89/p15/conclusion/conclusion.json": "b87fffc53b3be2ded1c16c9b45665394dcb0e84257f12f36761fab0962877f0d",
+      "../形式化侧方法复核_2026-12-08/formal_pipeline/runs/20261209-135849-5ede89/p15/conclusion_expanded/conclusion.json": "d5466c5cb9c4a69f3c6d4bb3142dd421ba859c9fa488c73bc9b1c0230a8c9eb5"
+    }
+  },
+  "candidates": {
+    "b1": {
+      "ranked": [
+        {
+          "key": "parameter.4",
+          "score": 8.9503,
+          "shared": {
+            "terms": [
+              "space"
+            ],
+            "symbols": [
+              "H"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "parameter.5",
+          "score": 8.4503,
+          "shared": {
+            "terms": [
+              "space"
+            ],
+            "symbols": [
+              "H"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.1",
+          "score": 2.3065,
+          "shared": {
+            "symbols": [
+              "H"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "parameter.3",
+          "score": 2.3065,
+          "shared": {
+            "symbols": [
+              "H"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "parameter.6",
+          "score": 2.3065,
+          "shared": {
+            "symbols": [
+              "H"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "A",
+          "score": 1.2065,
+          "shared": {
+            "symbols": [
+              "H"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "D",
+          "score": 1.2065,
+          "shared": {
+            "symbols": [
+              "H"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "E",
+          "score": 1.2065,
+          "shared": {
+            "symbols": [
+              "H"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "^B",
+          "score": 1.2065,
+          "shared": {
+            "symbols": [
+              "H"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "^C",
+          "score": 1.2065,
+          "shared": {
+            "symbols": [
+              "H"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.0",
+          "score": 1.1,
+          "shared": {},
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "parameter.2",
+          "score": 1.1,
+          "shared": {},
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "C",
+          "score": 0.8565,
+          "shared": {
+            "symbols": [
+              "H"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "B",
+          "score": 0.5065,
+          "shared": {
+            "symbols": [
+              "H"
+            ]
+          },
+          "reasons": []
+        }
+      ],
+      "combinations": [
+        {
+          "targets": [
+            "A",
+            "parameter.1",
+            "parameter.3",
+            "parameter.4",
+            "parameter.6",
+            "parameter.5"
+          ],
+          "reason": "内容与显式声明或外层限制"
+        }
+      ],
+      "attached": []
+    },
+    "b2": {
+      "ranked": [
+        {
+          "key": "parameter.6",
+          "score": 4.8914,
+          "shared": {
+            "symbols": [
+              "H",
+              "T"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "A",
+          "score": 3.7914,
+          "shared": {
+            "symbols": [
+              "H",
+              "T"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "E",
+          "score": 3.7914,
+          "shared": {
+            "symbols": [
+              "H",
+              "T"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "B",
+          "score": 3.0914,
+          "shared": {
+            "symbols": [
+              "H",
+              "T"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.1",
+          "score": 2.3065,
+          "shared": {
+            "symbols": [
+              "H"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "parameter.3",
+          "score": 2.3065,
+          "shared": {
+            "symbols": [
+              "H"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "parameter.4",
+          "score": 2.3065,
+          "shared": {
+            "symbols": [
+              "H"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "parameter.5",
+          "score": 1.8065,
+          "shared": {
+            "symbols": [
+              "H"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "D",
+          "score": 1.2065,
+          "shared": {
+            "symbols": [
+              "H"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "^B",
+          "score": 1.2065,
+          "shared": {
+            "symbols": [
+              "H"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "^C",
+          "score": 1.2065,
+          "shared": {
+            "symbols": [
+              "H"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.0",
+          "score": 1.1,
+          "shared": {},
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "parameter.2",
+          "score": 1.1,
+          "shared": {},
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "C",
+          "score": 0.8565,
+          "shared": {
+            "symbols": [
+              "H"
+            ]
+          },
+          "reasons": []
+        }
+      ],
+      "combinations": [
+        {
+          "targets": [
+            "^B",
+            "C"
+          ],
+          "reason": "绑定头与单个完整性质分支"
+        },
+        {
+          "targets": [
+            "^B",
+            "E"
+          ],
+          "reason": "绑定头与单个完整性质分支"
+        },
+        {
+          "targets": [
+            "A",
+            "parameter.1",
+            "parameter.3",
+            "parameter.6"
+          ],
+          "reason": "内容与显式声明或外层限制"
+        },
+        {
+          "targets": [
+            "E",
+            "parameter.1",
+            "parameter.3",
+            "parameter.6"
+          ],
+          "reason": "内容与显式声明或外层限制"
+        },
+        {
+          "targets": [
+            "B",
+            "parameter.1",
+            "parameter.3",
+            "parameter.6"
+          ],
+          "reason": "内容与显式声明或外层限制"
+        }
+      ],
+      "attached": []
+    },
+    "b3": {
+      "ranked": [
+        {
+          "key": "A",
+          "score": 10.8987,
+          "shared": {
+            "terms": [
+              "compact"
+            ],
+            "symbols": [
+              "T"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "E",
+          "score": 3.085,
+          "shared": {
+            "symbols": [
+              "T"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "parameter.6",
+          "score": 2.585,
+          "shared": {
+            "symbols": [
+              "T"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "B",
+          "score": 2.385,
+          "shared": {
+            "symbols": [
+              "T"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "D",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "^B",
+          "score": 0,
+          "shared": {},
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "parameter.0",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "parameter.1",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "parameter.2",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "parameter.3",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "parameter.4",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "parameter.5",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "C",
+          "score": -0.35,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "^C",
+          "score": -0.5,
+          "shared": {},
+          "reasons": []
+        }
+      ],
+      "combinations": [
+        {
+          "targets": [
+            "^B",
+            "E"
+          ],
+          "reason": "量词头或别名与单个分支"
+        }
+      ],
+      "attached": []
+    },
+    "b4": {
+      "ranked": [
+        {
+          "key": "B",
+          "score": 9.3322,
+          "shared": {
+            "symbols": [
+              "T",
+              "x"
+            ],
+            "operators": [
+              "→"
+            ]
+          },
+          "reasons": [
+            "角色相同",
+            "量词提示",
+            "量词和正文可合看"
+          ]
+        },
+        {
+          "key": "C",
+          "score": 6.5973,
+          "shared": {
+            "symbols": [
+              "x"
+            ],
+            "operators": [
+              "→"
+            ]
+          },
+          "reasons": [
+            "量词提示",
+            "量词和正文可合看"
+          ]
+        },
+        {
+          "key": "^B",
+          "score": 6.4473,
+          "shared": {
+            "symbols": [
+              "x"
+            ],
+            "operators": [
+              "→"
+            ]
+          },
+          "reasons": [
+            "角色相同",
+            "量词提示"
+          ]
+        },
+        {
+          "key": "E",
+          "score": 5.4069,
+          "shared": {
+            "symbols": [
+              "T",
+              "x"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "parameter.6",
+          "score": 4.2103,
+          "shared": {
+            "symbols": [
+              "T"
+            ],
+            "operators": [
+              "→"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "^C",
+          "score": 3.6253,
+          "shared": {
+            "operators": [
+              "→"
+            ]
+          },
+          "reasons": [
+            "量词提示"
+          ]
+        },
+        {
+          "key": "A",
+          "score": 3.085,
+          "shared": {
+            "symbols": [
+              "T"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "D",
+          "score": 2.3219,
+          "shared": {
+            "symbols": [
+              "x"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.0",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "parameter.1",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "parameter.2",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "parameter.3",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "parameter.4",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "parameter.5",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        }
+      ],
+      "combinations": [
+        {
+          "targets": [
+            "^B",
+            "C"
+          ],
+          "reason": "绑定头与单个完整性质分支"
+        },
+        {
+          "targets": [
+            "^B",
+            "E"
+          ],
+          "reason": "绑定头与单个完整性质分支"
+        },
+        {
+          "targets": [
+            "^B",
+            "^C"
+          ],
+          "reason": "量词头或别名与单个分支"
+        },
+        {
+          "targets": [
+            "B",
+            "parameter.6"
+          ],
+          "reason": "内容与显式声明或外层限制"
+        },
+        {
+          "targets": [
+            "E",
+            "parameter.6"
+          ],
+          "reason": "内容与显式声明或外层限制"
+        }
+      ],
+      "attached": []
+    }
+  },
+  "matches": [
+    {
+      "blocks": [
+        "b1"
+      ],
+      "targets": [
+        "parameter.1",
+        "parameter.3",
+        "parameter.4",
+        "parameter.5"
+      ],
+      "status": "matched",
+      "by": "model",
+      "reason": "原文“Let H be a Hilbert space”首次引入 H；parameter.1 给出 H 的类型，parameter.3、parameter.4、parameter.5 分别给出范数加法群、内积空间和完备性，对应 Hilbert 空间的结构。",
+      "remaining": "",
+      "locations": [
+        {
+          "key": "parameter.1",
+          "mode": "type_or_context",
+          "view": "expanded",
+          "paths": [
+            "parameter.1"
+          ],
+          "within": null,
+          "scope": [],
+          "binders": [
+            "parameter.1"
+          ],
+          "units": [
+            "parameter.1"
+          ],
+          "shared": false
+        },
+        {
+          "key": "parameter.3",
+          "mode": "type_or_context",
+          "view": "expanded",
+          "paths": [
+            "parameter.3"
+          ],
+          "within": null,
+          "scope": [],
+          "binders": [
+            "parameter.3"
+          ],
+          "units": [
+            "parameter.3"
+          ],
+          "shared": false
+        },
+        {
+          "key": "parameter.4",
+          "mode": "type_or_context",
+          "view": "expanded",
+          "paths": [
+            "parameter.4"
+          ],
+          "within": null,
+          "scope": [],
+          "binders": [
+            "parameter.4"
+          ],
+          "units": [
+            "parameter.4"
+          ],
+          "shared": false
+        },
+        {
+          "key": "parameter.5",
+          "mode": "type_or_context",
+          "view": "expanded",
+          "paths": [
+            "parameter.5"
+          ],
+          "within": null,
+          "scope": [],
+          "binders": [
+            "parameter.5"
+          ],
+          "units": [
+            "parameter.5"
+          ],
+          "shared": false
+        }
+      ]
+    },
+    {
+      "blocks": [
+        "b2"
+      ],
+      "targets": [
+        "parameter.6"
+      ],
+      "status": "matched",
+      "by": "model",
+      "reason": "原文“T∈B(H)”首次引入算子 T；parameter.6 的 T : H →L[𝕜] H 正对应 H 上有界线性算子。",
+      "remaining": "",
+      "locations": [
+        {
+          "key": "parameter.6",
+          "mode": "type_or_context",
+          "view": "expanded",
+          "paths": [
+            "parameter.6"
+          ],
+          "within": null,
+          "scope": [],
+          "binders": [
+            "parameter.6"
+          ],
+          "units": [
+            "parameter.6"
+          ],
+          "shared": false
+        }
+      ]
+    },
+    {
+      "blocks": [
+        "b3"
+      ],
+      "targets": [
+        "A"
+      ],
+      "status": "matched",
+      "by": "model",
+      "reason": "原文“T is compact”对应目录 A 的 IsCompactOperator ⇑T。",
+      "remaining": "",
+      "locations": [
+        {
+          "key": "A",
+          "mode": "whole_subtree",
+          "view": "expanded",
+          "paths": [
+            "goal.0"
+          ],
+          "within": null,
+          "scope": [
+            "parameter.0",
+            "parameter.1",
+            "parameter.2",
+            "parameter.3",
+            "parameter.4",
+            "parameter.5",
+            "parameter.6"
+          ],
+          "binders": [],
+          "units": [
+            "A"
+          ],
+          "shared": false
+        }
+      ]
+    },
+    {
+      "blocks": [
+        "b4"
+      ],
+      "targets": [
+        "B"
+      ],
+      "status": "matched",
+      "by": "model",
+      "reason": "原文从“for every weakly convergent sequence x_n→x”到“Tx_n→Tx”同时给出序列与极限的量词、弱收敛条件及强收敛结论，完整对应 B 的整棵子树；B 内 C、D 承载由线性泛函刻画的弱收敛，E 承载强收敛。",
+      "remaining": "",
+      "locations": [
+        {
+          "key": "B",
+          "mode": "whole_subtree",
+          "view": "expanded",
+          "paths": [
+            "goal.1"
+          ],
+          "within": null,
+          "scope": [
+            "parameter.0",
+            "parameter.1",
+            "parameter.2",
+            "parameter.3",
+            "parameter.4",
+            "parameter.5",
+            "parameter.6"
+          ],
+          "binders": [
+            "goal.1.binder",
+            "goal.1.body.binder"
+          ],
+          "units": [
+            "^B",
+            "^C",
+            "D",
+            "E"
+          ],
+          "shared": false
+        }
+      ]
+    }
+  ],
+  "model": {
+    "mode": "replay",
+    "request_sha256": "811ca1f5c5f85911be2c8860c5e28dd172e210b881489d01193559cf8efb4ff4",
+    "replayed_from": "runs/20261214-190933-04e6dfaa/B/p15",
+    "nonce": "CH9A-FGM",
+    "usage": "deepseek-flash | 2114 in / 1810 out",
+    "repairs": 0
+  },
+  "unreferenced": [
+    "parameter.0",
+    "parameter.2"
+  ],
+  "errors": []
+}

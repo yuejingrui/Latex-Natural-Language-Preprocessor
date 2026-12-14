@@ -1,0 +1,8 @@
+{
+  "baseline": "v0.8.5-r3",
+  "rounds": {
+    "A": "../nl-logic-tree-cleanup-archive-2026-12-08/逻辑块规则测试_v0.8.5-r3_2026-12-08/agent_a",
+    "B": "../nl-logic-tree-cleanup-archive-2026-12-08/逻辑块规则测试_v0.8.5-r3_2026-12-08/agent_b"
+  },
+  "formal": "../形式化侧方法复核_2026-12-08/formal_pipeline/runs/20261209-135849-5ede89"
+}

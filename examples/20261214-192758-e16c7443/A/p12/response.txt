@@ -1,0 +1,62 @@
+✅ 回答好了。验证码:HT4K-JN7
+
+DeepSeek 的回答:
+────────────
+{
+  "matches": [
+    {
+      "blocks": ["b1"],
+      "targets": [
+        "parameter.0",
+        "parameter.1",
+        "parameter.2",
+        "parameter.3",
+        "parameter.4",
+        "parameter.5"
+      ],
+      "status": "matched",
+      "reason": "parameter.0、parameter.1分别引入 R、E，parameter.2、parameter.3、parameter.4给出环 R、可加群 E 和 R-模结构，parameter.5即 IsSemisimpleModule R E，对应 E 在 R 上半单。",
+      "remaining": ""
+    },
+    {
+      "blocks": ["b2", "b3", "b4"],
+      "targets": ["^A"],
+      "status": "matched",
+      "reason": "R'=End_R(E) 在形式中以 Module.End R E 内联，正位于 ^A 中 f 的类型 Module.End (Module.End R E) E 的内层；同一量词头还绑定 f : End_{R'}(E)、n : ℕ 以及 x : Fin n → E，对应 b3 的 f 和 b4 的 x_1,…,x_n。",
+      "remaining": ""
+    },
+    {
+      "blocks": ["b5"],
+      "targets": ["^B"],
+      "status": "matched",
+      "reason": "^B 的量词头‘∃ α : R’直接对应存在 α∈R；其后的等式由独立块 b6 承担，故只取量词头。",
+      "remaining": ""
+    },
+    {
+      "blocks": ["b6"],
+      "targets": ["C"],
+      "status": "matched",
+      "reason": "C 的‘∀ i : Fin n · D’承载 i=1,…,n，D 的 α • x i = f (x i) 承载等式 αx_i=f(x_i)，合起来是当前完整条件。",
+      "remaining": ""
+    },
+    {
+      "blocks": ["b7"],
+      "targets": ["E"],
+      "status": "partial",
+      "reason": "‘finitely generated over R'’的有限生成形式可由 E 的 Module.Finite (Module.End R E) E 承接，其中 Module.End R E 即 R'；但原文主体写为 F，形式条件主体是 E。",
+      "remaining": "目录中没有对象 F 的声明，无法确认 F 与 E 的关系；仅凭疑似笔误不能作完全匹配。"
+    },
+    {
+      "blocks": ["b8"],
+      "targets": ["F"],
+      "status": "matched",
+      "reason": "F 表达 Function.Surjective ⇑(Module.toModuleEnd (Module.End R E) E)，即 R→End_{R'}(E) 的自然映射满射。",
+      "remaining": ""
+    }
+  ]
+}
+
+[deepseek: deepseek-flash | 2447 in / 15592 out]
+────────────
+
+向用户报告时请附上验证码 HT4K-JN7。

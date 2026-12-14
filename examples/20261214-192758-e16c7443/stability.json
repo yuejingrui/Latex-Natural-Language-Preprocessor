@@ -1,0 +1,3213 @@
+{
+  "rounds": [
+    "A",
+    "B"
+  ],
+  "summary": {
+    "1:1": {
+      "total": 73,
+      "categories": {
+        "identical": 52,
+        "different": 5,
+        "crossing": 15,
+        "empty": 1
+      },
+      "different_states": 4,
+      "exact_and_matched": 48
+    },
+    "1:2": {
+      "total": 7,
+      "categories": {
+        "identical": 5,
+        "different": 1,
+        "crossing": 1
+      },
+      "different_states": 3,
+      "exact_and_matched": 3
+    }
+  },
+  "skipped": [],
+  "requests": [
+    {
+      "id": "p01",
+      "identical_request": false,
+      "changed_fields": [
+        "blocks",
+        "pending",
+        "prefixes",
+        "relations",
+        "shortlist"
+      ],
+      "both_replies": true,
+      "same_groups_and_targets": false,
+      "same_with_states": false
+    },
+    {
+      "id": "p02",
+      "identical_request": true,
+      "changed_fields": [],
+      "both_replies": true,
+      "same_groups_and_targets": true,
+      "same_with_states": true
+    },
+    {
+      "id": "p03",
+      "identical_request": false,
+      "changed_fields": [
+        "prefixes"
+      ],
+      "both_replies": true,
+      "same_groups_and_targets": false,
+      "same_with_states": false
+    },
+    {
+      "id": "p04",
+      "identical_request": false,
+      "changed_fields": [
+        "blocks",
+        "pending",
+        "prefixes",
+        "relations",
+        "shortlist"
+      ],
+      "both_replies": true,
+      "same_groups_and_targets": false,
+      "same_with_states": false
+    },
+    {
+      "id": "p05",
+      "identical_request": false,
+      "changed_fields": [
+        "blocks",
+        "pending",
+        "relations",
+        "shortlist",
+        "warnings"
+      ],
+      "both_replies": true,
+      "same_groups_and_targets": false,
+      "same_with_states": false
+    },
+    {
+      "id": "p06",
+      "identical_request": false,
+      "changed_fields": [
+        "blocks",
+        "pending",
+        "relations",
+        "shortlist"
+      ],
+      "both_replies": true,
+      "same_groups_and_targets": false,
+      "same_with_states": false
+    },
+    {
+      "id": "p07",
+      "identical_request": false,
+      "changed_fields": [
+        "blocks",
+        "pending",
+        "prefixes",
+        "relations",
+        "shortlist",
+        "warnings"
+      ],
+      "both_replies": true,
+      "same_groups_and_targets": false,
+      "same_with_states": false
+    },
+    {
+      "id": "p08",
+      "identical_request": false,
+      "changed_fields": [
+        "prefixes"
+      ],
+      "both_replies": true,
+      "same_groups_and_targets": false,
+      "same_with_states": false
+    },
+    {
+      "id": "p09",
+      "identical_request": false,
+      "changed_fields": [
+        "blocks"
+      ],
+      "both_replies": true,
+      "same_groups_and_targets": true,
+      "same_with_states": true
+    },
+    {
+      "id": "p10",
+      "identical_request": false,
+      "changed_fields": [
+        "prefixes"
+      ],
+      "both_replies": true,
+      "same_groups_and_targets": false,
+      "same_with_states": false
+    },
+    {
+      "id": "p11",
+      "identical_request": false,
+      "changed_fields": [
+        "blocks",
+        "pending",
+        "prefixes",
+        "relations",
+        "shortlist"
+      ],
+      "both_replies": true,
+      "same_groups_and_targets": false,
+      "same_with_states": false
+    },
+    {
+      "id": "p12",
+      "identical_request": false,
+      "changed_fields": [
+        "prefixes"
+      ],
+      "both_replies": true,
+      "same_groups_and_targets": false,
+      "same_with_states": false
+    },
+    {
+      "id": "p13",
+      "identical_request": false,
+      "changed_fields": [
+        "blocks",
+        "pending",
+        "prefixes",
+        "relations",
+        "shortlist"
+      ],
+      "both_replies": true,
+      "same_groups_and_targets": false,
+      "same_with_states": false
+    },
+    {
+      "id": "p14",
+      "identical_request": true,
+      "changed_fields": [],
+      "both_replies": true,
+      "same_groups_and_targets": true,
+      "same_with_states": true
+    },
+    {
+      "id": "p15",
+      "identical_request": false,
+      "changed_fields": [
+        "prefixes"
+      ],
+      "both_replies": true,
+      "same_groups_and_targets": true,
+      "same_with_states": true
+    }
+  ],
+  "items": [
+    {
+      "id": "p01",
+      "span": [
+        0,
+        68
+      ],
+      "left": {
+        "blocks": [
+          "b1"
+        ],
+        "targets": [
+          "parameter.0",
+          "parameter.1",
+          "parameter.2",
+          "parameter.3"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "right": {
+        "blocks": [
+          "b1"
+        ],
+        "targets": [
+          "parameter.0",
+          "parameter.1",
+          "parameter.2",
+          "parameter.3"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "comparison": "identical",
+      "shape": "1:1",
+      "same_states": true,
+      "fully_matched": true
+    },
+    {
+      "id": "p01",
+      "span": [
+        68,
+        77
+      ],
+      "left": {
+        "blocks": [
+          "b2"
+        ],
+        "targets": [
+          "parameter.4"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "right": {
+        "blocks": [
+          "b2"
+        ],
+        "targets": [
+          "parameter.4"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "comparison": "identical",
+      "shape": "1:1",
+      "same_states": true,
+      "fully_matched": true
+    },
+    {
+      "id": "p01",
+      "span": [
+        81,
+        139
+      ],
+      "left": {
+        "blocks": [
+          "b3"
+        ],
+        "targets": [
+          "A"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "right": {
+        "blocks": [
+          "b3"
+        ],
+        "targets": [
+          "A"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "comparison": "identical",
+      "shape": "1:1",
+      "same_states": true,
+      "fully_matched": true
+    },
+    {
+      "id": "p01",
+      "span": [
+        139,
+        241
+      ],
+      "left": {
+        "blocks": [
+          "b4"
+        ],
+        "targets": [
+          "E",
+          "F",
+          "G",
+          "^D"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "right": {
+        "blocks": [
+          "b4"
+        ],
+        "targets": [
+          "E",
+          "F",
+          "G",
+          "^D"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "comparison": "identical",
+      "shape": "1:1",
+      "same_states": true,
+      "fully_matched": true
+    },
+    {
+      "id": "p01",
+      "span": [
+        241,
+        325
+      ],
+      "left": {
+        "blocks": [
+          "b5"
+        ],
+        "targets": [
+          "J"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "right": {
+        "blocks": [
+          "b5"
+        ],
+        "targets": [
+          "J"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "comparison": "identical",
+      "shape": "1:1",
+      "same_states": true,
+      "fully_matched": true
+    },
+    {
+      "id": "p01",
+      "span": [
+        325,
+        409
+      ],
+      "left": {
+        "blocks": [
+          "b6"
+        ],
+        "targets": [
+          "P",
+          "Q",
+          "R",
+          "^O"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "right": {
+        "blocks": [
+          "b6",
+          "b7"
+        ],
+        "targets": [
+          "P",
+          "Q",
+          "R",
+          "^O"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "comparison": "identical",
+      "shape": "1:2",
+      "same_states": true,
+      "fully_matched": true
+    },
+    {
+      "id": "p01",
+      "span": [
+        409,
+        446
+      ],
+      "left": {
+        "blocks": [
+          "b7"
+        ],
+        "targets": [
+          "S"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "right": {
+        "blocks": [
+          "b8"
+        ],
+        "targets": [
+          "S"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "comparison": "identical",
+      "shape": "1:1",
+      "same_states": true,
+      "fully_matched": true
+    },
+    {
+      "id": "p02",
+      "span": [
+        0,
+        27
+      ],
+      "left": {
+        "blocks": [
+          "b1"
+        ],
+        "targets": [
+          "parameter.0",
+          "parameter.1",
+          "parameter.2",
+          "parameter.3"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "right": {
+        "blocks": [
+          "b1"
+        ],
+        "targets": [
+          "parameter.0",
+          "parameter.1",
+          "parameter.2",
+          "parameter.3"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "comparison": "identical",
+      "shape": "1:1",
+      "same_states": true,
+      "fully_matched": true
+    },
+    {
+      "id": "p02",
+      "span": [
+        27,
+        60
+      ],
+      "left": {
+        "blocks": [
+          "b2"
+        ],
+        "targets": [
+          "parameter.4",
+          "parameter.5",
+          "parameter.8",
+          "parameter.9"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "right": {
+        "blocks": [
+          "b2"
+        ],
+        "targets": [
+          "parameter.4",
+          "parameter.5",
+          "parameter.8",
+          "parameter.9"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "comparison": "identical",
+      "shape": "1:1",
+      "same_states": true,
+      "fully_matched": true
+    },
+    {
+      "id": "p02",
+      "span": [
+        60,
+        96
+      ],
+      "left": {
+        "blocks": [
+          "b3"
+        ],
+        "targets": [
+          "parameter.10",
+          "parameter.11",
+          "parameter.6",
+          "parameter.7"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "right": {
+        "blocks": [
+          "b3"
+        ],
+        "targets": [
+          "parameter.10",
+          "parameter.11",
+          "parameter.6",
+          "parameter.7"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "comparison": "identical",
+      "shape": "1:1",
+      "same_states": true,
+      "fully_matched": true
+    },
+    {
+      "id": "p02",
+      "span": [
+        96,
+        120
+      ],
+      "left": {
+        "blocks": [
+          "b4"
+        ],
+        "targets": [
+          "parameter.12"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "right": {
+        "blocks": [
+          "b4"
+        ],
+        "targets": [
+          "parameter.12"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "comparison": "identical",
+      "shape": "1:1",
+      "same_states": true,
+      "fully_matched": true
+    },
+    {
+      "id": "p02",
+      "span": [
+        120,
+        149
+      ],
+      "left": {
+        "blocks": [
+          "b5"
+        ],
+        "targets": [
+          "parameter.13"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "right": {
+        "blocks": [
+          "b5"
+        ],
+        "targets": [
+          "parameter.13"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "comparison": "identical",
+      "shape": "1:1",
+      "same_states": true,
+      "fully_matched": true
+    },
+    {
+      "id": "p02",
+      "span": [
+        149,
+        185
+      ],
+      "left": {
+        "blocks": [
+          "b6"
+        ],
+        "targets": [
+          "A"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "right": {
+        "blocks": [
+          "b6"
+        ],
+        "targets": [
+          "A"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "comparison": "identical",
+      "shape": "1:1",
+      "same_states": true,
+      "fully_matched": true
+    },
+    {
+      "id": "p03",
+      "span": [
+        0,
+        22
+      ],
+      "left": {
+        "blocks": [
+          "b1"
+        ],
+        "targets": [
+          "parameter.1"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "right": {
+        "blocks": [
+          "b1"
+        ],
+        "targets": [
+          "parameter.0",
+          "parameter.1"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "comparison": "different",
+      "shape": "1:1",
+      "same_states": true,
+      "fully_matched": true
+    },
+    {
+      "id": "p03",
+      "span": [
+        26,
+        66
+      ],
+      "left": {
+        "blocks": [
+          "b2"
+        ],
+        "targets": [
+          "B"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "right": {
+        "blocks": [
+          "b2"
+        ],
+        "targets": [
+          "B"
+        ],
+        "crossing": [],
+        "states": [
+          "partial"
+        ]
+      },
+      "comparison": "identical",
+      "shape": "1:1",
+      "same_states": false,
+      "fully_matched": false
+    },
+    {
+      "id": "p03",
+      "span": [
+        66,
+        108
+      ],
+      "left": {
+        "blocks": [
+          "b3"
+        ],
+        "targets": [
+          "^A"
+        ],
+        "crossing": [
+          "b4",
+          "b5"
+        ],
+        "states": [
+          "matched"
+        ]
+      },
+      "right": {
+        "blocks": [
+          "b3"
+        ],
+        "targets": [
+          "C",
+          "^A"
+        ],
+        "crossing": [
+          "b4",
+          "b5"
+        ],
+        "states": [
+          "matched"
+        ]
+      },
+      "comparison": "crossing",
+      "shape": "1:1",
+      "same_states": true,
+      "fully_matched": true
+    },
+    {
+      "id": "p03",
+      "span": [
+        108,
+        198
+      ],
+      "left": {
+        "blocks": [
+          "b4"
+        ],
+        "targets": [
+          "^A"
+        ],
+        "crossing": [
+          "b3",
+          "b5"
+        ],
+        "states": [
+          "matched"
+        ]
+      },
+      "right": {
+        "blocks": [
+          "b4"
+        ],
+        "targets": [
+          "C",
+          "^A"
+        ],
+        "crossing": [
+          "b3",
+          "b5"
+        ],
+        "states": [
+          "matched"
+        ]
+      },
+      "comparison": "crossing",
+      "shape": "1:1",
+      "same_states": true,
+      "fully_matched": true
+    },
+    {
+      "id": "p03",
+      "span": [
+        198,
+        219
+      ],
+      "left": {
+        "blocks": [
+          "b5"
+        ],
+        "targets": [
+          "^A"
+        ],
+        "crossing": [
+          "b3",
+          "b4"
+        ],
+        "states": [
+          "matched"
+        ]
+      },
+      "right": {
+        "blocks": [
+          "b5"
+        ],
+        "targets": [
+          "C",
+          "^A"
+        ],
+        "crossing": [
+          "b3",
+          "b4"
+        ],
+        "states": [
+          "matched"
+        ]
+      },
+      "comparison": "crossing",
+      "shape": "1:1",
+      "same_states": true,
+      "fully_matched": true
+    },
+    {
+      "id": "p03",
+      "span": [
+        219,
+        240
+      ],
+      "left": {
+        "blocks": [
+          "b6"
+        ],
+        "targets": [
+          "D"
+        ],
+        "crossing": [
+          "b7",
+          "b8"
+        ],
+        "states": [
+          "partial"
+        ]
+      },
+      "right": {
+        "blocks": [
+          "b6"
+        ],
+        "targets": [
+          "D"
+        ],
+        "crossing": [
+          "b7",
+          "b8"
+        ],
+        "states": [
+          "partial"
+        ]
+      },
+      "comparison": "crossing",
+      "shape": "1:1",
+      "same_states": true,
+      "fully_matched": false
+    },
+    {
+      "id": "p03",
+      "span": [
+        240,
+        259
+      ],
+      "left": {
+        "blocks": [
+          "b7"
+        ],
+        "targets": [
+          "D"
+        ],
+        "crossing": [
+          "b6",
+          "b8"
+        ],
+        "states": [
+          "partial"
+        ]
+      },
+      "right": {
+        "blocks": [
+          "b7"
+        ],
+        "targets": [
+          "D"
+        ],
+        "crossing": [
+          "b6",
+          "b8"
+        ],
+        "states": [
+          "partial"
+        ]
+      },
+      "comparison": "crossing",
+      "shape": "1:1",
+      "same_states": true,
+      "fully_matched": false
+    },
+    {
+      "id": "p03",
+      "span": [
+        259,
+        282
+      ],
+      "left": {
+        "blocks": [
+          "b8"
+        ],
+        "targets": [
+          "D"
+        ],
+        "crossing": [
+          "b6",
+          "b7"
+        ],
+        "states": [
+          "partial"
+        ]
+      },
+      "right": {
+        "blocks": [
+          "b8"
+        ],
+        "targets": [
+          "D"
+        ],
+        "crossing": [
+          "b6",
+          "b7"
+        ],
+        "states": [
+          "partial"
+        ]
+      },
+      "comparison": "crossing",
+      "shape": "1:1",
+      "same_states": true,
+      "fully_matched": false
+    },
+    {
+      "id": "p04",
+      "span": [
+        0,
+        35
+      ],
+      "left": {
+        "blocks": [
+          "b1"
+        ],
+        "targets": [
+          "parameter.0",
+          "parameter.1",
+          "parameter.2",
+          "parameter.3"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "right": {
+        "blocks": [
+          "b1"
+        ],
+        "targets": [
+          "parameter.0",
+          "parameter.1",
+          "parameter.2",
+          "parameter.3"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "comparison": "identical",
+      "shape": "1:1",
+      "same_states": true,
+      "fully_matched": true
+    },
+    {
+      "id": "p04",
+      "span": [
+        35,
+        52
+      ],
+      "left": {
+        "blocks": [
+          "b2"
+        ],
+        "targets": [
+          "parameter.4"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "right": {
+        "blocks": [
+          "b2"
+        ],
+        "targets": [
+          "parameter.4"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "comparison": "identical",
+      "shape": "1:1",
+      "same_states": true,
+      "fully_matched": true
+    },
+    {
+      "id": "p04",
+      "span": [
+        52,
+        80
+      ],
+      "left": {
+        "blocks": [
+          "b3"
+        ],
+        "targets": [
+          "^A",
+          "parameter.5"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "right": {
+        "blocks": [
+          "b3"
+        ],
+        "targets": [
+          "^A",
+          "parameter.5"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "comparison": "identical",
+      "shape": "1:1",
+      "same_states": true,
+      "fully_matched": true
+    },
+    {
+      "id": "p04",
+      "span": [
+        80,
+        134
+      ],
+      "left": {
+        "blocks": [
+          "b4"
+        ],
+        "targets": [
+          "parameter.6"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "right": {
+        "blocks": [
+          "b4"
+        ],
+        "targets": [
+          "parameter.6"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "comparison": "identical",
+      "shape": "1:1",
+      "same_states": true,
+      "fully_matched": true
+    },
+    {
+      "id": "p04",
+      "span": [
+        138,
+        166
+      ],
+      "left": {
+        "blocks": [
+          "b5"
+        ],
+        "targets": [
+          "F",
+          "^B"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "right": {
+        "blocks": [
+          "b5"
+        ],
+        "targets": [
+          "F",
+          "^B"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "comparison": "identical",
+      "shape": "1:1",
+      "same_states": true,
+      "fully_matched": true
+    },
+    {
+      "id": "p04",
+      "span": [
+        166,
+        221
+      ],
+      "left": {
+        "blocks": [
+          "b6"
+        ],
+        "targets": [
+          "C"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "right": {
+        "blocks": [
+          "b6",
+          "b7"
+        ],
+        "targets": [
+          "C",
+          "D"
+        ],
+        "crossing": [],
+        "states": [
+          "matched",
+          "partial"
+        ]
+      },
+      "comparison": "different",
+      "shape": "1:2",
+      "same_states": false,
+      "fully_matched": false
+    },
+    {
+      "id": "p04",
+      "span": [
+        221,
+        259
+      ],
+      "left": {
+        "blocks": [
+          "b7"
+        ],
+        "targets": [
+          "D"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "right": {
+        "blocks": [
+          "b8"
+        ],
+        "targets": [
+          "D"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "comparison": "identical",
+      "shape": "1:1",
+      "same_states": true,
+      "fully_matched": true
+    },
+    {
+      "id": "p04",
+      "span": [
+        259,
+        283
+      ],
+      "left": {
+        "blocks": [
+          "b8"
+        ],
+        "targets": [
+          "E"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "right": {
+        "blocks": [
+          "b9"
+        ],
+        "targets": [
+          "E"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "comparison": "identical",
+      "shape": "1:1",
+      "same_states": true,
+      "fully_matched": true
+    },
+    {
+      "id": "p05",
+      "span": [
+        0,
+        58
+      ],
+      "left": {
+        "blocks": [
+          "b1"
+        ],
+        "targets": [
+          "B",
+          "^A"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "right": {
+        "blocks": [
+          "b1"
+        ],
+        "targets": [
+          "B",
+          "^A"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "comparison": "identical",
+      "shape": "1:1",
+      "same_states": true,
+      "fully_matched": true
+    },
+    {
+      "id": "p05",
+      "span": [
+        58,
+        74
+      ],
+      "left": {
+        "blocks": [
+          "b2"
+        ],
+        "targets": [
+          "D"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "right": {
+        "blocks": [
+          "b2"
+        ],
+        "targets": [
+          "D"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "comparison": "identical",
+      "shape": "1:1",
+      "same_states": true,
+      "fully_matched": true
+    },
+    {
+      "id": "p05",
+      "span": [
+        74,
+        131
+      ],
+      "left": {
+        "blocks": [
+          "b3"
+        ],
+        "targets": [
+          "F"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "right": {
+        "blocks": [
+          "b3",
+          "b4"
+        ],
+        "targets": [
+          "F"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "comparison": "identical",
+      "shape": "1:2",
+      "same_states": true,
+      "fully_matched": true
+    },
+    {
+      "id": "p06",
+      "span": [
+        0,
+        198
+      ],
+      "left": {
+        "blocks": [
+          "b1"
+        ],
+        "targets": [
+          "parameter.0",
+          "parameter.1",
+          "parameter.2",
+          "parameter.3",
+          "parameter.4",
+          "parameter.5"
+        ],
+        "crossing": [],
+        "states": [
+          "partial"
+        ]
+      },
+      "right": {
+        "blocks": [
+          "b1",
+          "b2"
+        ],
+        "targets": [
+          "parameter.0",
+          "parameter.1",
+          "parameter.2",
+          "parameter.3",
+          "parameter.4",
+          "parameter.5"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "comparison": "identical",
+      "shape": "1:2",
+      "same_states": false,
+      "fully_matched": false
+    },
+    {
+      "id": "p06",
+      "span": [
+        198,
+        236
+      ],
+      "left": {
+        "blocks": [
+          "b2"
+        ],
+        "targets": [
+          "A"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "right": {
+        "blocks": [
+          "b3"
+        ],
+        "targets": [
+          "A"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "comparison": "identical",
+      "shape": "1:1",
+      "same_states": true,
+      "fully_matched": true
+    },
+    {
+      "id": "p06",
+      "span": [
+        236,
+        276
+      ],
+      "left": {
+        "blocks": [
+          "b3"
+        ],
+        "targets": [
+          "D"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "right": {
+        "blocks": [
+          "b4"
+        ],
+        "targets": [
+          "D"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "comparison": "identical",
+      "shape": "1:1",
+      "same_states": true,
+      "fully_matched": true
+    },
+    {
+      "id": "p06",
+      "span": [
+        276,
+        307
+      ],
+      "left": {
+        "blocks": [
+          "b4"
+        ],
+        "targets": [
+          "D",
+          "parameter.5"
+        ],
+        "crossing": [],
+        "states": [
+          "partial"
+        ]
+      },
+      "right": {
+        "blocks": [
+          "b5"
+        ],
+        "targets": [
+          "D",
+          "parameter.3",
+          "parameter.5"
+        ],
+        "crossing": [],
+        "states": [
+          "partial"
+        ]
+      },
+      "comparison": "different",
+      "shape": "1:1",
+      "same_states": true,
+      "fully_matched": false
+    },
+    {
+      "id": "p07",
+      "span": [
+        0,
+        42
+      ],
+      "left": {
+        "blocks": [
+          "b1"
+        ],
+        "targets": [
+          "parameter.0"
+        ],
+        "crossing": [],
+        "states": [
+          "partial"
+        ]
+      },
+      "right": {
+        "blocks": [
+          "b1"
+        ],
+        "targets": [
+          "parameter.0"
+        ],
+        "crossing": [],
+        "states": [
+          "partial"
+        ]
+      },
+      "comparison": "identical",
+      "shape": "1:1",
+      "same_states": true,
+      "fully_matched": false
+    },
+    {
+      "id": "p07",
+      "span": [
+        46,
+        89
+      ],
+      "left": {
+        "blocks": [
+          "b2"
+        ],
+        "targets": [
+          "A"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "right": {
+        "blocks": [
+          "b2"
+        ],
+        "targets": [
+          "A"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "comparison": "identical",
+      "shape": "1:1",
+      "same_states": true,
+      "fully_matched": true
+    },
+    {
+      "id": "p07",
+      "span": [
+        89,
+        147
+      ],
+      "left": {
+        "blocks": [
+          "b3"
+        ],
+        "targets": [
+          "B"
+        ],
+        "crossing": [],
+        "states": [
+          "partial"
+        ]
+      },
+      "right": {
+        "blocks": [
+          "b3"
+        ],
+        "targets": [
+          "B"
+        ],
+        "crossing": [
+          "b4",
+          "b5",
+          "b6"
+        ],
+        "states": [
+          "partial"
+        ]
+      },
+      "comparison": "crossing",
+      "shape": "1:1",
+      "same_states": true,
+      "fully_matched": false
+    },
+    {
+      "id": "p07",
+      "span": [
+        147,
+        181
+      ],
+      "left": {
+        "blocks": [
+          "b4"
+        ],
+        "targets": [
+          "B"
+        ],
+        "crossing": [],
+        "states": [
+          "partial"
+        ]
+      },
+      "right": {
+        "blocks": [
+          "b4"
+        ],
+        "targets": [
+          "B"
+        ],
+        "crossing": [
+          "b3",
+          "b5",
+          "b6"
+        ],
+        "states": [
+          "partial"
+        ]
+      },
+      "comparison": "crossing",
+      "shape": "1:1",
+      "same_states": true,
+      "fully_matched": false
+    },
+    {
+      "id": "p07",
+      "span": [
+        181,
+        276
+      ],
+      "left": {
+        "blocks": [
+          "b5"
+        ],
+        "targets": [
+          "B"
+        ],
+        "crossing": [],
+        "states": [
+          "partial"
+        ]
+      },
+      "right": {
+        "blocks": [
+          "b5",
+          "b6"
+        ],
+        "targets": [
+          "B"
+        ],
+        "crossing": [
+          "b3",
+          "b4"
+        ],
+        "states": [
+          "partial"
+        ]
+      },
+      "comparison": "crossing",
+      "shape": "1:2",
+      "same_states": true,
+      "fully_matched": false
+    },
+    {
+      "id": "p07",
+      "span": [
+        276,
+        314
+      ],
+      "left": {
+        "blocks": [
+          "b6"
+        ],
+        "targets": [
+          "C"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "right": {
+        "blocks": [
+          "b7"
+        ],
+        "targets": [
+          "C"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "comparison": "identical",
+      "shape": "1:1",
+      "same_states": true,
+      "fully_matched": true
+    },
+    {
+      "id": "p08",
+      "span": [
+        0,
+        49
+      ],
+      "left": {
+        "blocks": [
+          "b1"
+        ],
+        "targets": [
+          "parameter.0"
+        ],
+        "crossing": [],
+        "states": [
+          "partial"
+        ]
+      },
+      "right": {
+        "blocks": [
+          "b1"
+        ],
+        "targets": [
+          "parameter.0"
+        ],
+        "crossing": [],
+        "states": [
+          "partial"
+        ]
+      },
+      "comparison": "identical",
+      "shape": "1:1",
+      "same_states": true,
+      "fully_matched": false
+    },
+    {
+      "id": "p08",
+      "span": [
+        49,
+        105
+      ],
+      "left": {
+        "blocks": [
+          "b2"
+        ],
+        "targets": [],
+        "crossing": [],
+        "states": [
+          "undetermined"
+        ]
+      },
+      "right": {
+        "blocks": [
+          "b2"
+        ],
+        "targets": [
+          "^A",
+          "^B"
+        ],
+        "crossing": [
+          "b3"
+        ],
+        "states": [
+          "partial"
+        ]
+      },
+      "comparison": "crossing",
+      "shape": "1:1",
+      "same_states": false,
+      "fully_matched": false
+    },
+    {
+      "id": "p08",
+      "span": [
+        109,
+        172
+      ],
+      "left": {
+        "blocks": [
+          "b3"
+        ],
+        "targets": [
+          "^A",
+          "^B"
+        ],
+        "crossing": [],
+        "states": [
+          "partial"
+        ]
+      },
+      "right": {
+        "blocks": [
+          "b3"
+        ],
+        "targets": [
+          "^A",
+          "^B"
+        ],
+        "crossing": [
+          "b2"
+        ],
+        "states": [
+          "partial"
+        ]
+      },
+      "comparison": "crossing",
+      "shape": "1:1",
+      "same_states": true,
+      "fully_matched": false
+    },
+    {
+      "id": "p08",
+      "span": [
+        172,
+        207
+      ],
+      "left": {
+        "blocks": [
+          "b4"
+        ],
+        "targets": [
+          "C"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "right": {
+        "blocks": [
+          "b4"
+        ],
+        "targets": [
+          "C"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "comparison": "identical",
+      "shape": "1:1",
+      "same_states": true,
+      "fully_matched": true
+    },
+    {
+      "id": "p09",
+      "span": [
+        0,
+        119
+      ],
+      "left": {
+        "blocks": [
+          "b1"
+        ],
+        "targets": [
+          "A"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "right": {
+        "blocks": [
+          "b1"
+        ],
+        "targets": [
+          "A"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "comparison": "identical",
+      "shape": "1:1",
+      "same_states": true,
+      "fully_matched": true
+    },
+    {
+      "id": "p10",
+      "span": [
+        0,
+        28
+      ],
+      "left": {
+        "blocks": [
+          "b1"
+        ],
+        "targets": [
+          "parameter.0",
+          "parameter.2",
+          "parameter.3"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "right": {
+        "blocks": [
+          "b1"
+        ],
+        "targets": [
+          "parameter.0",
+          "parameter.2",
+          "parameter.3"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "comparison": "identical",
+      "shape": "1:1",
+      "same_states": true,
+      "fully_matched": true
+    },
+    {
+      "id": "p10",
+      "span": [
+        28,
+        60
+      ],
+      "left": {
+        "blocks": [
+          "b2"
+        ],
+        "targets": [
+          "parameter.1",
+          "parameter.5",
+          "parameter.6",
+          "parameter.7"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "right": {
+        "blocks": [
+          "b2"
+        ],
+        "targets": [
+          "parameter.1",
+          "parameter.4",
+          "parameter.5",
+          "parameter.6",
+          "parameter.7"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "comparison": "different",
+      "shape": "1:1",
+      "same_states": true,
+      "fully_matched": true
+    },
+    {
+      "id": "p10",
+      "span": [
+        64,
+        70
+      ],
+      "left": {
+        "blocks": [
+          "b3"
+        ],
+        "targets": [
+          "A"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "right": {
+        "blocks": [
+          "b3"
+        ],
+        "targets": [
+          "A"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "comparison": "identical",
+      "shape": "1:1",
+      "same_states": true,
+      "fully_matched": true
+    },
+    {
+      "id": "p10",
+      "span": [
+        70,
+        150
+      ],
+      "left": {
+        "blocks": [
+          "b4"
+        ],
+        "targets": [
+          "C",
+          "^B"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "right": {
+        "blocks": [
+          "b4"
+        ],
+        "targets": [
+          "C",
+          "^B"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "comparison": "identical",
+      "shape": "1:1",
+      "same_states": true,
+      "fully_matched": true
+    },
+    {
+      "id": "p10",
+      "span": [
+        150,
+        184
+      ],
+      "left": {
+        "blocks": [
+          "b5"
+        ],
+        "targets": [
+          "F"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "right": {
+        "blocks": [
+          "b5"
+        ],
+        "targets": [
+          "F"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "comparison": "identical",
+      "shape": "1:1",
+      "same_states": true,
+      "fully_matched": true
+    },
+    {
+      "id": "p11",
+      "span": [
+        0,
+        70
+      ],
+      "left": {
+        "blocks": [
+          "b1"
+        ],
+        "targets": [
+          "A",
+          "parameter.1",
+          "parameter.3",
+          "parameter.4"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "right": {
+        "blocks": [
+          "b1",
+          "b2"
+        ],
+        "targets": [
+          "A",
+          "parameter.1",
+          "parameter.3",
+          "parameter.4"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "comparison": "identical",
+      "shape": "1:2",
+      "same_states": true,
+      "fully_matched": true
+    },
+    {
+      "id": "p11",
+      "span": [
+        70,
+        94
+      ],
+      "left": {
+        "blocks": [
+          "b2"
+        ],
+        "targets": [
+          "B"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "right": {
+        "blocks": [
+          "b3"
+        ],
+        "targets": [
+          "B"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "comparison": "identical",
+      "shape": "1:1",
+      "same_states": true,
+      "fully_matched": true
+    },
+    {
+      "id": "p11",
+      "span": [
+        94,
+        163
+      ],
+      "left": {
+        "blocks": [
+          "b3"
+        ],
+        "targets": [
+          "C"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "right": {
+        "blocks": [
+          "b4"
+        ],
+        "targets": [
+          "C"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "comparison": "identical",
+      "shape": "1:1",
+      "same_states": true,
+      "fully_matched": true
+    },
+    {
+      "id": "p12",
+      "span": [
+        0,
+        23
+      ],
+      "left": {
+        "blocks": [
+          "b1"
+        ],
+        "targets": [
+          "parameter.0",
+          "parameter.1",
+          "parameter.2",
+          "parameter.3",
+          "parameter.4",
+          "parameter.5"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "right": {
+        "blocks": [
+          "b1"
+        ],
+        "targets": [
+          "parameter.0",
+          "parameter.1",
+          "parameter.4",
+          "parameter.5"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "comparison": "different",
+      "shape": "1:1",
+      "same_states": true,
+      "fully_matched": true
+    },
+    {
+      "id": "p12",
+      "span": [
+        23,
+        41
+      ],
+      "left": {
+        "blocks": [
+          "b2"
+        ],
+        "targets": [
+          "^A"
+        ],
+        "crossing": [
+          "b3",
+          "b4"
+        ],
+        "states": [
+          "matched"
+        ]
+      },
+      "right": {
+        "blocks": [
+          "b2"
+        ],
+        "targets": [
+          "^A"
+        ],
+        "crossing": [
+          "b3",
+          "b4"
+        ],
+        "states": [
+          "matched"
+        ]
+      },
+      "comparison": "crossing",
+      "shape": "1:1",
+      "same_states": true,
+      "fully_matched": true
+    },
+    {
+      "id": "p12",
+      "span": [
+        41,
+        60
+      ],
+      "left": {
+        "blocks": [
+          "b3"
+        ],
+        "targets": [
+          "^A"
+        ],
+        "crossing": [
+          "b2",
+          "b4"
+        ],
+        "states": [
+          "matched"
+        ]
+      },
+      "right": {
+        "blocks": [
+          "b3"
+        ],
+        "targets": [
+          "^A"
+        ],
+        "crossing": [
+          "b2",
+          "b4"
+        ],
+        "states": [
+          "matched"
+        ]
+      },
+      "comparison": "crossing",
+      "shape": "1:1",
+      "same_states": true,
+      "fully_matched": true
+    },
+    {
+      "id": "p12",
+      "span": [
+        60,
+        79
+      ],
+      "left": {
+        "blocks": [
+          "b4"
+        ],
+        "targets": [
+          "^A"
+        ],
+        "crossing": [
+          "b2",
+          "b3"
+        ],
+        "states": [
+          "matched"
+        ]
+      },
+      "right": {
+        "blocks": [
+          "b4"
+        ],
+        "targets": [
+          "^A"
+        ],
+        "crossing": [
+          "b2",
+          "b3"
+        ],
+        "states": [
+          "matched"
+        ]
+      },
+      "comparison": "crossing",
+      "shape": "1:1",
+      "same_states": true,
+      "fully_matched": true
+    },
+    {
+      "id": "p12",
+      "span": [
+        83,
+        113
+      ],
+      "left": {
+        "blocks": [
+          "b5"
+        ],
+        "targets": [
+          "^B"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "right": {
+        "blocks": [
+          "b5"
+        ],
+        "targets": [
+          "^B"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "comparison": "identical",
+      "shape": "1:1",
+      "same_states": true,
+      "fully_matched": true
+    },
+    {
+      "id": "p12",
+      "span": [
+        113,
+        150
+      ],
+      "left": {
+        "blocks": [
+          "b6"
+        ],
+        "targets": [
+          "C"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "right": {
+        "blocks": [
+          "b6"
+        ],
+        "targets": [
+          "C"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "comparison": "identical",
+      "shape": "1:1",
+      "same_states": true,
+      "fully_matched": true
+    },
+    {
+      "id": "p12",
+      "span": [
+        150,
+        180
+      ],
+      "left": {
+        "blocks": [
+          "b7"
+        ],
+        "targets": [
+          "E"
+        ],
+        "crossing": [],
+        "states": [
+          "partial"
+        ]
+      },
+      "right": {
+        "blocks": [
+          "b7"
+        ],
+        "targets": [],
+        "crossing": [],
+        "states": [
+          "undetermined"
+        ]
+      },
+      "comparison": "empty",
+      "shape": "1:1",
+      "same_states": false,
+      "fully_matched": false
+    },
+    {
+      "id": "p12",
+      "span": [
+        180,
+        225
+      ],
+      "left": {
+        "blocks": [
+          "b8"
+        ],
+        "targets": [
+          "F"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "right": {
+        "blocks": [
+          "b8"
+        ],
+        "targets": [
+          "F"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "comparison": "identical",
+      "shape": "1:1",
+      "same_states": true,
+      "fully_matched": true
+    },
+    {
+      "id": "p13",
+      "span": [
+        0,
+        17
+      ],
+      "left": {
+        "blocks": [
+          "b1"
+        ],
+        "targets": [
+          "parameter.0",
+          "parameter.2"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "right": {
+        "blocks": [
+          "b1"
+        ],
+        "targets": [
+          "parameter.0",
+          "parameter.1",
+          "parameter.2"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "comparison": "different",
+      "shape": "1:1",
+      "same_states": true,
+      "fully_matched": true
+    },
+    {
+      "id": "p13",
+      "span": [
+        21,
+        93
+      ],
+      "left": {
+        "blocks": [
+          "b2"
+        ],
+        "targets": [
+          "B",
+          "D",
+          "G",
+          "^A"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "right": {
+        "blocks": [
+          "b2"
+        ],
+        "targets": [
+          "B",
+          "D",
+          "G",
+          "^A"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "comparison": "identical",
+      "shape": "1:1",
+      "same_states": true,
+      "fully_matched": true
+    },
+    {
+      "id": "p13",
+      "span": [
+        93,
+        160
+      ],
+      "left": {
+        "blocks": [
+          "b3"
+        ],
+        "targets": [
+          "^K"
+        ],
+        "crossing": [],
+        "states": [
+          "partial"
+        ]
+      },
+      "right": {
+        "blocks": [
+          "b3"
+        ],
+        "targets": [
+          "^K"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "comparison": "identical",
+      "shape": "1:1",
+      "same_states": false,
+      "fully_matched": false
+    },
+    {
+      "id": "p13",
+      "span": [
+        160,
+        237
+      ],
+      "left": {
+        "blocks": [
+          "b4"
+        ],
+        "targets": [
+          "M"
+        ],
+        "crossing": [],
+        "states": [
+          "partial"
+        ]
+      },
+      "right": {
+        "blocks": [
+          "b4",
+          "b5"
+        ],
+        "targets": [
+          "M"
+        ],
+        "crossing": [],
+        "states": [
+          "matched",
+          "undetermined"
+        ]
+      },
+      "comparison": "identical",
+      "shape": "1:2",
+      "same_states": false,
+      "fully_matched": false
+    },
+    {
+      "id": "p13",
+      "span": [
+        237,
+        294
+      ],
+      "left": {
+        "blocks": [
+          "b5"
+        ],
+        "targets": [
+          "AC"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "right": {
+        "blocks": [
+          "b6"
+        ],
+        "targets": [
+          "AC"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "comparison": "identical",
+      "shape": "1:1",
+      "same_states": true,
+      "fully_matched": true
+    },
+    {
+      "id": "p13",
+      "span": [
+        294,
+        315
+      ],
+      "left": {
+        "blocks": [
+          "b6"
+        ],
+        "targets": [
+          "O"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "right": {
+        "blocks": [
+          "b7"
+        ],
+        "targets": [
+          "O"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "comparison": "identical",
+      "shape": "1:1",
+      "same_states": true,
+      "fully_matched": true
+    },
+    {
+      "id": "p13",
+      "span": [
+        315,
+        337
+      ],
+      "left": {
+        "blocks": [
+          "b7"
+        ],
+        "targets": [
+          "Q",
+          "S",
+          "^L"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "right": {
+        "blocks": [
+          "b8"
+        ],
+        "targets": [
+          "Q",
+          "S",
+          "^L"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "comparison": "identical",
+      "shape": "1:1",
+      "same_states": true,
+      "fully_matched": true
+    },
+    {
+      "id": "p13",
+      "span": [
+        337,
+        355
+      ],
+      "left": {
+        "blocks": [
+          "b8"
+        ],
+        "targets": [
+          "W"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "right": {
+        "blocks": [
+          "b9"
+        ],
+        "targets": [
+          "W"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "comparison": "identical",
+      "shape": "1:1",
+      "same_states": true,
+      "fully_matched": true
+    },
+    {
+      "id": "p13",
+      "span": [
+        355,
+        367
+      ],
+      "left": {
+        "blocks": [
+          "b9"
+        ],
+        "targets": [
+          "X"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "right": {
+        "blocks": [
+          "b10"
+        ],
+        "targets": [
+          "X"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "comparison": "identical",
+      "shape": "1:1",
+      "same_states": true,
+      "fully_matched": true
+    },
+    {
+      "id": "p13",
+      "span": [
+        367,
+        381
+      ],
+      "left": {
+        "blocks": [
+          "b10"
+        ],
+        "targets": [
+          "Z"
+        ],
+        "crossing": [
+          "b11"
+        ],
+        "states": [
+          "matched"
+        ]
+      },
+      "right": {
+        "blocks": [
+          "b11"
+        ],
+        "targets": [
+          "Z"
+        ],
+        "crossing": [
+          "b12"
+        ],
+        "states": [
+          "matched"
+        ]
+      },
+      "comparison": "crossing",
+      "shape": "1:1",
+      "same_states": true,
+      "fully_matched": true
+    },
+    {
+      "id": "p13",
+      "span": [
+        381,
+        390
+      ],
+      "left": {
+        "blocks": [
+          "b11"
+        ],
+        "targets": [
+          "Z"
+        ],
+        "crossing": [
+          "b10"
+        ],
+        "states": [
+          "matched"
+        ]
+      },
+      "right": {
+        "blocks": [
+          "b12"
+        ],
+        "targets": [
+          "Z"
+        ],
+        "crossing": [
+          "b11"
+        ],
+        "states": [
+          "matched"
+        ]
+      },
+      "comparison": "crossing",
+      "shape": "1:1",
+      "same_states": true,
+      "fully_matched": true
+    },
+    {
+      "id": "p14",
+      "span": [
+        0,
+        55
+      ],
+      "left": {
+        "blocks": [
+          "b1"
+        ],
+        "targets": [
+          "A",
+          "parameter.0",
+          "parameter.1",
+          "parameter.2",
+          "parameter.3"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "right": {
+        "blocks": [
+          "b1"
+        ],
+        "targets": [
+          "A",
+          "parameter.0",
+          "parameter.1",
+          "parameter.2",
+          "parameter.3"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "comparison": "identical",
+      "shape": "1:1",
+      "same_states": true,
+      "fully_matched": true
+    },
+    {
+      "id": "p14",
+      "span": [
+        55,
+        113
+      ],
+      "left": {
+        "blocks": [
+          "b2"
+        ],
+        "targets": [
+          "B"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "right": {
+        "blocks": [
+          "b2"
+        ],
+        "targets": [
+          "B"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "comparison": "identical",
+      "shape": "1:1",
+      "same_states": true,
+      "fully_matched": true
+    },
+    {
+      "id": "p15",
+      "span": [
+        0,
+        19
+      ],
+      "left": {
+        "blocks": [
+          "b1"
+        ],
+        "targets": [
+          "parameter.1",
+          "parameter.3",
+          "parameter.4",
+          "parameter.5"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "right": {
+        "blocks": [
+          "b1"
+        ],
+        "targets": [
+          "parameter.1",
+          "parameter.3",
+          "parameter.4",
+          "parameter.5"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "comparison": "identical",
+      "shape": "1:1",
+      "same_states": true,
+      "fully_matched": true
+    },
+    {
+      "id": "p15",
+      "span": [
+        19,
+        31
+      ],
+      "left": {
+        "blocks": [
+          "b2"
+        ],
+        "targets": [
+          "parameter.6"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "right": {
+        "blocks": [
+          "b2"
+        ],
+        "targets": [
+          "parameter.6"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "comparison": "identical",
+      "shape": "1:1",
+      "same_states": true,
+      "fully_matched": true
+    },
+    {
+      "id": "p15",
+      "span": [
+        35,
+        45
+      ],
+      "left": {
+        "blocks": [
+          "b3"
+        ],
+        "targets": [
+          "A"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "right": {
+        "blocks": [
+          "b3"
+        ],
+        "targets": [
+          "A"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "comparison": "identical",
+      "shape": "1:1",
+      "same_states": true,
+      "fully_matched": true
+    },
+    {
+      "id": "p15",
+      "span": [
+        45,
+        132
+      ],
+      "left": {
+        "blocks": [
+          "b4"
+        ],
+        "targets": [
+          "B"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "right": {
+        "blocks": [
+          "b4"
+        ],
+        "targets": [
+          "B"
+        ],
+        "crossing": [],
+        "states": [
+          "matched"
+        ]
+      },
+      "comparison": "identical",
+      "shape": "1:1",
+      "same_states": true,
+      "fully_matched": true
+    }
+  ]
+}

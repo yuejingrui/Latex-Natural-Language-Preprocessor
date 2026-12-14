@@ -1,0 +1,1794 @@
+{
+  "case": {
+    "id": "p06",
+    "round": "A",
+    "title": "浸入 Lie 子群结构的唯一性",
+    "baseline": "v0.8.5-r3",
+    "nl": {
+      "blocks": [
+        {
+          "id": "b1",
+          "role": "condition",
+          "text": "If an abstract subgroup A of a Lie group G has a manifold structure (that is, a second countable locally Euclidean topology together with a differentiable structure) which makes (A,i) into a submanifold of G, where i is the inclusion map,",
+          "subject_from": null,
+          "explanations": [
+            "(that is, a second countable locally Euclidean topology together with a differentiable structure)"
+          ],
+          "introduces_variable": true,
+          "declaration_spans": [
+            "A",
+            "G",
+            "i"
+          ],
+          "sentence": "s1",
+          "span": [
+            0,
+            198
+          ],
+          "source_span": [
+            0,
+            238
+          ],
+          "features": {
+            "symbols": [
+              "A",
+              "G",
+              "i"
+            ],
+            "index_bases": [],
+            "declared": [
+              "A",
+              "G",
+              "i"
+            ],
+            "terms": [
+              "abstract",
+              "countable",
+              "differentiable",
+              "euclidean",
+              "group",
+              "inclusion",
+              "lie",
+              "locally",
+              "makes",
+              "manifold",
+              "map",
+              "second",
+              "structure",
+              "subgroup",
+              "submanifold",
+              "together",
+              "topology"
+            ],
+            "operators": [],
+            "formulas": [],
+            "cues": [
+              "condition"
+            ]
+          }
+        },
+        {
+          "id": "b2",
+          "role": "conclusion",
+          "text": "then it has a unique such manifold structure,",
+          "subject_from": null,
+          "explanations": [],
+          "introduces_variable": false,
+          "declaration_spans": [],
+          "sentence": "s1",
+          "span": [
+            198,
+            236
+          ],
+          "source_span": [
+            239,
+            284
+          ],
+          "features": {
+            "symbols": [],
+            "index_bases": [],
+            "declared": [],
+            "terms": [
+              "manifold",
+              "structure",
+              "unique"
+            ],
+            "operators": [],
+            "formulas": [],
+            "cues": [
+              "unique",
+              "result"
+            ]
+          }
+        },
+        {
+          "id": "b3",
+          "role": "conclusion",
+          "text": "and in this manifold structure, A is a Lie group,",
+          "subject_from": null,
+          "explanations": [],
+          "introduces_variable": false,
+          "declaration_spans": [],
+          "sentence": "s1",
+          "span": [
+            236,
+            276
+          ],
+          "source_span": [
+            285,
+            334
+          ],
+          "features": {
+            "symbols": [
+              "A"
+            ],
+            "index_bases": [],
+            "declared": [],
+            "terms": [
+              "group",
+              "lie",
+              "manifold",
+              "structure"
+            ],
+            "operators": [],
+            "formulas": [],
+            "cues": []
+          }
+        },
+        {
+          "id": "b4",
+          "role": "conclusion",
+          "text": "and hence (A,i) is a Lie subgroup of G.",
+          "subject_from": null,
+          "explanations": [],
+          "introduces_variable": false,
+          "declaration_spans": [],
+          "sentence": "s1",
+          "span": [
+            276,
+            307
+          ],
+          "source_span": [
+            335,
+            374
+          ],
+          "features": {
+            "symbols": [
+              "A",
+              "G",
+              "i"
+            ],
+            "index_bases": [],
+            "declared": [],
+            "terms": [
+              "lie",
+              "subgroup"
+            ],
+            "operators": [],
+            "formulas": [],
+            "cues": [
+              "result"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "id": "r1",
+          "kind": "and",
+          "args": [
+            "b2",
+            "b3"
+          ],
+          "within": null
+        },
+        {
+          "id": "r2",
+          "kind": "implies",
+          "args": [
+            "b1",
+            "r1"
+          ],
+          "within": null
+        },
+        {
+          "id": "r3",
+          "kind": "implies",
+          "args": [
+            "b3",
+            "b4"
+          ],
+          "within": null
+        }
+      ],
+      "warnings": [],
+      "prefixes": {
+        "s1": ""
+      },
+      "source": "If an abstract subgroup A of a Lie group G has a manifold structure (that is, a second countable locally Euclidean topology together with a differentiable structure) which makes (A,i) into a submanifold of G, where i is the inclusion map, then it has a unique such manifold structure, and in this manifold structure, A is a Lie group, and hence (A,i) is a Lie subgroup of G.",
+      "issues": []
+    },
+    "views": {
+      "original": {
+        "view": "original",
+        "formula": "and(A, D)",
+        "roots": [
+          "A",
+          "D"
+        ],
+        "catalog": {
+          "parameter.0": {
+            "kind": "outer",
+            "role": "declaration",
+            "text": "G : SmoothManifold",
+            "expression": "SmoothManifold",
+            "units": [
+              "parameter.0"
+            ],
+            "paths": [
+              "parameter.0"
+            ],
+            "scope": [],
+            "refs": [],
+            "binders": [
+              "parameter.0"
+            ],
+            "within": null,
+            "predicate": "ReferenceDataset15.SmoothManifold",
+            "children": [],
+            "mode": "type_or_context",
+            "features": {
+              "symbols": [
+                "G"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "manifold",
+                "smooth"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": []
+            },
+            "names": [
+              "G"
+            ]
+          },
+          "parameter.1": {
+            "kind": "outer",
+            "role": "declaration",
+            "text": "实例 1 : Group G.carrier",
+            "expression": "Group G.carrier",
+            "units": [
+              "parameter.1"
+            ],
+            "paths": [
+              "parameter.1"
+            ],
+            "scope": [],
+            "refs": [
+              "parameter.0"
+            ],
+            "binders": [
+              "parameter.1"
+            ],
+            "within": null,
+            "predicate": "Group",
+            "children": [],
+            "mode": "type_or_context",
+            "features": {
+              "symbols": [
+                "G"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "carrier",
+                "group",
+                "实例"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": []
+            },
+            "names": [
+              "G",
+              "实例 1"
+            ]
+          },
+          "parameter.2": {
+            "kind": "outer",
+            "role": "condition",
+            "text": "实例 2 : LieGroup (model G.dim) ∞ G.carrier",
+            "expression": "LieGroup (model G.dim) ∞ G.carrier",
+            "units": [
+              "parameter.2"
+            ],
+            "paths": [
+              "parameter.2"
+            ],
+            "scope": [],
+            "refs": [
+              "parameter.0",
+              "parameter.1"
+            ],
+            "binders": [
+              "parameter.2"
+            ],
+            "within": null,
+            "predicate": "LieGroup",
+            "children": [],
+            "mode": "type_or_context",
+            "features": {
+              "symbols": [
+                "G"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "carrier",
+                "dim",
+                "group",
+                "lie",
+                "model",
+                "实例"
+              ],
+              "operators": [
+                "∞"
+              ],
+              "formulas": [
+                "实例 2 : LieGroup (model G.dim) ∞ G.carrier"
+              ],
+              "cues": []
+            },
+            "names": [
+              "G",
+              "实例 1",
+              "实例 2"
+            ]
+          },
+          "parameter.3": {
+            "kind": "outer",
+            "role": "declaration",
+            "text": "A : Subgroup G.carrier",
+            "expression": "Subgroup G.carrier",
+            "units": [
+              "parameter.3"
+            ],
+            "paths": [
+              "parameter.3"
+            ],
+            "scope": [],
+            "refs": [
+              "parameter.0",
+              "parameter.1"
+            ],
+            "binders": [
+              "parameter.3"
+            ],
+            "within": null,
+            "predicate": "Subgroup",
+            "children": [],
+            "mode": "type_or_context",
+            "features": {
+              "symbols": [
+                "G"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "carrier",
+                "subgroup"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": []
+            },
+            "names": [
+              "G",
+              "实例 1",
+              "A"
+            ]
+          },
+          "parameter.4": {
+            "kind": "outer",
+            "role": "declaration",
+            "text": "S : ManifoldOn ↥A",
+            "expression": "ManifoldOn ↥A",
+            "units": [
+              "parameter.4"
+            ],
+            "paths": [
+              "parameter.4"
+            ],
+            "scope": [],
+            "refs": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.3"
+            ],
+            "binders": [
+              "parameter.4"
+            ],
+            "within": null,
+            "predicate": "ReferenceDataset15.ManifoldOn",
+            "children": [],
+            "mode": "type_or_context",
+            "features": {
+              "symbols": [
+                "S"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "manifold"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": []
+            },
+            "names": [
+              "G",
+              "实例 1",
+              "A",
+              "S"
+            ]
+          },
+          "parameter.5": {
+            "kind": "outer",
+            "role": "condition",
+            "text": "hS : Immersion S.manifold G (subsetInclusion G (↑A) S)",
+            "expression": "Immersion S.manifold G (subsetInclusion G (↑A) S)",
+            "units": [
+              "parameter.5"
+            ],
+            "paths": [
+              "parameter.5"
+            ],
+            "scope": [],
+            "refs": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.3",
+              "parameter.4"
+            ],
+            "binders": [
+              "parameter.5"
+            ],
+            "within": null,
+            "predicate": "ReferenceDataset15.Immersion",
+            "children": [],
+            "mode": "type_or_context",
+            "features": {
+              "symbols": [
+                "G",
+                "S"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "immersion",
+                "inclusion",
+                "manifold",
+                "subset"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": []
+            },
+            "names": [
+              "G",
+              "实例 1",
+              "A",
+              "S",
+              "hS"
+            ]
+          },
+          "B": {
+            "kind": "atom",
+            "role": "condition",
+            "within": "A",
+            "refs": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.3",
+              "goal.0.binder"
+            ],
+            "scope": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "parameter.3",
+              "parameter.4",
+              "parameter.5",
+              "goal.0.binder"
+            ],
+            "binders": [],
+            "paths": [
+              "goal.0.body.premise"
+            ],
+            "predicate": "ReferenceDataset15.Immersion",
+            "children": [],
+            "body": null,
+            "value": null,
+            "text": "Immersion T.manifold G (subsetInclusion G (↑A) T)",
+            "units": [
+              "B"
+            ],
+            "mode": "whole_subtree",
+            "features": {
+              "symbols": [
+                "G",
+                "T"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "immersion",
+                "inclusion",
+                "manifold",
+                "subset"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": []
+            },
+            "names": [
+              "G",
+              "实例 1",
+              "A",
+              "T"
+            ]
+          },
+          "C": {
+            "kind": "atom",
+            "role": "conclusion",
+            "within": "A",
+            "refs": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.3",
+              "parameter.4",
+              "goal.0.binder"
+            ],
+            "scope": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "parameter.3",
+              "parameter.4",
+              "parameter.5",
+              "goal.0.binder"
+            ],
+            "binders": [],
+            "paths": [
+              "goal.0.body.body"
+            ],
+            "predicate": "ReferenceDataset15.SameStructure",
+            "children": [],
+            "body": null,
+            "value": null,
+            "text": "SameStructure S T",
+            "units": [
+              "C"
+            ],
+            "mode": "whole_subtree",
+            "features": {
+              "symbols": [
+                "S",
+                "T"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "same",
+                "structure"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": []
+            },
+            "names": [
+              "G",
+              "实例 1",
+              "A",
+              "S",
+              "T"
+            ]
+          },
+          "^A": {
+            "kind": "forall",
+            "role": "conclusion",
+            "within": null,
+            "refs": [],
+            "scope": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "parameter.3",
+              "parameter.4",
+              "parameter.5"
+            ],
+            "binders": [
+              "goal.0.binder"
+            ],
+            "paths": [
+              "goal.0"
+            ],
+            "predicate": null,
+            "children": [],
+            "body": null,
+            "value": null,
+            "text": "∀ T : ManifoldOn ↥A",
+            "units": [
+              "^A"
+            ],
+            "mode": "head_only",
+            "features": {
+              "symbols": [
+                "T"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "manifold"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": [
+                "forall"
+              ]
+            },
+            "names": [
+              "T"
+            ]
+          },
+          "A": {
+            "kind": "forall",
+            "role": "conclusion",
+            "within": null,
+            "refs": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.3",
+              "parameter.4"
+            ],
+            "scope": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "parameter.3",
+              "parameter.4",
+              "parameter.5"
+            ],
+            "binders": [
+              "goal.0.binder"
+            ],
+            "paths": [
+              "goal.0"
+            ],
+            "predicate": null,
+            "children": [
+              "B",
+              "C"
+            ],
+            "body": "implies(B, C)",
+            "value": null,
+            "text": "∀ T : ManifoldOn ↥A · implies(B, C)",
+            "units": [
+              "^A",
+              "B",
+              "C"
+            ],
+            "mode": "whole_subtree",
+            "features": {
+              "symbols": [
+                "T"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "manifold"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": [
+                "forall"
+              ]
+            },
+            "names": [
+              "G",
+              "实例 1",
+              "A",
+              "S",
+              "T"
+            ]
+          },
+          "D": {
+            "kind": "atom",
+            "role": "conclusion",
+            "within": null,
+            "refs": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.3",
+              "parameter.4"
+            ],
+            "scope": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "parameter.3",
+              "parameter.4",
+              "parameter.5"
+            ],
+            "binders": [],
+            "paths": [
+              "goal.1"
+            ],
+            "predicate": "ReferenceDataset15.IsLieGroupStructure",
+            "children": [],
+            "body": null,
+            "value": null,
+            "text": "IsLieGroupStructure S",
+            "units": [
+              "D"
+            ],
+            "mode": "whole_subtree",
+            "features": {
+              "symbols": [
+                "S"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "group",
+                "lie",
+                "structure"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": []
+            },
+            "names": [
+              "G",
+              "实例 1",
+              "A",
+              "S"
+            ]
+          }
+        },
+        "relations": [
+          {
+            "id": "r1",
+            "kind": "implies",
+            "args": [
+              "B",
+              "C"
+            ],
+            "within": "A",
+            "source_node_ids": [
+              "goal.0.body"
+            ],
+            "transformation": "curry_to_joint_premises"
+          },
+          {
+            "id": "r2",
+            "kind": "and",
+            "args": [
+              "A",
+              "D"
+            ],
+            "within": null,
+            "source_node_ids": [
+              "goal"
+            ],
+            "transformation": "associative_flatten"
+          }
+        ],
+        "bindings": {
+          "parameter.0": {
+            "binder_info": "Lean.BinderInfo.default",
+            "id": "parameter.0",
+            "is_proposition": false,
+            "name": "G",
+            "role": "declaration",
+            "type": "SmoothManifold",
+            "display_name": "G"
+          },
+          "parameter.1": {
+            "binder_info": "Lean.BinderInfo.instImplicit",
+            "id": "parameter.1",
+            "is_proposition": false,
+            "name": "实例 1",
+            "role": "declaration",
+            "type": "Group G.carrier",
+            "display_name": "实例 1"
+          },
+          "parameter.2": {
+            "binder_info": "Lean.BinderInfo.instImplicit",
+            "id": "parameter.2",
+            "is_proposition": true,
+            "name": "实例 2",
+            "role": "condition",
+            "type": "LieGroup (model G.dim) ∞ G.carrier",
+            "display_name": "实例 2"
+          },
+          "parameter.3": {
+            "binder_info": "Lean.BinderInfo.default",
+            "id": "parameter.3",
+            "is_proposition": false,
+            "name": "A",
+            "role": "declaration",
+            "type": "Subgroup G.carrier",
+            "display_name": "A"
+          },
+          "parameter.4": {
+            "binder_info": "Lean.BinderInfo.default",
+            "id": "parameter.4",
+            "is_proposition": false,
+            "name": "S",
+            "role": "declaration",
+            "type": "ManifoldOn ↥A",
+            "display_name": "S"
+          },
+          "parameter.5": {
+            "binder_info": "Lean.BinderInfo.default",
+            "id": "parameter.5",
+            "is_proposition": true,
+            "name": "hS",
+            "role": "condition",
+            "type": "Immersion S.manifold G (subsetInclusion G (↑A) S)",
+            "display_name": "hS"
+          },
+          "goal.0.binder": {
+            "binder_info": "Lean.BinderInfo.default",
+            "id": "goal.0.binder",
+            "is_proposition": false,
+            "name": "T",
+            "role": "declaration",
+            "type": "ManifoldOn ↥A"
+          }
+        }
+      }
+    },
+    "active": "original",
+    "input_hashes": {
+      "../nl-logic-tree-cleanup-archive-2026-12-08/逻辑块规则测试_v0.8.5-r3_2026-12-08/agent_a/p06.json": "4a18625a259abdf622c6c0ef6ac1bf218ba4d970594dd4b92d65cb82b4679928",
+      "../形式化侧方法复核_2026-12-08/formal_pipeline/runs/20261209-135849-5ede89/p06/structure.json": "34d982162bfa0db9d324535dd053ca511dd3134b94a3d2c0841c513661d226f7",
+      "../形式化侧方法复核_2026-12-08/formal_pipeline/runs/20261209-135849-5ede89/p06/conclusion/conclusion.json": "78ce2f2807c24f8af23ff2dab8af4903741bafb80210816fdd77f5ccab5666cb"
+    }
+  },
+  "candidates": {
+    "b1": {
+      "ranked": [
+        {
+          "key": "D",
+          "score": 19.0503,
+          "shared": {
+            "terms": [
+              "group",
+              "lie",
+              "structure"
+            ],
+            "symbols": [
+              "A",
+              "G"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "A",
+          "score": 16.0508,
+          "shared": {
+            "terms": [
+              "inclusion",
+              "manifold",
+              "structure"
+            ],
+            "symbols": [
+              "A",
+              "G"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.2",
+          "score": 12.7955,
+          "shared": {
+            "terms": [
+              "group",
+              "lie"
+            ],
+            "symbols": [
+              "G"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "B",
+          "score": 11.9356,
+          "shared": {
+            "terms": [
+              "inclusion",
+              "manifold"
+            ],
+            "symbols": [
+              "A",
+              "G"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "parameter.5",
+          "score": 11.9356,
+          "shared": {
+            "terms": [
+              "inclusion",
+              "manifold"
+            ],
+            "symbols": [
+              "A",
+              "G"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "parameter.3",
+          "score": 9.8804,
+          "shared": {
+            "terms": [
+              "subgroup"
+            ],
+            "symbols": [
+              "A",
+              "G"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "C",
+          "score": 7.8804,
+          "shared": {
+            "terms": [
+              "structure"
+            ],
+            "symbols": [
+              "A",
+              "G"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.1",
+          "score": 6.2955,
+          "shared": {
+            "terms": [
+              "group"
+            ],
+            "symbols": [
+              "G"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.4",
+          "score": 6.2657,
+          "shared": {
+            "terms": [
+              "manifold"
+            ],
+            "symbols": [
+              "A",
+              "G"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.0",
+          "score": 4.6807,
+          "shared": {
+            "terms": [
+              "manifold"
+            ],
+            "symbols": [
+              "G"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "^A",
+          "score": 3.5552,
+          "shared": {
+            "terms": [
+              "manifold"
+            ]
+          },
+          "reasons": []
+        }
+      ],
+      "combinations": [
+        {
+          "targets": [
+            "^A",
+            "B"
+          ],
+          "reason": "绑定头与单个完整性质分支"
+        },
+        {
+          "targets": [
+            "^A",
+            "C"
+          ],
+          "reason": "绑定头与单个完整性质分支"
+        },
+        {
+          "targets": [
+            "A",
+            "D"
+          ],
+          "reason": "同域合取分组"
+        },
+        {
+          "targets": [
+            "D",
+            "parameter.3",
+            "parameter.5"
+          ],
+          "reason": "内容与显式声明或外层限制"
+        },
+        {
+          "targets": [
+            "A",
+            "parameter.3",
+            "parameter.5"
+          ],
+          "reason": "内容与显式声明或外层限制"
+        },
+        {
+          "targets": [
+            "B",
+            "parameter.3",
+            "parameter.5"
+          ],
+          "reason": "内容与显式声明或外层限制"
+        }
+      ],
+      "attached": []
+    },
+    "b2": {
+      "ranked": [
+        {
+          "key": "A",
+          "score": 8.6704,
+          "shared": {
+            "terms": [
+              "manifold",
+              "structure"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "C",
+          "score": 5.6699,
+          "shared": {
+            "terms": [
+              "structure"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "D",
+          "score": 5.6699,
+          "shared": {
+            "terms": [
+              "structure"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "B",
+          "score": 3.5552,
+          "shared": {
+            "terms": [
+              "manifold"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "^A",
+          "score": 3.5552,
+          "shared": {
+            "terms": [
+              "manifold"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "parameter.0",
+          "score": 3.5552,
+          "shared": {
+            "terms": [
+              "manifold"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.4",
+          "score": 3.5552,
+          "shared": {
+            "terms": [
+              "manifold"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.5",
+          "score": 3.5552,
+          "shared": {
+            "terms": [
+              "manifold"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.1",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "parameter.2",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "parameter.3",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        }
+      ],
+      "combinations": [
+        {
+          "targets": [
+            "^A",
+            "C"
+          ],
+          "reason": "量词头或别名与单个分支"
+        },
+        {
+          "targets": [
+            "^A",
+            "B"
+          ],
+          "reason": "量词头或别名与单个分支"
+        },
+        {
+          "targets": [
+            "A",
+            "D"
+          ],
+          "reason": "同域合取分组"
+        }
+      ],
+      "attached": []
+    },
+    "b3": {
+      "ranked": [
+        {
+          "key": "D",
+          "score": 18.4248,
+          "shared": {
+            "terms": [
+              "group",
+              "lie",
+              "structure"
+            ],
+            "symbols": [
+              "A"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "parameter.2",
+          "score": 11.1699,
+          "shared": {
+            "terms": [
+              "group",
+              "lie"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "A",
+          "score": 10.2554,
+          "shared": {
+            "terms": [
+              "manifold",
+              "structure"
+            ],
+            "symbols": [
+              "A"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "C",
+          "score": 7.2549,
+          "shared": {
+            "terms": [
+              "structure"
+            ],
+            "symbols": [
+              "A"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "parameter.1",
+          "score": 5.1699,
+          "shared": {
+            "terms": [
+              "group"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "B",
+          "score": 5.1402,
+          "shared": {
+            "terms": [
+              "manifold"
+            ],
+            "symbols": [
+              "A"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.4",
+          "score": 5.1402,
+          "shared": {
+            "terms": [
+              "manifold"
+            ],
+            "symbols": [
+              "A"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.5",
+          "score": 5.1402,
+          "shared": {
+            "terms": [
+              "manifold"
+            ],
+            "symbols": [
+              "A"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "^A",
+          "score": 3.5552,
+          "shared": {
+            "terms": [
+              "manifold"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "parameter.0",
+          "score": 3.5552,
+          "shared": {
+            "terms": [
+              "manifold"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.3",
+          "score": 1.585,
+          "shared": {
+            "symbols": [
+              "A"
+            ]
+          },
+          "reasons": []
+        }
+      ],
+      "combinations": [
+        {
+          "targets": [
+            "^A",
+            "C"
+          ],
+          "reason": "量词头或别名与单个分支"
+        },
+        {
+          "targets": [
+            "^A",
+            "B"
+          ],
+          "reason": "量词头或别名与单个分支"
+        },
+        {
+          "targets": [
+            "A",
+            "D"
+          ],
+          "reason": "同域合取分组"
+        }
+      ],
+      "attached": []
+    },
+    "b4": {
+      "ranked": [
+        {
+          "key": "parameter.3",
+          "score": 9.8804,
+          "shared": {
+            "terms": [
+              "subgroup"
+            ],
+            "symbols": [
+              "A",
+              "G"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "D",
+          "score": 9.2105,
+          "shared": {
+            "terms": [
+              "lie"
+            ],
+            "symbols": [
+              "A",
+              "G"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "parameter.2",
+          "score": 7.1255,
+          "shared": {
+            "terms": [
+              "lie"
+            ],
+            "symbols": [
+              "G"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "C",
+          "score": 3.2105,
+          "shared": {
+            "symbols": [
+              "A",
+              "G"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "B",
+          "score": 2.7105,
+          "shared": {
+            "symbols": [
+              "A",
+              "G"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.4",
+          "score": 2.7105,
+          "shared": {
+            "symbols": [
+              "A",
+              "G"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.5",
+          "score": 2.7105,
+          "shared": {
+            "symbols": [
+              "A",
+              "G"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "A",
+          "score": 2.6558,
+          "shared": {
+            "symbols": [
+              "A",
+              "G"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "parameter.0",
+          "score": 1.1255,
+          "shared": {
+            "symbols": [
+              "G"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.1",
+          "score": 1.1255,
+          "shared": {
+            "symbols": [
+              "G"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "^A",
+          "score": 0,
+          "shared": {},
+          "reasons": [
+            "角色相同"
+          ]
+        }
+      ],
+      "combinations": [
+        {
+          "targets": [
+            "^A",
+            "C"
+          ],
+          "reason": "量词头或别名与单个分支"
+        },
+        {
+          "targets": [
+            "^A",
+            "B"
+          ],
+          "reason": "量词头或别名与单个分支"
+        }
+      ],
+      "attached": []
+    }
+  },
+  "matches": [
+    {
+      "blocks": [
+        "b1"
+      ],
+      "targets": [
+        "parameter.0",
+        "parameter.1",
+        "parameter.2",
+        "parameter.3",
+        "parameter.4",
+        "parameter.5"
+      ],
+      "status": "partial",
+      "by": "model",
+      "reason": "原文首次写明 Lie 群 G 与抽象子群 A，并把某个流形结构及包含映射 i 的子流形/浸入条件作为前提；这对应 G 的光滑流形类型、Group 与 LieGroup 实例、A : Subgroup G.carrier、S : ManifoldOn ↥A，以及 hS 中的 Immersion 与 subsetInclusion。",
+      "remaining": "目录只显示 ManifoldOn ↥A 这一聚合类型，无法逐项看到括号内“第二可数、局部欧氏拓扑和可微结构”的展开；原文“submanifold”与形式中 Immersion 的完整子流形关系也未单独显示。",
+      "locations": [
+        {
+          "key": "parameter.0",
+          "mode": "type_or_context",
+          "view": "original",
+          "paths": [
+            "parameter.0"
+          ],
+          "within": null,
+          "scope": [],
+          "binders": [
+            "parameter.0"
+          ],
+          "units": [
+            "parameter.0"
+          ],
+          "shared": false
+        },
+        {
+          "key": "parameter.1",
+          "mode": "type_or_context",
+          "view": "original",
+          "paths": [
+            "parameter.1"
+          ],
+          "within": null,
+          "scope": [],
+          "binders": [
+            "parameter.1"
+          ],
+          "units": [
+            "parameter.1"
+          ],
+          "shared": false
+        },
+        {
+          "key": "parameter.2",
+          "mode": "type_or_context",
+          "view": "original",
+          "paths": [
+            "parameter.2"
+          ],
+          "within": null,
+          "scope": [],
+          "binders": [
+            "parameter.2"
+          ],
+          "units": [
+            "parameter.2"
+          ],
+          "shared": false
+        },
+        {
+          "key": "parameter.3",
+          "mode": "type_or_context",
+          "view": "original",
+          "paths": [
+            "parameter.3"
+          ],
+          "within": null,
+          "scope": [],
+          "binders": [
+            "parameter.3"
+          ],
+          "units": [
+            "parameter.3"
+          ],
+          "shared": false
+        },
+        {
+          "key": "parameter.4",
+          "mode": "type_or_context",
+          "view": "original",
+          "paths": [
+            "parameter.4"
+          ],
+          "within": null,
+          "scope": [],
+          "binders": [
+            "parameter.4"
+          ],
+          "units": [
+            "parameter.4"
+          ],
+          "shared": false
+        },
+        {
+          "key": "parameter.5",
+          "mode": "type_or_context",
+          "view": "original",
+          "paths": [
+            "parameter.5"
+          ],
+          "within": null,
+          "scope": [],
+          "binders": [
+            "parameter.5"
+          ],
+          "units": [
+            "parameter.5"
+          ],
+          "shared": true
+        }
+      ]
+    },
+    {
+      "blocks": [
+        "b2"
+      ],
+      "targets": [
+        "A"
+      ],
+      "status": "matched",
+      "by": "model",
+      "reason": "“唯一这样的流形结构”对应整棵 A 树：对任意 T : ManifoldOn ↥A，若满足 B 中的 Immersion 前提，则 C 给出 SameStructure S T，故须保留量词头以及前提和结论。",
+      "remaining": "",
+      "locations": [
+        {
+          "key": "A",
+          "mode": "whole_subtree",
+          "view": "original",
+          "paths": [
+            "goal.0"
+          ],
+          "within": null,
+          "scope": [
+            "parameter.0",
+            "parameter.1",
+            "parameter.2",
+            "parameter.3",
+            "parameter.4",
+            "parameter.5"
+          ],
+          "binders": [
+            "goal.0.binder"
+          ],
+          "units": [
+            "^A",
+            "B",
+            "C"
+          ],
+          "shared": false
+        }
+      ]
+    },
+    {
+      "blocks": [
+        "b3"
+      ],
+      "targets": [
+        "D"
+      ],
+      "status": "matched",
+      "by": "model",
+      "reason": "“在这个流形结构下 A 是 Lie 群”直接对应 D 的 IsLieGroupStructure S，其中 S 即前文确定的流形结构。",
+      "remaining": "",
+      "locations": [
+        {
+          "key": "D",
+          "mode": "whole_subtree",
+          "view": "original",
+          "paths": [
+            "goal.1"
+          ],
+          "within": null,
+          "scope": [
+            "parameter.0",
+            "parameter.1",
+            "parameter.2",
+            "parameter.3",
+            "parameter.4",
+            "parameter.5"
+          ],
+          "binders": [],
+          "units": [
+            "D"
+          ],
+          "shared": true
+        }
+      ]
+    },
+    {
+      "blocks": [
+        "b4"
+      ],
+      "targets": [
+        "D",
+        "parameter.5"
+      ],
+      "status": "partial",
+      "by": "model",
+      "reason": "“Lie subgroup of G”可分别联系到 D 的 Lie 群结构以及 parameter.5 中含 subsetInclusion 并浸入 G 的条件。",
+      "remaining": "目录没有独立的 Lie 子群谓词，也没有把 A、S 与 G 组合成 Lie subgroup 结论的形式分支，因而该复合结论的整体位置无法判定。",
+      "locations": [
+        {
+          "key": "D",
+          "mode": "whole_subtree",
+          "view": "original",
+          "paths": [
+            "goal.1"
+          ],
+          "within": null,
+          "scope": [
+            "parameter.0",
+            "parameter.1",
+            "parameter.2",
+            "parameter.3",
+            "parameter.4",
+            "parameter.5"
+          ],
+          "binders": [],
+          "units": [
+            "D"
+          ],
+          "shared": true
+        },
+        {
+          "key": "parameter.5",
+          "mode": "type_or_context",
+          "view": "original",
+          "paths": [
+            "parameter.5"
+          ],
+          "within": null,
+          "scope": [],
+          "binders": [
+            "parameter.5"
+          ],
+          "units": [
+            "parameter.5"
+          ],
+          "shared": true
+        }
+      ]
+    }
+  ],
+  "model": {
+    "mode": "replay",
+    "request_sha256": "1dbca71d7b37fd90355c2ad055ee02a378f6ac4d5e125b7f38f24db29e30f157",
+    "replayed_from": "runs/20261214-190933-04e6dfaa/A/p06",
+    "nonce": "N8RU-2X4",
+    "usage": "deepseek-flash | 1963 in / 12759 out",
+    "repairs": 0
+  },
+  "unreferenced": [],
+  "errors": []
+}

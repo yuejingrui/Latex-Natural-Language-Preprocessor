@@ -1,0 +1,589 @@
+{
+  "mode": "replay",
+  "status": "success",
+  "cases": [
+    {
+      "id": "p01",
+      "round": "A",
+      "folder": "A/p01",
+      "view": "original",
+      "counts": {
+        "model": 7,
+        "matched": 7,
+        "total": 7
+      },
+      "errors": [],
+      "nonce": "P8L8-P96",
+      "usage": "deepseek-flash | 3599 in / 7972 out",
+      "repairs": 0,
+      "mode": "replay",
+      "disputed": []
+    },
+    {
+      "id": "p02",
+      "round": "A",
+      "folder": "A/p02",
+      "view": "original",
+      "counts": {
+        "model": 4,
+        "matched": 6,
+        "total": 6,
+        "program": 2
+      },
+      "errors": [],
+      "nonce": "QC4E-NAN",
+      "usage": "deepseek-flash | 2167 in / 1508 out",
+      "repairs": 0,
+      "mode": "replay",
+      "disputed": []
+    },
+    {
+      "id": "p03",
+      "round": "A",
+      "folder": "A/p03",
+      "view": "original",
+      "counts": {
+        "model": 8,
+        "matched": 5,
+        "total": 8,
+        "partial": 3
+      },
+      "errors": [],
+      "nonce": "GXES-G5K",
+      "usage": "deepseek-flash | 2346 in / 8455 out",
+      "repairs": 0,
+      "mode": "replay",
+      "disputed": []
+    },
+    {
+      "id": "p04",
+      "round": "A",
+      "folder": "A/p04",
+      "view": "original",
+      "counts": {
+        "model": 8,
+        "matched": 8,
+        "total": 8
+      },
+      "errors": [],
+      "nonce": "U93A-YZ4",
+      "usage": "deepseek-flash | 2770 in / 6354 out",
+      "repairs": 0,
+      "mode": "replay",
+      "disputed": []
+    },
+    {
+      "id": "p05",
+      "round": "A",
+      "folder": "A/p05",
+      "view": "expanded",
+      "counts": {
+        "model": 3,
+        "matched": 3,
+        "total": 3
+      },
+      "errors": [],
+      "nonce": "D4M2-MQK",
+      "usage": "deepseek-flash | 2317 in / 2395 out",
+      "repairs": 0,
+      "mode": "replay",
+      "disputed": []
+    },
+    {
+      "id": "p06",
+      "round": "A",
+      "folder": "A/p06",
+      "view": "original",
+      "counts": {
+        "model": 4,
+        "partial": 2,
+        "total": 4,
+        "matched": 2
+      },
+      "errors": [],
+      "nonce": "N8RU-2X4",
+      "usage": "deepseek-flash | 1963 in / 12759 out",
+      "repairs": 0,
+      "mode": "replay",
+      "disputed": []
+    },
+    {
+      "id": "p07",
+      "round": "A",
+      "folder": "A/p07",
+      "view": "original",
+      "counts": {
+        "model": 6,
+        "partial": 4,
+        "total": 6,
+        "matched": 2
+      },
+      "errors": [],
+      "nonce": "22ZS-UJA",
+      "usage": "deepseek-flash | 2046 in / 2524 out",
+      "repairs": 0,
+      "mode": "replay",
+      "disputed": []
+    },
+    {
+      "id": "p08",
+      "round": "A",
+      "folder": "A/p08",
+      "view": "original",
+      "counts": {
+        "model": 4,
+        "partial": 2,
+        "total": 4,
+        "undetermined": 1,
+        "matched": 1
+      },
+      "errors": [],
+      "nonce": "ZH4W-HGC",
+      "usage": "deepseek-flash | 1772 in / 6305 out",
+      "repairs": 0,
+      "mode": "replay",
+      "disputed": []
+    },
+    {
+      "id": "p09",
+      "round": "A",
+      "folder": "A/p09",
+      "view": "original",
+      "counts": {
+        "model": 1,
+        "matched": 1,
+        "total": 1
+      },
+      "errors": [],
+      "nonce": "28YU-3UN",
+      "usage": "deepseek-flash | 1979 in / 741 out",
+      "repairs": 0,
+      "mode": "replay",
+      "disputed": []
+    },
+    {
+      "id": "p10",
+      "round": "A",
+      "folder": "A/p10",
+      "view": "original",
+      "counts": {
+        "model": 4,
+        "matched": 5,
+        "total": 5,
+        "program": 1
+      },
+      "errors": [],
+      "nonce": "LHYQ-FWB",
+      "usage": "deepseek-flash | 2553 in / 4086 out",
+      "repairs": 0,
+      "mode": "replay",
+      "disputed": []
+    },
+    {
+      "id": "p11",
+      "round": "A",
+      "folder": "A/p11",
+      "view": "original",
+      "counts": {
+        "model": 3,
+        "matched": 3,
+        "total": 3
+      },
+      "errors": [],
+      "nonce": "G2HA-2JW",
+      "usage": "deepseek-flash | 1790 in / 1488 out",
+      "repairs": 0,
+      "mode": "replay",
+      "disputed": []
+    },
+    {
+      "id": "p12",
+      "round": "A",
+      "folder": "A/p12",
+      "view": "original",
+      "counts": {
+        "model": 8,
+        "matched": 7,
+        "total": 8,
+        "partial": 1
+      },
+      "errors": [],
+      "nonce": "HT4K-JN7",
+      "usage": "deepseek-flash | 2447 in / 15592 out",
+      "repairs": 0,
+      "mode": "replay",
+      "disputed": []
+    },
+    {
+      "id": "p13",
+      "round": "A",
+      "folder": "A/p13",
+      "view": "original",
+      "counts": {
+        "model": 11,
+        "matched": 9,
+        "total": 11,
+        "partial": 2
+      },
+      "errors": [],
+      "nonce": "NEPM-BNQ",
+      "usage": "deepseek-flash | 5683 in / 15747 out",
+      "repairs": 0,
+      "mode": "replay",
+      "disputed": []
+    },
+    {
+      "id": "p14",
+      "round": "A",
+      "folder": "A/p14",
+      "view": "original",
+      "counts": {
+        "model": 2,
+        "matched": 2,
+        "total": 2
+      },
+      "errors": [],
+      "nonce": "DX95-RFE",
+      "usage": "deepseek-flash | 1508 in / 779 out",
+      "repairs": 0,
+      "mode": "replay",
+      "disputed": []
+    },
+    {
+      "id": "p15",
+      "round": "A",
+      "folder": "A/p15",
+      "view": "expanded",
+      "counts": {
+        "model": 4,
+        "matched": 4,
+        "total": 4
+      },
+      "errors": [],
+      "nonce": "VYYM-H43",
+      "usage": "deepseek-flash | 2115 in / 2121 out",
+      "repairs": 0,
+      "mode": "replay",
+      "disputed": []
+    },
+    {
+      "id": "p01",
+      "round": "B",
+      "folder": "B/p01",
+      "view": "original",
+      "counts": {
+        "model": 8,
+        "matched": 8,
+        "total": 8
+      },
+      "errors": [],
+      "nonce": "WAPW-AZJ",
+      "usage": "deepseek-flash | 3709 in / 7252 out",
+      "repairs": 0,
+      "mode": "replay",
+      "disputed": []
+    },
+    {
+      "id": "p02",
+      "round": "B",
+      "folder": "B/p02",
+      "view": "original",
+      "counts": {
+        "model": 4,
+        "matched": 6,
+        "total": 6,
+        "program": 2
+      },
+      "errors": [],
+      "nonce": "789L-8SL",
+      "usage": "deepseek-flash | 2167 in / 1054 out",
+      "repairs": 0,
+      "mode": "replay",
+      "disputed": []
+    },
+    {
+      "id": "p03",
+      "round": "B",
+      "folder": "B/p03",
+      "view": "original",
+      "counts": {
+        "model": 8,
+        "matched": 4,
+        "total": 8,
+        "partial": 4
+      },
+      "errors": [],
+      "nonce": "7GLP-GLB",
+      "usage": "deepseek-flash | 2345 in / 12550 out",
+      "repairs": 0,
+      "mode": "replay",
+      "disputed": []
+    },
+    {
+      "id": "p04",
+      "round": "B",
+      "folder": "B/p04",
+      "view": "original",
+      "counts": {
+        "model": 9,
+        "matched": 8,
+        "total": 9,
+        "partial": 1
+      },
+      "errors": [],
+      "nonce": "LDDB-84M",
+      "usage": "deepseek-flash | 2832 in / 11491 out",
+      "repairs": 0,
+      "mode": "replay",
+      "disputed": []
+    },
+    {
+      "id": "p05",
+      "round": "B",
+      "folder": "B/p05",
+      "view": "expanded",
+      "counts": {
+        "model": 4,
+        "matched": 4,
+        "total": 4
+      },
+      "errors": [],
+      "nonce": "NF66-MA9",
+      "usage": "deepseek-flash | 2407 in / 6011 out",
+      "repairs": 0,
+      "mode": "replay",
+      "disputed": []
+    },
+    {
+      "id": "p06",
+      "round": "B",
+      "folder": "B/p06",
+      "view": "original",
+      "counts": {
+        "model": 5,
+        "matched": 4,
+        "total": 5,
+        "partial": 1
+      },
+      "errors": [],
+      "nonce": "HEGJ-62Y",
+      "usage": "deepseek-flash | 2027 in / 9459 out",
+      "repairs": 0,
+      "mode": "replay",
+      "disputed": []
+    },
+    {
+      "id": "p07",
+      "round": "B",
+      "folder": "B/p07",
+      "view": "original",
+      "counts": {
+        "model": 7,
+        "partial": 5,
+        "total": 7,
+        "matched": 2
+      },
+      "errors": [],
+      "nonce": "YYC7-GF5",
+      "usage": "deepseek-flash | 2150 in / 3725 out",
+      "repairs": 0,
+      "mode": "replay",
+      "disputed": []
+    },
+    {
+      "id": "p08",
+      "round": "B",
+      "folder": "B/p08",
+      "view": "original",
+      "counts": {
+        "model": 4,
+        "partial": 3,
+        "total": 4,
+        "matched": 1
+      },
+      "errors": [],
+      "nonce": "45GW-Z6T",
+      "usage": "deepseek-flash | 1771 in / 12101 out",
+      "repairs": 0,
+      "mode": "replay",
+      "disputed": []
+    },
+    {
+      "id": "p09",
+      "round": "B",
+      "folder": "B/p09",
+      "view": "original",
+      "counts": {
+        "model": 1,
+        "matched": 1,
+        "total": 1
+      },
+      "errors": [],
+      "nonce": "QJYL-UDA",
+      "usage": "deepseek-flash | 1984 in / 729 out",
+      "repairs": 0,
+      "mode": "replay",
+      "disputed": []
+    },
+    {
+      "id": "p10",
+      "round": "B",
+      "folder": "B/p10",
+      "view": "original",
+      "counts": {
+        "model": 4,
+        "matched": 5,
+        "total": 5,
+        "program": 1
+      },
+      "errors": [],
+      "nonce": "F3LC-QPQ",
+      "usage": "deepseek-flash | 2553 in / 3630 out",
+      "repairs": 0,
+      "mode": "replay",
+      "disputed": []
+    },
+    {
+      "id": "p11",
+      "round": "B",
+      "folder": "B/p11",
+      "view": "original",
+      "counts": {
+        "model": 4,
+        "matched": 4,
+        "total": 4
+      },
+      "errors": [],
+      "nonce": "M6Y8-AJL",
+      "usage": "deepseek-flash | 1871 in / 3437 out",
+      "repairs": 0,
+      "mode": "replay",
+      "disputed": []
+    },
+    {
+      "id": "p12",
+      "round": "B",
+      "folder": "B/p12",
+      "view": "original",
+      "counts": {
+        "model": 8,
+        "matched": 7,
+        "total": 8,
+        "undetermined": 1
+      },
+      "errors": [],
+      "nonce": "CP8C-HXD",
+      "usage": "deepseek-flash | 2447 in / 15001 out",
+      "repairs": 0,
+      "mode": "replay",
+      "disputed": []
+    },
+    {
+      "id": "p13",
+      "round": "B",
+      "folder": "B/p13",
+      "view": "original",
+      "counts": {
+        "model": 11,
+        "matched": 11,
+        "total": 12,
+        "unresolved": 1,
+        "undetermined": 1
+      },
+      "errors": [],
+      "nonce": "B5GX-S4H",
+      "usage": "deepseek-flash | 5760 in / 14958 out",
+      "repairs": 0,
+      "mode": "replay",
+      "disputed": [
+        [
+          "b5"
+        ]
+      ]
+    },
+    {
+      "id": "p14",
+      "round": "B",
+      "folder": "B/p14",
+      "view": "original",
+      "counts": {
+        "model": 2,
+        "matched": 2,
+        "total": 2
+      },
+      "errors": [],
+      "nonce": "F3EQ-YPX",
+      "usage": "deepseek-flash | 1508 in / 818 out",
+      "repairs": 0,
+      "mode": "replay",
+      "disputed": []
+    },
+    {
+      "id": "p15",
+      "round": "B",
+      "folder": "B/p15",
+      "view": "expanded",
+      "counts": {
+        "model": 4,
+        "matched": 4,
+        "total": 4
+      },
+      "errors": [],
+      "nonce": "CH9A-FGM",
+      "usage": "deepseek-flash | 2114 in / 1810 out",
+      "repairs": 0,
+      "mode": "replay",
+      "disputed": []
+    }
+  ],
+  "start": "2026-12-14T19:27:58.674796+08:00",
+  "ids": [
+    "p01",
+    "p02",
+    "p03",
+    "p04",
+    "p05",
+    "p06",
+    "p07",
+    "p08",
+    "p09",
+    "p10",
+    "p11",
+    "p12",
+    "p13",
+    "p14",
+    "p15"
+  ],
+  "rounds": [
+    "A",
+    "B"
+  ],
+  "view": "auto",
+  "baseline": "v0.8.5-r3",
+  "formal": "../形式化侧方法复核_2026-12-08/formal_pipeline/runs/20261209-135849-5ede89",
+  "config_sha256": "8659df8a9c2ea9fa8f24000a43315d2c02c4b668510f625bf6edfd05b8ed11ee",
+  "code": {
+    "matching/__init__.py": "9f79a4bd0e98b66b3d0a44015f22199080966910ebe6c4491c2c28712382f7f7",
+    "matching/bridge.py": "4c50a16133b45b1c1c4ee710a1e7a7cc9c848a6ecceb515a676e6c931e66ce00",
+    "matching/candidates.py": "adbdabe43df27e32331c3c8b02e6805853021e610608336e237807084420b714",
+    "matching/decisions.py": "af78f2d235b4d7874311389085e63ae393e1baae05bad504cbd0ababea4900d6",
+    "matching/features.py": "d68dea278fc7945e79827322eb5cc9a1af050a4c2c2b15c3915e6ef244d32bb8",
+    "matching/inputs.py": "2cca96a6145e2f23efeb331e11d96e33dd802b8bbc3fe9d4faef6c3b406513d4",
+    "matching/payload.py": "678c33d963e634a2bc6e83dfa39fccc27f71110d10ba26fdd79048aa07abacd0",
+    "matching/report.py": "259467545bce49ee3d6c945769f44dd4c667c18f7ccbc82bdc73cda605f92c2d",
+    "run.py": "47a572938a0c2f80187409903ae48e098e295c273ff3f8aac0f8b9120398f6c1",
+    "prompts/match.md": "0672df2f0826bd8b66999f685062ea005069bad47733cb0c01c5ae111264ee06",
+    "matching/flash-stdio.mjs": "838ae4115ec64327ac8d16c34077b674abf67f76c523cb9ac120e84722b87a43"
+  },
+  "source_run": "runs/20261214-190933-04e6dfaa",
+  "totals": {
+    "model": 160,
+    "matched": 136,
+    "total": 167,
+    "program": 6,
+    "partial": 28,
+    "undetermined": 3,
+    "unresolved": 1
+  },
+  "end": "2026-12-14T19:28:48.611100+08:00"
+}

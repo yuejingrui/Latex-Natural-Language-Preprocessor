@@ -1,0 +1,55 @@
+✅ 回答好了。验证码:CP8C-HXD
+
+DeepSeek 的回答:
+────────────
+{
+  "matches": [
+    {
+      "blocks": ["b1"],
+      "targets": ["parameter.0", "parameter.1", "parameter.4", "parameter.5"],
+      "status": "matched",
+      "reason": "原文首次明写 R 与 E，并称 E 在 R 上半单：parameter.0、parameter.1 分别是 R、E 的类型声明，parameter.4 承载 over R 的模结构，parameter.5 是 IsSemisimpleModule R E 性质。",
+      "remaining": ""
+    },
+    {
+      "blocks": ["b2", "b3", "b4"],
+      "targets": ["^A"],
+      "status": "matched",
+      "reason": "R'=End_R(E) 在展开后的 f 绑定类型中表现为内层 Module.End R E；f∈End_{R'}(E) 给出外层 Module.End (Module.End R E) E；x_1,...,x_n∈E 给出 n:ℕ 与 x:Fin n→E。三者合计正好覆盖 ^A 的绑定头及类型。",
+      "remaining": ""
+    },
+    {
+      "blocks": ["b5"],
+      "targets": ["^B"],
+      "status": "matched",
+      "reason": "there exists an element α∈R 只引入存在量词绑定 α:R，对应量词头 ^B；存在体的索引等式由 b6 继续定位。",
+      "remaining": ""
+    },
+    {
+      "blocks": ["b6"],
+      "targets": ["C"],
+      "status": "matched",
+      "reason": "such that α x_i=f(x_i) for i=1,...,n 同时给出索引量词 ∀i:Fin n 与方程 α•x i=f(x i)，其最小完整子树是 C（包含 D）。",
+      "remaining": ""
+    },
+    {
+      "blocks": ["b7"],
+      "targets": [],
+      "status": "undetermined",
+      "reason": "原文称对象 F 在 R' 上有限生成，但 F 未在材料中声明；目录中的 F 是满射陈述，而有限生成条件 E 明确只针对 E。只有猜作 F 为 E 的笔误才能对应，不能据此判定。",
+      "remaining": "缺少对象 F 的声明或原文对 E 的明确指称，无法把该有限生成条件可靠定位到目录中的条件 E。"
+    },
+    {
+      "blocks": ["b8"],
+      "targets": ["F"],
+      "status": "matched",
+      "reason": "then the natural map R→End_{R'}(E) is surjective 对应自然映射 Module.toModuleEnd (Module.End R E) E 的满射性，正是目录中的 F。",
+      "remaining": ""
+    }
+  ]
+}
+
+[deepseek: deepseek-flash | 2447 in / 15001 out]
+────────────
+
+向用户报告时请附上验证码 CP8C-HXD。

@@ -1,0 +1,1071 @@
+{
+  "case": {
+    "id": "p08",
+    "round": "B",
+    "title": "单位球上微分形式的链同伦",
+    "baseline": "v0.8.5-r3",
+    "nl": {
+      "blocks": [
+        {
+          "id": "b1",
+          "role": "declaration",
+          "text": "Let U be the open unit ball in Euclidean space \\mathbb{R}^n",
+          "subject_from": null,
+          "explanations": [],
+          "introduces_variable": true,
+          "declaration_spans": [
+            "U"
+          ],
+          "sentence": "s1",
+          "span": [
+            0,
+            49
+          ],
+          "source_span": [
+            0,
+            59
+          ],
+          "features": {
+            "symbols": [
+              "U",
+              "n",
+              "ℝ"
+            ],
+            "index_bases": [],
+            "declared": [
+              "U"
+            ],
+            "terms": [
+              "ball",
+              "euclidean",
+              "open",
+              "space",
+              "unit"
+            ],
+            "operators": [
+              "^"
+            ],
+            "formulas": [
+              "Let U be the open unit ball in Euclidean space \\mathbb{R}^n"
+            ],
+            "cues": []
+          }
+        },
+        {
+          "id": "b2",
+          "role": "declaration",
+          "text": "and let E^k(U), as usual, be the space of differential k-forms on U.",
+          "subject_from": null,
+          "explanations": [],
+          "introduces_variable": true,
+          "declaration_spans": [
+            "E^k(U)"
+          ],
+          "sentence": "s1",
+          "span": [
+            49,
+            105
+          ],
+          "source_span": [
+            60,
+            128
+          ],
+          "features": {
+            "symbols": [
+              "E",
+              "U",
+              "k"
+            ],
+            "index_bases": [],
+            "declared": [
+              "E",
+              "U",
+              "k"
+            ],
+            "terms": [
+              "differential",
+              "forms",
+              "space",
+              "usual"
+            ],
+            "operators": [
+              "^"
+            ],
+            "formulas": [
+              "and let E^k(U)"
+            ],
+            "cues": []
+          }
+        },
+        {
+          "id": "b3",
+          "role": "conclusion",
+          "text": "for each k \\geq 1 there is a linear transformation h_k: E^k(U) -> E^(k-1)(U)",
+          "subject_from": null,
+          "explanations": [],
+          "introduces_variable": true,
+          "declaration_spans": [
+            "k",
+            "h_k"
+          ],
+          "sentence": "s2",
+          "span": [
+            109,
+            172
+          ],
+          "source_span": [
+            134,
+            210
+          ],
+          "features": {
+            "symbols": [
+              "E",
+              "U",
+              "h_k",
+              "k"
+            ],
+            "index_bases": [
+              "h"
+            ],
+            "declared": [
+              "h_k",
+              "k"
+            ],
+            "terms": [
+              "linear",
+              "transformation"
+            ],
+            "operators": [
+              "^",
+              "→",
+              "≥"
+            ],
+            "formulas": [
+              "for each k \\geq 1 there is a linear transformation h_k: E^k(U) -> E^(k-1)(U)"
+            ],
+            "cues": [
+              "forall",
+              "exists"
+            ]
+          }
+        },
+        {
+          "id": "b4",
+          "role": "condition",
+          "text": "such that h_(k+1)\\circ d+d\\circ h_k=id.",
+          "subject_from": null,
+          "explanations": [],
+          "introduces_variable": false,
+          "declaration_spans": [],
+          "sentence": "s2",
+          "span": [
+            172,
+            207
+          ],
+          "source_span": [
+            211,
+            250
+          ],
+          "features": {
+            "symbols": [
+              "d",
+              "h",
+              "h_k",
+              "k"
+            ],
+            "index_bases": [
+              "h"
+            ],
+            "declared": [],
+            "terms": [
+              "id"
+            ],
+            "operators": [
+              "+",
+              "=",
+              "∘"
+            ],
+            "formulas": [
+              "such that h_(k+1)\\circ d+d\\circ h_k=id."
+            ],
+            "cues": []
+          }
+        }
+      ],
+      "relations": [
+        {
+          "id": "r1",
+          "kind": null,
+          "args": [
+            "b4"
+          ],
+          "within": "b3"
+        }
+      ],
+      "warnings": [],
+      "prefixes": {
+        "s1": "",
+        "s2": "Then"
+      },
+      "source": "Let U be the open unit ball in Euclidean space \\mathbb{R}^n and let E^k(U), as usual, be the space of differential k-forms on U. Then for each k \\geq 1 there is a linear transformation h_k: E^k(U) -> E^(k-1)(U) such that h_(k+1)\\circ d+d\\circ h_k=id.",
+      "issues": []
+    },
+    "views": {
+      "original": {
+        "view": "original",
+        "formula": "A",
+        "roots": [
+          "A"
+        ],
+        "catalog": {
+          "parameter.0": {
+            "kind": "outer",
+            "role": "declaration",
+            "text": "n : ℕ",
+            "expression": "ℕ",
+            "units": [
+              "parameter.0"
+            ],
+            "paths": [
+              "parameter.0"
+            ],
+            "scope": [],
+            "refs": [],
+            "binders": [
+              "parameter.0"
+            ],
+            "within": null,
+            "predicate": "Nat",
+            "children": [],
+            "mode": "type_or_context",
+            "features": {
+              "symbols": [
+                "n",
+                "ℕ"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [],
+              "operators": [],
+              "formulas": [],
+              "cues": []
+            },
+            "names": [
+              "n"
+            ]
+          },
+          "C": {
+            "kind": "atom",
+            "role": "conclusion",
+            "within": "B",
+            "refs": [
+              "parameter.0",
+              "goal.binder",
+              "goal.body.binder"
+            ],
+            "scope": [
+              "parameter.0",
+              "goal.binder",
+              "goal.body.binder"
+            ],
+            "binders": [],
+            "paths": [
+              "goal.body.body"
+            ],
+            "predicate": "Eq",
+            "children": [],
+            "body": null,
+            "value": null,
+            "text": "h (k + 1) ∘ₗ ballD n (k + 1) + ballD n k ∘ₗ h k = LinearMap.id",
+            "units": [
+              "C"
+            ],
+            "mode": "whole_subtree",
+            "features": {
+              "symbols": [
+                "h",
+                "k",
+                "n"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "ball",
+                "id",
+                "linear",
+                "map"
+              ],
+              "operators": [
+                "+",
+                "=",
+                "∘"
+              ],
+              "formulas": [
+                "h (k + 1) ∘ₗ ballD n (k + 1) + ballD n k ∘ₗ h k = LinearMap.id"
+              ],
+              "cues": []
+            },
+            "names": [
+              "n",
+              "h",
+              "k"
+            ]
+          },
+          "^B": {
+            "kind": "forall",
+            "role": "conclusion",
+            "within": "A",
+            "refs": [],
+            "scope": [
+              "parameter.0",
+              "goal.binder"
+            ],
+            "binders": [
+              "goal.body.binder"
+            ],
+            "paths": [
+              "goal.body"
+            ],
+            "predicate": null,
+            "children": [],
+            "body": null,
+            "value": null,
+            "text": "∀ k : ℕ",
+            "units": [
+              "^B"
+            ],
+            "mode": "head_only",
+            "features": {
+              "symbols": [
+                "k",
+                "ℕ"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [],
+              "operators": [],
+              "formulas": [],
+              "cues": [
+                "forall"
+              ]
+            },
+            "names": [
+              "k"
+            ]
+          },
+          "B": {
+            "kind": "forall",
+            "role": "conclusion",
+            "within": "A",
+            "refs": [
+              "parameter.0",
+              "goal.binder"
+            ],
+            "scope": [
+              "parameter.0",
+              "goal.binder"
+            ],
+            "binders": [
+              "goal.body.binder"
+            ],
+            "paths": [
+              "goal.body"
+            ],
+            "predicate": null,
+            "children": [
+              "C"
+            ],
+            "body": "C",
+            "value": null,
+            "text": "∀ k : ℕ · C",
+            "units": [
+              "^B",
+              "C"
+            ],
+            "mode": "whole_subtree",
+            "features": {
+              "symbols": [
+                "k",
+                "ℕ"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [],
+              "operators": [],
+              "formulas": [],
+              "cues": [
+                "forall"
+              ]
+            },
+            "names": [
+              "n",
+              "h",
+              "k"
+            ]
+          },
+          "^A": {
+            "kind": "exists",
+            "role": "conclusion",
+            "within": null,
+            "refs": [],
+            "scope": [
+              "parameter.0"
+            ],
+            "binders": [
+              "goal.binder"
+            ],
+            "paths": [
+              "goal"
+            ],
+            "predicate": null,
+            "children": [],
+            "body": null,
+            "value": null,
+            "text": "∃ h : (k : ℕ) → BallForm n (k + 1) →ₗ[ℝ] BallForm n k",
+            "units": [
+              "^A"
+            ],
+            "mode": "head_only",
+            "features": {
+              "symbols": [
+                "h",
+                "k",
+                "n",
+                "ℕ",
+                "ℝ"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "ball",
+                "form"
+              ],
+              "operators": [
+                "+",
+                "→"
+              ],
+              "formulas": [
+                "∃ h : (k : ℕ) → BallForm n (k + 1) →ₗ[ℝ] BallForm n k"
+              ],
+              "cues": [
+                "exists"
+              ]
+            },
+            "names": [
+              "h"
+            ]
+          },
+          "A": {
+            "kind": "exists",
+            "role": "conclusion",
+            "within": null,
+            "refs": [
+              "parameter.0"
+            ],
+            "scope": [
+              "parameter.0"
+            ],
+            "binders": [
+              "goal.binder"
+            ],
+            "paths": [
+              "goal"
+            ],
+            "predicate": null,
+            "children": [
+              "B"
+            ],
+            "body": "B",
+            "value": null,
+            "text": "∃ h : (k : ℕ) → BallForm n (k + 1) →ₗ[ℝ] BallForm n k · B",
+            "units": [
+              "^A",
+              "^B",
+              "C"
+            ],
+            "mode": "whole_subtree",
+            "features": {
+              "symbols": [
+                "h",
+                "k",
+                "n",
+                "ℕ",
+                "ℝ"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "ball",
+                "form"
+              ],
+              "operators": [
+                "+",
+                "→"
+              ],
+              "formulas": [
+                "∃ h : (k : ℕ) → BallForm n (k + 1) →ₗ[ℝ] BallForm n k"
+              ],
+              "cues": [
+                "exists"
+              ]
+            },
+            "names": [
+              "n",
+              "h"
+            ]
+          }
+        },
+        "relations": [
+          {
+            "id": "r1",
+            "kind": null,
+            "args": [
+              "C"
+            ],
+            "within": "B",
+            "source_node_ids": []
+          },
+          {
+            "id": "r2",
+            "kind": null,
+            "args": [
+              "B"
+            ],
+            "within": "A",
+            "source_node_ids": []
+          }
+        ],
+        "bindings": {
+          "parameter.0": {
+            "binder_info": "Lean.BinderInfo.default",
+            "id": "parameter.0",
+            "is_proposition": false,
+            "name": "n",
+            "role": "declaration",
+            "type": "ℕ",
+            "display_name": "n"
+          },
+          "goal.binder": {
+            "binder_info": "Lean.BinderInfo.default",
+            "id": "goal.binder",
+            "is_proposition": false,
+            "name": "h",
+            "role": "declaration",
+            "type": "(k : ℕ) → BallForm n (k + 1) →ₗ[ℝ] BallForm n k"
+          },
+          "goal.body.binder": {
+            "binder_info": "Lean.BinderInfo.default",
+            "id": "goal.body.binder",
+            "is_proposition": false,
+            "name": "k",
+            "role": "declaration",
+            "type": "ℕ"
+          }
+        }
+      }
+    },
+    "active": "original",
+    "input_hashes": {
+      "../nl-logic-tree-cleanup-archive-2026-12-08/逻辑块规则测试_v0.8.5-r3_2026-12-08/agent_b/p08.json": "487081a25ef9469771faac0600961b8c4f707d9b3e72936026bd00d6bb465392",
+      "../形式化侧方法复核_2026-12-08/formal_pipeline/runs/20261209-135849-5ede89/p08/structure.json": "d7eef1ab3d96c777c48e952ce9145dfc1750c526d3b9ce94e2c133a666ab3a8e",
+      "../形式化侧方法复核_2026-12-08/formal_pipeline/runs/20261209-135849-5ede89/p08/conclusion/conclusion.json": "88c4a4daf78f9105ad6c1af29648fe70d499ac6b79c3e7d67023517e9c659d62"
+    }
+  },
+  "candidates": {
+    "b1": {
+      "ranked": [
+        {
+          "key": "^A",
+          "score": 6.4156,
+          "shared": {
+            "terms": [
+              "ball"
+            ],
+            "symbols": [
+              "n",
+              "ℝ"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "A",
+          "score": 5.8609,
+          "shared": {
+            "terms": [
+              "ball"
+            ],
+            "symbols": [
+              "n",
+              "ℝ"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "C",
+          "score": 4.1932,
+          "shared": {
+            "terms": [
+              "ball"
+            ],
+            "symbols": [
+              "n"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "B",
+          "score": 3.8432,
+          "shared": {
+            "terms": [
+              "ball"
+            ],
+            "symbols": [
+              "n"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.0",
+          "score": 2.3224,
+          "shared": {
+            "symbols": [
+              "n"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "^B",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        }
+      ],
+      "combinations": [
+        {
+          "targets": [
+            "A",
+            "parameter.0"
+          ],
+          "reason": "内容与显式声明或外层限制"
+        },
+        {
+          "targets": [
+            "C",
+            "parameter.0"
+          ],
+          "reason": "内容与显式声明或外层限制"
+        },
+        {
+          "targets": [
+            "B",
+            "parameter.0"
+          ],
+          "reason": "内容与显式声明或外层限制"
+        }
+      ],
+      "attached": []
+    },
+    "b2": {
+      "ranked": [
+        {
+          "key": "C",
+          "score": 1.2224,
+          "shared": {
+            "symbols": [
+              "k"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "^A",
+          "score": 1.2224,
+          "shared": {
+            "symbols": [
+              "k"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "^B",
+          "score": 1.2224,
+          "shared": {
+            "symbols": [
+              "k"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.0",
+          "score": 1.1,
+          "shared": {},
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "B",
+          "score": 0.8724,
+          "shared": {
+            "symbols": [
+              "k"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "A",
+          "score": 0.6677,
+          "shared": {
+            "symbols": [
+              "k"
+            ]
+          },
+          "reasons": []
+        }
+      ],
+      "combinations": [],
+      "attached": []
+    },
+    "b3": {
+      "ranked": [
+        {
+          "key": "A",
+          "score": 8.9322,
+          "shared": {
+            "terms": [
+              "linear"
+            ],
+            "symbols": [
+              "k"
+            ],
+            "operators": [
+              "→"
+            ],
+            "index_bases": [
+              "h"
+            ]
+          },
+          "reasons": [
+            "角色相同",
+            "量词提示"
+          ]
+        },
+        {
+          "key": "^A",
+          "score": 7.8722,
+          "shared": {
+            "symbols": [
+              "k"
+            ],
+            "operators": [
+              "→"
+            ],
+            "index_bases": [
+              "h"
+            ]
+          },
+          "reasons": [
+            "角色相同",
+            "量词提示",
+            "原文另有附属块"
+          ]
+        },
+        {
+          "key": "B",
+          "score": 7.5813,
+          "shared": {
+            "terms": [
+              "linear"
+            ],
+            "symbols": [
+              "k"
+            ],
+            "index_bases": [
+              "h"
+            ]
+          },
+          "reasons": [
+            "角色相同",
+            "量词提示"
+          ]
+        },
+        {
+          "key": "C",
+          "score": 5.9313,
+          "shared": {
+            "terms": [
+              "linear"
+            ],
+            "symbols": [
+              "k"
+            ],
+            "index_bases": [
+              "h"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "^B",
+          "score": 5.7224,
+          "shared": {
+            "symbols": [
+              "k"
+            ]
+          },
+          "reasons": [
+            "角色相同",
+            "量词提示",
+            "原文另有附属块"
+          ]
+        },
+        {
+          "key": "parameter.0",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        }
+      ],
+      "combinations": [],
+      "attached": [
+        "b4"
+      ]
+    },
+    "b4": {
+      "ranked": [
+        {
+          "key": "C",
+          "score": 9.8926,
+          "shared": {
+            "terms": [
+              "id"
+            ],
+            "symbols": [
+              "h",
+              "k"
+            ],
+            "operators": [
+              "+",
+              "=",
+              "∘"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "B",
+          "score": 9.5426,
+          "shared": {
+            "terms": [
+              "id"
+            ],
+            "symbols": [
+              "h",
+              "k"
+            ],
+            "operators": [
+              "+",
+              "=",
+              "∘"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "A",
+          "score": 9.3379,
+          "shared": {
+            "terms": [
+              "id"
+            ],
+            "symbols": [
+              "h",
+              "k"
+            ],
+            "operators": [
+              "+",
+              "=",
+              "∘"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "^A",
+          "score": 3.2476,
+          "shared": {
+            "symbols": [
+              "h",
+              "k"
+            ],
+            "operators": [
+              "+"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "^B",
+          "score": 0.7224,
+          "shared": {
+            "symbols": [
+              "k"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.0",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        }
+      ],
+      "combinations": [],
+      "attached": []
+    }
+  },
+  "matches": [
+    {
+      "blocks": [
+        "b1"
+      ],
+      "targets": [
+        "parameter.0"
+      ],
+      "status": "partial",
+      "by": "model",
+      "reason": "原文 ℝⁿ 的维数 n 对应目录中的参数声明 n : ℕ；目录没有把 U 作为独立对象声明，BallForm n k 只隐含球上的形式空间背景。",
+      "remaining": "U 本身及其“开单位球”条件没有独立的形式位置可定位。",
+      "locations": [
+        {
+          "key": "parameter.0",
+          "mode": "type_or_context",
+          "view": "original",
+          "paths": [
+            "parameter.0"
+          ],
+          "within": null,
+          "scope": [],
+          "binders": [
+            "parameter.0"
+          ],
+          "units": [
+            "parameter.0"
+          ],
+          "shared": false
+        }
+      ]
+    },
+    {
+      "blocks": [
+        "b2",
+        "b3"
+      ],
+      "targets": [
+        "^A",
+        "^B"
+      ],
+      "status": "partial",
+      "by": "model",
+      "reason": "b2 的 E^k(U) 只能对应 ^A 绑定类型中出现的 BallForm n k 与 BallForm n (k+1)；b3 的线性变换 h_k : E^k(U) → E^(k-1)(U) 对应 ^A 中 h 的类型 (k : ℕ) → BallForm n (k+1) →ₗ[ℝ] BallForm n k，整体索引平移一位；原文“每个 k ≥ 1”对应 ^B 的 ∀ k : ℕ，其中形式 k 对应原文 k+1。",
+      "remaining": "目录未给出 E^k(U)（或 BallForm）与 U 的独立声明或定义展开，故 b2 的名称定义内部不能单独定位；映射 h 及其全称量词部分已定位。",
+      "locations": [
+        {
+          "key": "^A",
+          "mode": "head_only",
+          "view": "original",
+          "paths": [
+            "goal"
+          ],
+          "within": null,
+          "scope": [
+            "parameter.0"
+          ],
+          "binders": [
+            "goal.binder"
+          ],
+          "units": [
+            "^A"
+          ],
+          "shared": false
+        },
+        {
+          "key": "^B",
+          "mode": "head_only",
+          "view": "original",
+          "paths": [
+            "goal.body"
+          ],
+          "within": "A",
+          "scope": [
+            "parameter.0",
+            "goal.binder"
+          ],
+          "binders": [
+            "goal.body.binder"
+          ],
+          "units": [
+            "^B"
+          ],
+          "shared": false
+        }
+      ]
+    },
+    {
+      "blocks": [
+        "b4"
+      ],
+      "targets": [
+        "C"
+      ],
+      "status": "matched",
+      "by": "model",
+      "reason": "C 中 h (k + 1) ∘ₗ ballD n (k + 1) + ballD n k ∘ₗ h k = LinearMap.id 对应原文 h_(k+1)∘d+d∘h_k=id，ballD 承载微分 d，k 由 ^A/^B 的索引约定绑定且同样平移一位。",
+      "remaining": "",
+      "locations": [
+        {
+          "key": "C",
+          "mode": "whole_subtree",
+          "view": "original",
+          "paths": [
+            "goal.body.body"
+          ],
+          "within": "B",
+          "scope": [
+            "parameter.0",
+            "goal.binder",
+            "goal.body.binder"
+          ],
+          "binders": [],
+          "units": [
+            "C"
+          ],
+          "shared": false
+        }
+      ]
+    }
+  ],
+  "model": {
+    "mode": "replay",
+    "request_sha256": "14e64d2aab71d232f4a877068aa86631245d94515f94d1cba6db437de0eb1d2c",
+    "replayed_from": "runs/20261214-190933-04e6dfaa/B/p08",
+    "nonce": "45GW-Z6T",
+    "usage": "deepseek-flash | 1771 in / 12101 out",
+    "repairs": 0
+  },
+  "unreferenced": [],
+  "errors": []
+}

@@ -1,0 +1,1632 @@
+{
+  "case": {
+    "id": "p07",
+    "round": "B",
+    "title": "可定向性的三种刻画",
+    "baseline": "v0.8.5-r3",
+    "nl": {
+      "blocks": [
+        {
+          "id": "b1",
+          "role": "declaration",
+          "text": "Let M be a differentiable manifold of dimension n.",
+          "subject_from": null,
+          "explanations": [],
+          "introduces_variable": true,
+          "declaration_spans": [
+            "M"
+          ],
+          "sentence": "s1",
+          "span": [
+            0,
+            42
+          ],
+          "source_span": [
+            0,
+            50
+          ],
+          "features": {
+            "symbols": [
+              "M",
+              "n"
+            ],
+            "index_bases": [],
+            "declared": [
+              "M"
+            ],
+            "terms": [
+              "differentiable",
+              "dimension",
+              "manifold"
+            ],
+            "operators": [],
+            "formulas": [],
+            "cues": []
+          }
+        },
+        {
+          "id": "b2",
+          "role": "conclusion",
+          "text": "the following are equivalent: (a) M is orientable.",
+          "subject_from": null,
+          "explanations": [],
+          "introduces_variable": false,
+          "declaration_spans": [],
+          "sentence": "s2",
+          "span": [
+            46,
+            89
+          ],
+          "source_span": [
+            56,
+            106
+          ],
+          "features": {
+            "symbols": [
+              "M"
+            ],
+            "index_bases": [],
+            "declared": [],
+            "terms": [
+              "orientable"
+            ],
+            "operators": [],
+            "formulas": [],
+            "cues": []
+          }
+        },
+        {
+          "id": "b3",
+          "role": "conclusion",
+          "text": "(b) There is a collection \\phi = {(V,\\psi)} of coordinate systems on M",
+          "subject_from": null,
+          "explanations": [],
+          "introduces_variable": true,
+          "declaration_spans": [
+            "\\phi",
+            "(V,\\psi)"
+          ],
+          "sentence": "s2",
+          "span": [
+            89,
+            147
+          ],
+          "source_span": [
+            107,
+            177
+          ],
+          "features": {
+            "symbols": [
+              "M",
+              "V",
+              "φ",
+              "ψ"
+            ],
+            "index_bases": [],
+            "declared": [
+              "V",
+              "φ",
+              "ψ"
+            ],
+            "terms": [
+              "collection",
+              "coordinate",
+              "systems"
+            ],
+            "operators": [
+              "="
+            ],
+            "formulas": [
+              "(b) There is a collection \\phi = {(V,\\psi)} of coordinate systems on M"
+            ],
+            "cues": [
+              "exists"
+            ]
+          }
+        },
+        {
+          "id": "b4",
+          "role": "condition",
+          "text": "such that M= \\bigcup_{(V,psi)\\in \\phi}",
+          "subject_from": null,
+          "explanations": [],
+          "introduces_variable": false,
+          "declaration_spans": [],
+          "sentence": "s2",
+          "span": [
+            147,
+            181
+          ],
+          "source_span": [
+            178,
+            216
+          ],
+          "features": {
+            "symbols": [
+              "M",
+              "V",
+              "φ"
+            ],
+            "index_bases": [],
+            "declared": [],
+            "terms": [
+              "bigcup",
+              "psi"
+            ],
+            "operators": [
+              "=",
+              "∈"
+            ],
+            "formulas": [
+              "such that M= \\bigcup_{(V,psi)\\in \\phi}"
+            ],
+            "cues": []
+          }
+        },
+        {
+          "id": "b5",
+          "role": "condition",
+          "text": "and det(\\partial x_i/\\partial y_j)>0 on U \\cap V",
+          "subject_from": null,
+          "explanations": [],
+          "introduces_variable": false,
+          "declaration_spans": [],
+          "sentence": "s2",
+          "span": [
+            181,
+            222
+          ],
+          "source_span": [
+            217,
+            265
+          ],
+          "features": {
+            "symbols": [
+              "U",
+              "V",
+              "x_i",
+              "y_j"
+            ],
+            "index_bases": [
+              "x",
+              "y"
+            ],
+            "declared": [],
+            "terms": [
+              "det"
+            ],
+            "operators": [
+              "/",
+              ">",
+              "∂",
+              "∩"
+            ],
+            "formulas": [
+              "and det(\\partial x_i/\\partial y_j)>0 on U \\cap V"
+            ],
+            "cues": []
+          }
+        },
+        {
+          "id": "b6",
+          "role": "condition",
+          "text": "whenever (U,x_1,...,x_n) and (V,y_1,...,y_n) belong to \\phi.",
+          "subject_from": null,
+          "explanations": [],
+          "introduces_variable": true,
+          "declaration_spans": [
+            "(U,x_1,...,x_n)",
+            "(V,y_1,...,y_n)"
+          ],
+          "sentence": "s2",
+          "span": [
+            222,
+            276
+          ],
+          "source_span": [
+            266,
+            326
+          ],
+          "features": {
+            "symbols": [
+              "U",
+              "V",
+              "x1",
+              "x_n",
+              "y1",
+              "y_n",
+              "φ"
+            ],
+            "index_bases": [
+              "x",
+              "y"
+            ],
+            "declared": [
+              "U",
+              "V",
+              "x1",
+              "x_n",
+              "y1",
+              "y_n"
+            ],
+            "terms": [
+              "belong"
+            ],
+            "operators": [],
+            "formulas": [],
+            "cues": [
+              "condition"
+            ]
+          }
+        },
+        {
+          "id": "b7",
+          "role": "conclusion",
+          "text": "(c) There is a nowhere-vanishing n-form on M.",
+          "subject_from": null,
+          "explanations": [],
+          "introduces_variable": true,
+          "declaration_spans": [
+            "a nowhere-vanishing n-form on M"
+          ],
+          "sentence": "s2",
+          "span": [
+            276,
+            314
+          ],
+          "source_span": [
+            327,
+            372
+          ],
+          "features": {
+            "symbols": [
+              "M",
+              "n"
+            ],
+            "index_bases": [],
+            "declared": [
+              "M",
+              "n"
+            ],
+            "terms": [
+              "form",
+              "nowhere",
+              "vanishing"
+            ],
+            "operators": [],
+            "formulas": [],
+            "cues": [
+              "exists"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "id": "r1",
+          "kind": "implies",
+          "args": [
+            "b6",
+            "b5"
+          ],
+          "within": null
+        },
+        {
+          "id": "r2",
+          "kind": "and",
+          "args": [
+            "b4",
+            "r1"
+          ],
+          "within": "b3"
+        },
+        {
+          "id": "r3",
+          "kind": "iff",
+          "args": [
+            "b2",
+            "b3"
+          ],
+          "within": null
+        },
+        {
+          "id": "r4",
+          "kind": "iff",
+          "args": [
+            "b3",
+            "b7"
+          ],
+          "within": null
+        },
+        {
+          "id": "r5",
+          "kind": "and",
+          "args": [
+            "r3",
+            "r4"
+          ],
+          "within": null
+        }
+      ],
+      "warnings": [
+        "r2 within=b3 引用 r1 within=None"
+      ],
+      "prefixes": {
+        "s1": "",
+        "s2": "Then"
+      },
+      "source": "Let M be a differentiable manifold of dimension n. Then the following are equivalent: (a) M is orientable. (b) There is a collection \\phi = {(V,\\psi)} of coordinate systems on M such that M= \\bigcup_{(V,psi)\\in \\phi} and det(\\partial x_i/\\partial y_j)>0 on U \\cap V whenever (U,x_1,...,x_n) and (V,y_1,...,y_n) belong to \\phi. (c) There is a nowhere-vanishing n-form on M.",
+      "issues": []
+    },
+    "views": {
+      "original": {
+        "view": "original",
+        "formula": "and(iff(A, B), iff(B, C))",
+        "roots": [
+          "A",
+          "B",
+          "B",
+          "C"
+        ],
+        "catalog": {
+          "parameter.0": {
+            "kind": "outer",
+            "role": "declaration",
+            "text": "M : SmoothManifold",
+            "expression": "SmoothManifold",
+            "units": [
+              "parameter.0"
+            ],
+            "paths": [
+              "parameter.0"
+            ],
+            "scope": [],
+            "refs": [],
+            "binders": [
+              "parameter.0"
+            ],
+            "within": null,
+            "predicate": "ReferenceDataset15.SmoothManifold",
+            "children": [],
+            "mode": "type_or_context",
+            "features": {
+              "symbols": [
+                "M"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "manifold",
+                "smooth"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": []
+            },
+            "names": [
+              "M"
+            ]
+          },
+          "A": {
+            "kind": "atom",
+            "role": "conclusion",
+            "within": null,
+            "refs": [
+              "parameter.0"
+            ],
+            "scope": [
+              "parameter.0"
+            ],
+            "binders": [],
+            "paths": [
+              "goal.0.0"
+            ],
+            "predicate": "ReferenceDataset15.Orientable",
+            "children": [],
+            "body": null,
+            "value": null,
+            "text": "Orientable M",
+            "units": [
+              "A"
+            ],
+            "mode": "whole_subtree",
+            "features": {
+              "symbols": [
+                "M"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "orientable"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": []
+            },
+            "names": [
+              "M"
+            ]
+          },
+          "B": {
+            "kind": "atom",
+            "role": "conclusion",
+            "within": null,
+            "refs": [
+              "parameter.0"
+            ],
+            "scope": [
+              "parameter.0"
+            ],
+            "binders": [],
+            "paths": [
+              "goal.0.1",
+              "goal.1.0"
+            ],
+            "predicate": "ReferenceDataset15.PositiveAtlas",
+            "children": [],
+            "body": null,
+            "value": null,
+            "text": "PositiveAtlas M",
+            "units": [
+              "B"
+            ],
+            "mode": "whole_subtree",
+            "features": {
+              "symbols": [
+                "M"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "atlas",
+                "positive"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": []
+            },
+            "names": [
+              "M"
+            ]
+          },
+          "E": {
+            "kind": "atom",
+            "role": "conclusion",
+            "within": "D",
+            "refs": [
+              "parameter.0",
+              "goal.1.1.binder",
+              "goal.1.1.body.binder"
+            ],
+            "scope": [
+              "parameter.0",
+              "goal.1.1.binder",
+              "goal.1.1.body.binder"
+            ],
+            "binders": [],
+            "paths": [
+              "goal.1.1.body.body"
+            ],
+            "predicate": "Ne",
+            "children": [],
+            "body": null,
+            "value": null,
+            "text": "↑w x ≠ 0",
+            "units": [
+              "E"
+            ],
+            "mode": "whole_subtree",
+            "features": {
+              "symbols": [
+                "w",
+                "x"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [],
+              "operators": [
+                "≠"
+              ],
+              "formulas": [
+                "↑w x ≠ 0"
+              ],
+              "cues": []
+            },
+            "names": [
+              "M",
+              "w",
+              "x"
+            ]
+          },
+          "^D": {
+            "kind": "forall",
+            "role": "conclusion",
+            "within": "C",
+            "refs": [],
+            "scope": [
+              "parameter.0",
+              "goal.1.1.binder"
+            ],
+            "binders": [
+              "goal.1.1.body.binder"
+            ],
+            "paths": [
+              "goal.1.1.body"
+            ],
+            "predicate": null,
+            "children": [],
+            "body": null,
+            "value": null,
+            "text": "∀ x : M.carrier",
+            "units": [
+              "^D"
+            ],
+            "mode": "head_only",
+            "features": {
+              "symbols": [
+                "M",
+                "x"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "carrier"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": [
+                "forall"
+              ]
+            },
+            "names": [
+              "x"
+            ]
+          },
+          "D": {
+            "kind": "forall",
+            "role": "conclusion",
+            "within": "C",
+            "refs": [
+              "parameter.0",
+              "goal.1.1.binder"
+            ],
+            "scope": [
+              "parameter.0",
+              "goal.1.1.binder"
+            ],
+            "binders": [
+              "goal.1.1.body.binder"
+            ],
+            "paths": [
+              "goal.1.1.body"
+            ],
+            "predicate": null,
+            "children": [
+              "E"
+            ],
+            "body": "E",
+            "value": null,
+            "text": "∀ x : M.carrier · E",
+            "units": [
+              "^D",
+              "E"
+            ],
+            "mode": "whole_subtree",
+            "features": {
+              "symbols": [
+                "M",
+                "x"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "carrier"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": [
+                "forall"
+              ]
+            },
+            "names": [
+              "M",
+              "w",
+              "x"
+            ]
+          },
+          "^C": {
+            "kind": "exists",
+            "role": "conclusion",
+            "within": null,
+            "refs": [],
+            "scope": [
+              "parameter.0"
+            ],
+            "binders": [
+              "goal.1.1.binder"
+            ],
+            "paths": [
+              "goal.1.1"
+            ],
+            "predicate": null,
+            "children": [],
+            "body": null,
+            "value": null,
+            "text": "∃ w : Form M M.dim",
+            "units": [
+              "^C"
+            ],
+            "mode": "head_only",
+            "features": {
+              "symbols": [
+                "M",
+                "w"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "dim",
+                "form"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": [
+                "exists"
+              ]
+            },
+            "names": [
+              "w"
+            ]
+          },
+          "C": {
+            "kind": "exists",
+            "role": "conclusion",
+            "within": null,
+            "refs": [
+              "parameter.0"
+            ],
+            "scope": [
+              "parameter.0"
+            ],
+            "binders": [
+              "goal.1.1.binder"
+            ],
+            "paths": [
+              "goal.1.1"
+            ],
+            "predicate": null,
+            "children": [
+              "D"
+            ],
+            "body": "D",
+            "value": null,
+            "text": "∃ w : Form M M.dim · D",
+            "units": [
+              "^C",
+              "^D",
+              "E"
+            ],
+            "mode": "whole_subtree",
+            "features": {
+              "symbols": [
+                "M",
+                "w"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "dim",
+                "form"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": [
+                "exists"
+              ]
+            },
+            "names": [
+              "M",
+              "w"
+            ]
+          }
+        },
+        "relations": [
+          {
+            "id": "r1",
+            "kind": "iff",
+            "args": [
+              "A",
+              "B"
+            ],
+            "within": null,
+            "source_node_ids": [
+              "goal.0"
+            ]
+          },
+          {
+            "id": "r2",
+            "kind": null,
+            "args": [
+              "E"
+            ],
+            "within": "D",
+            "source_node_ids": []
+          },
+          {
+            "id": "r3",
+            "kind": null,
+            "args": [
+              "D"
+            ],
+            "within": "C",
+            "source_node_ids": []
+          },
+          {
+            "id": "r4",
+            "kind": "iff",
+            "args": [
+              "B",
+              "C"
+            ],
+            "within": null,
+            "source_node_ids": [
+              "goal.1"
+            ]
+          },
+          {
+            "id": "r5",
+            "kind": "and",
+            "args": [
+              "r1",
+              "r4"
+            ],
+            "within": null,
+            "source_node_ids": [
+              "goal"
+            ],
+            "transformation": "associative_flatten"
+          }
+        ],
+        "bindings": {
+          "parameter.0": {
+            "binder_info": "Lean.BinderInfo.default",
+            "id": "parameter.0",
+            "is_proposition": false,
+            "name": "M",
+            "role": "declaration",
+            "type": "SmoothManifold",
+            "display_name": "M"
+          },
+          "goal.1.1.binder": {
+            "binder_info": "Lean.BinderInfo.default",
+            "id": "goal.1.1.binder",
+            "is_proposition": false,
+            "name": "w",
+            "role": "declaration",
+            "type": "Form M M.dim"
+          },
+          "goal.1.1.body.binder": {
+            "binder_info": "Lean.BinderInfo.default",
+            "id": "goal.1.1.body.binder",
+            "is_proposition": false,
+            "name": "x",
+            "role": "declaration",
+            "type": "M.carrier"
+          }
+        }
+      }
+    },
+    "active": "original",
+    "input_hashes": {
+      "../nl-logic-tree-cleanup-archive-2026-12-08/逻辑块规则测试_v0.8.5-r3_2026-12-08/agent_b/p07.json": "d620ac72cdbe2515ab934069654431a1fa88d469dc74d4dce3928821c5f873f7",
+      "../形式化侧方法复核_2026-12-08/formal_pipeline/runs/20261209-135849-5ede89/p07/structure.json": "13f325f9599bd058a1b25a98cc49619b4336e93604a9021250bcc632bb8ffeca",
+      "../形式化侧方法复核_2026-12-08/formal_pipeline/runs/20261209-135849-5ede89/p07/conclusion/conclusion.json": "4f9ec9158491157a673c1807657d8e5a9d389d32a78839b029419dc4c643ec7d"
+    }
+  },
+  "candidates": {
+    "b1": {
+      "ranked": [
+        {
+          "key": "parameter.0",
+          "score": 8.4399,
+          "shared": {
+            "terms": [
+              "manifold"
+            ],
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "A",
+          "score": 1,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "B",
+          "score": 1,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "E",
+          "score": 1,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "^C",
+          "score": 1,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "^D",
+          "score": 1,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "D",
+          "score": 0.65,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "C",
+          "score": 0.4453,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": []
+        }
+      ],
+      "combinations": [
+        {
+          "targets": [
+            "A",
+            "parameter.0"
+          ],
+          "reason": "内容与显式声明或外层限制"
+        },
+        {
+          "targets": [
+            "B",
+            "parameter.0"
+          ],
+          "reason": "内容与显式声明或外层限制"
+        },
+        {
+          "targets": [
+            "E",
+            "parameter.0"
+          ],
+          "reason": "内容与显式声明或外层限制"
+        }
+      ],
+      "attached": []
+    },
+    "b2": {
+      "ranked": [
+        {
+          "key": "A",
+          "score": 7.8399,
+          "shared": {
+            "terms": [
+              "orientable"
+            ],
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "B",
+          "score": 1.5,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "E",
+          "score": 1.5,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "D",
+          "score": 1.15,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "^C",
+          "score": 1,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "^D",
+          "score": 1,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "parameter.0",
+          "score": 1,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "C",
+          "score": 0.9453,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        }
+      ],
+      "combinations": [],
+      "attached": []
+    },
+    "b3": {
+      "ranked": [
+        {
+          "key": "^C",
+          "score": 5.5,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": [
+            "角色相同",
+            "量词提示",
+            "原文另有附属块"
+          ]
+        },
+        {
+          "key": "^D",
+          "score": 3.5,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": [
+            "角色相同",
+            "原文另有附属块"
+          ]
+        },
+        {
+          "key": "C",
+          "score": 2.9453,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": [
+            "角色相同",
+            "量词提示"
+          ]
+        },
+        {
+          "key": "A",
+          "score": 1.5,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "B",
+          "score": 1.5,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "E",
+          "score": 1.5,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "D",
+          "score": 1.15,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "parameter.0",
+          "score": 1,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": []
+        }
+      ],
+      "combinations": [],
+      "attached": [
+        "b4",
+        "b5",
+        "b6"
+      ]
+    },
+    "b4": {
+      "ranked": [
+        {
+          "key": "A",
+          "score": 1,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "B",
+          "score": 1,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "E",
+          "score": 1,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.0",
+          "score": 1,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "D",
+          "score": 0.65,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "^C",
+          "score": 0.5,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "^D",
+          "score": 0.5,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "C",
+          "score": 0.4453,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": []
+        }
+      ],
+      "combinations": [],
+      "attached": []
+    },
+    "b5": {
+      "ranked": [
+        {
+          "key": "E",
+          "score": 0.7392,
+          "shared": {
+            "index_bases": [
+              "x"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "D",
+          "score": 0.3892,
+          "shared": {
+            "index_bases": [
+              "x"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "^D",
+          "score": 0.2392,
+          "shared": {
+            "index_bases": [
+              "x"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "C",
+          "score": 0.1845,
+          "shared": {
+            "index_bases": [
+              "x"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "A",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "B",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "parameter.0",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "^C",
+          "score": -0.5,
+          "shared": {},
+          "reasons": []
+        }
+      ],
+      "combinations": [],
+      "attached": []
+    },
+    "b6": {
+      "ranked": [
+        {
+          "key": "E",
+          "score": 0.7392,
+          "shared": {
+            "index_bases": [
+              "x"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "^D",
+          "score": 0.7392,
+          "shared": {
+            "index_bases": [
+              "x"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "D",
+          "score": 0.3892,
+          "shared": {
+            "index_bases": [
+              "x"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "C",
+          "score": 0.1845,
+          "shared": {
+            "index_bases": [
+              "x"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "A",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "B",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "^C",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "parameter.0",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        }
+      ],
+      "combinations": [],
+      "attached": []
+    },
+    "b7": {
+      "ranked": [
+        {
+          "key": "C",
+          "score": 9.1152,
+          "shared": {
+            "terms": [
+              "form"
+            ],
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": [
+            "角色相同",
+            "量词提示",
+            "量词和正文可合看"
+          ]
+        },
+        {
+          "key": "^C",
+          "score": 8.6699,
+          "shared": {
+            "terms": [
+              "form"
+            ],
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": [
+            "角色相同",
+            "量词提示"
+          ]
+        },
+        {
+          "key": "D",
+          "score": 2.15,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": [
+            "角色相同",
+            "量词和正文可合看"
+          ]
+        },
+        {
+          "key": "A",
+          "score": 1.5,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "B",
+          "score": 1.5,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "E",
+          "score": 1.5,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "^D",
+          "score": 1.5,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "parameter.0",
+          "score": 1,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": []
+        }
+      ],
+      "combinations": [],
+      "attached": []
+    }
+  },
+  "matches": [
+    {
+      "blocks": [
+        "b1"
+      ],
+      "targets": [
+        "parameter.0"
+      ],
+      "status": "partial",
+      "by": "model",
+      "reason": "原文首次声明 M 为微分流形，对应参数声明 M : SmoothManifold；维度 n 在目录中没有独立表达。",
+      "remaining": "尚缺 M 的维数 n 的定位",
+      "locations": [
+        {
+          "key": "parameter.0",
+          "mode": "type_or_context",
+          "view": "original",
+          "paths": [
+            "parameter.0"
+          ],
+          "within": null,
+          "scope": [],
+          "binders": [
+            "parameter.0"
+          ],
+          "units": [
+            "parameter.0"
+          ],
+          "shared": false
+        }
+      ]
+    },
+    {
+      "blocks": [
+        "b2"
+      ],
+      "targets": [
+        "A"
+      ],
+      "status": "matched",
+      "by": "model",
+      "reason": "原文 (a) M is orientable 直接对应 A 的 Orientable M；等价引导语无独立数学位置。",
+      "remaining": "",
+      "locations": [
+        {
+          "key": "A",
+          "mode": "whole_subtree",
+          "view": "original",
+          "paths": [
+            "goal.0.0"
+          ],
+          "within": null,
+          "scope": [
+            "parameter.0"
+          ],
+          "binders": [],
+          "units": [
+            "A"
+          ],
+          "shared": false
+        }
+      ]
+    },
+    {
+      "blocks": [
+        "b3",
+        "b4",
+        "b5",
+        "b6"
+      ],
+      "targets": [
+        "B"
+      ],
+      "status": "partial",
+      "by": "model",
+      "reason": "b3 的坐标系统集合 φ、b4 的 M 等于并集、b5 的正 Jacobian 行列式条件与 b6 的 (U,x)、(V,y) 成员限定共同描述正图册，只能对应聚合位置 B 的 PositiveAtlas M。",
+      "remaining": "PositiveAtlas 内部未展开，φ 的成员结构、覆盖等式、行列式正性条件及 U、V 的成员关系无法逐项定位",
+      "locations": [
+        {
+          "key": "B",
+          "mode": "whole_subtree",
+          "view": "original",
+          "paths": [
+            "goal.0.1",
+            "goal.1.0"
+          ],
+          "within": null,
+          "scope": [
+            "parameter.0"
+          ],
+          "binders": [],
+          "units": [
+            "B"
+          ],
+          "shared": false
+        }
+      ]
+    },
+    {
+      "blocks": [
+        "b7"
+      ],
+      "targets": [
+        "C"
+      ],
+      "status": "matched",
+      "by": "model",
+      "reason": "原文存在无处消失的 n-形式，对应 C 的存在量词 w : Form M M.dim 及其后代 D 的全称 x : M.carrier 和 E 的 w x ≠ 0；C 是包含必要绑定的最小完整子树。",
+      "remaining": "",
+      "locations": [
+        {
+          "key": "C",
+          "mode": "whole_subtree",
+          "view": "original",
+          "paths": [
+            "goal.1.1"
+          ],
+          "within": null,
+          "scope": [
+            "parameter.0"
+          ],
+          "binders": [
+            "goal.1.1.binder"
+          ],
+          "units": [
+            "^C",
+            "^D",
+            "E"
+          ],
+          "shared": false
+        }
+      ]
+    }
+  ],
+  "model": {
+    "mode": "replay",
+    "request_sha256": "408182bf3639d0046e150c5583276bb7fb8b32dd41fca925ded87145e44d4236",
+    "replayed_from": "runs/20261214-190933-04e6dfaa/B/p07",
+    "nonce": "YYC7-GF5",
+    "usage": "deepseek-flash | 2150 in / 3725 out",
+    "repairs": 0
+  },
+  "unreferenced": [],
+  "errors": []
+}

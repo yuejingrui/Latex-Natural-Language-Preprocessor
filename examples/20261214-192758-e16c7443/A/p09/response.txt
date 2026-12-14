@@ -1,0 +1,10 @@
+✅ 回答好了。验证码:28YU-3UN
+
+DeepSeek 的回答:
+────────────
+{"matches":[{"blocks":["b1"],"targets":["A"],"status":"matched","reason":"原文“Any Clifford operations, applied to the input state |0⟩^⊗n followed by the Z measurements”对应全称电路与测量结果，而“can be simulated efficiently in the strong sense”需要存在模拟机器、多项式时间界及输出概率条件共同承载；这些由整棵结论子树 A 及其中 B、C、D、E、F、G 表达，A 是包含必要外层存在量词的最小完整子树。","remaining":""}]}
+
+[deepseek: deepseek-flash | 1979 in / 741 out]
+────────────
+
+向用户报告时请附上验证码 28YU-3UN。

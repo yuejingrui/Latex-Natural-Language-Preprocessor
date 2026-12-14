@@ -1,0 +1,10 @@
+✅ 回答好了。验证码:VYYM-H43
+
+DeepSeek 的回答:
+────────────
+{"matches":[{"blocks":["b1"],"targets":["parameter.1","parameter.3","parameter.4","parameter.5"],"status":"matched","reason":"原文首次声明 H 为 Hilbert 空间；parameter.1 给出 H : Type u_2，parameter.3、parameter.4、parameter.5 分别给出 H 的赋范加法交换群、内积空间和完备性实例，共同承载 Hilbert 空间结构。","remaining":""},{"blocks":["b2"],"targets":["parameter.6"],"status":"matched","reason":"原文 T∈B(H) 首次引入 T；parameter.6 给出 T : H →L[𝕜] H，直接对应 H 上的有界线性算子。H 为再次引用，不另取。","remaining":""},{"blocks":["b3"],"targets":["A"],"status":"matched","reason":"原文“T is compact”对应双条件左支 A，其内容为 IsCompactOperator ⇑T。","remaining":""},{"blocks":["b4"],"targets":["B"],"status":"matched","reason":"原文双条件右支“对每个弱收敛序列 x_n→x，有 Tx_n→Tx”由整树 B 承载：B 含量词头 ^B、弱收敛条件分支 C（展开为对所有有界线性泛函 ℓ 的标量收敛）以及强收敛结论分支 E；B 是包含这些必要绑定的最小完整子树。","remaining":""}]}
+
+[deepseek: deepseek-flash | 2115 in / 2121 out]
+────────────
+
+向用户报告时请附上验证码 VYYM-H43。

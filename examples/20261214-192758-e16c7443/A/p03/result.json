@@ -1,0 +1,1852 @@
+{
+  "case": {
+    "id": "p03",
+    "round": "A",
+    "title": "光滑向量场的三种刻画",
+    "baseline": "v0.8.5-r3",
+    "nl": {
+      "blocks": [
+        {
+          "id": "b1",
+          "role": "declaration",
+          "text": "Let X be a vector field on M.",
+          "subject_from": null,
+          "explanations": [],
+          "introduces_variable": true,
+          "declaration_spans": [
+            "X"
+          ],
+          "sentence": "s1",
+          "span": [
+            0,
+            22
+          ],
+          "source_span": [
+            0,
+            29
+          ],
+          "features": {
+            "symbols": [
+              "M",
+              "X"
+            ],
+            "index_bases": [],
+            "declared": [
+              "X"
+            ],
+            "terms": [
+              "field",
+              "vector"
+            ],
+            "operators": [],
+            "formulas": [],
+            "cues": []
+          }
+        },
+        {
+          "id": "b2",
+          "role": "conclusion",
+          "text": "the following are equivalent: (a) X is C^\\infty",
+          "subject_from": null,
+          "explanations": [],
+          "introduces_variable": false,
+          "declaration_spans": [],
+          "sentence": "s2",
+          "span": [
+            26,
+            66
+          ],
+          "source_span": [
+            35,
+            82
+          ],
+          "features": {
+            "symbols": [
+              "C",
+              "X"
+            ],
+            "index_bases": [],
+            "declared": [],
+            "terms": [],
+            "operators": [
+              "^",
+              "∞"
+            ],
+            "formulas": [
+              "the following are equivalent: (a) X is C^\\infty"
+            ],
+            "cues": []
+          }
+        },
+        {
+          "id": "b3",
+          "role": "condition",
+          "text": "(b) If (U, x1, ..., X_d) is a coordinate system on M,",
+          "subject_from": null,
+          "explanations": [],
+          "introduces_variable": true,
+          "declaration_spans": [
+            "(U, x1, ..., X_d)"
+          ],
+          "sentence": "s2",
+          "span": [
+            66,
+            108
+          ],
+          "source_span": [
+            83,
+            136
+          ],
+          "features": {
+            "symbols": [
+              "M",
+              "U",
+              "X_d",
+              "x1"
+            ],
+            "index_bases": [
+              "X"
+            ],
+            "declared": [
+              "U",
+              "X_d",
+              "x1"
+            ],
+            "terms": [
+              "coordinate",
+              "system"
+            ],
+            "operators": [],
+            "formulas": [],
+            "cues": [
+              "condition"
+            ]
+          }
+        },
+        {
+          "id": "b4",
+          "role": "condition",
+          "text": "and if {a_i} is the collection of functions on U defined by X|U=\\sum_{i=1}^{d} a_i \\partial/\\partial x_i,",
+          "subject_from": null,
+          "explanations": [],
+          "introduces_variable": true,
+          "declaration_spans": [
+            "{a_i}"
+          ],
+          "sentence": "s2",
+          "span": [
+            108,
+            198
+          ],
+          "source_span": [
+            137,
+            242
+          ],
+          "features": {
+            "symbols": [
+              "U",
+              "X",
+              "a_i",
+              "d",
+              "i",
+              "x_i"
+            ],
+            "index_bases": [
+              "a",
+              "x"
+            ],
+            "declared": [
+              "a_i"
+            ],
+            "terms": [
+              "collection",
+              "defined",
+              "functions"
+            ],
+            "operators": [
+              "/",
+              "=",
+              "^",
+              "∂",
+              "∑"
+            ],
+            "formulas": [
+              "{a_i} is the collection of functions on U defined by X|U=\\sum_{i=1}^{d} a_i \\partial/\\partial x_i"
+            ],
+            "cues": [
+              "condition"
+            ]
+          }
+        },
+        {
+          "id": "b5",
+          "role": "conclusion",
+          "text": "then a_i\\in C^\\infty(U)",
+          "subject_from": null,
+          "explanations": [],
+          "introduces_variable": false,
+          "declaration_spans": [],
+          "sentence": "s2",
+          "span": [
+            198,
+            219
+          ],
+          "source_span": [
+            243,
+            266
+          ],
+          "features": {
+            "symbols": [
+              "C",
+              "U",
+              "a_i"
+            ],
+            "index_bases": [
+              "a"
+            ],
+            "declared": [],
+            "terms": [],
+            "operators": [
+              "^",
+              "∈",
+              "∞"
+            ],
+            "formulas": [
+              "then a_i\\in C^\\infty(U)"
+            ],
+            "cues": [
+              "result"
+            ]
+          }
+        },
+        {
+          "id": "b6",
+          "role": "condition",
+          "text": "(c) Whenever V is open in M",
+          "subject_from": null,
+          "explanations": [],
+          "introduces_variable": true,
+          "declaration_spans": [
+            "V"
+          ],
+          "sentence": "s2",
+          "span": [
+            219,
+            240
+          ],
+          "source_span": [
+            267,
+            294
+          ],
+          "features": {
+            "symbols": [
+              "M",
+              "V"
+            ],
+            "index_bases": [],
+            "declared": [
+              "V"
+            ],
+            "terms": [
+              "open"
+            ],
+            "operators": [],
+            "formulas": [],
+            "cues": [
+              "condition"
+            ]
+          }
+        },
+        {
+          "id": "b7",
+          "role": "condition",
+          "text": "and f\\in C^\\infty(V),",
+          "subject_from": null,
+          "explanations": [],
+          "introduces_variable": true,
+          "declaration_spans": [
+            "f"
+          ],
+          "sentence": "s2",
+          "span": [
+            240,
+            259
+          ],
+          "source_span": [
+            295,
+            316
+          ],
+          "features": {
+            "symbols": [
+              "C",
+              "V",
+              "f"
+            ],
+            "index_bases": [],
+            "declared": [
+              "f"
+            ],
+            "terms": [],
+            "operators": [
+              "^",
+              "∈",
+              "∞"
+            ],
+            "formulas": [
+              "and f\\in C^\\infty(V)"
+            ],
+            "cues": []
+          }
+        },
+        {
+          "id": "b8",
+          "role": "conclusion",
+          "text": "then X(f)\\in C^\\infty(V).",
+          "subject_from": null,
+          "explanations": [],
+          "introduces_variable": false,
+          "declaration_spans": [],
+          "sentence": "s2",
+          "span": [
+            259,
+            282
+          ],
+          "source_span": [
+            317,
+            342
+          ],
+          "features": {
+            "symbols": [
+              "C",
+              "V",
+              "X",
+              "f"
+            ],
+            "index_bases": [],
+            "declared": [],
+            "terms": [],
+            "operators": [
+              "^",
+              "∈",
+              "∞"
+            ],
+            "formulas": [
+              "then X(f)\\in C^\\infty(V)."
+            ],
+            "cues": [
+              "result"
+            ]
+          }
+        }
+      ],
+      "relations": [
+        {
+          "id": "r1",
+          "kind": "and",
+          "args": [
+            "b3",
+            "b4"
+          ],
+          "within": null
+        },
+        {
+          "id": "r2",
+          "kind": "implies",
+          "args": [
+            "r1",
+            "b5"
+          ],
+          "within": null
+        },
+        {
+          "id": "r3",
+          "kind": "and",
+          "args": [
+            "b6",
+            "b7"
+          ],
+          "within": null
+        },
+        {
+          "id": "r4",
+          "kind": "implies",
+          "args": [
+            "r3",
+            "b8"
+          ],
+          "within": null
+        },
+        {
+          "id": "r5",
+          "kind": "iff",
+          "args": [
+            "b2",
+            "r2"
+          ],
+          "within": null
+        },
+        {
+          "id": "r6",
+          "kind": "iff",
+          "args": [
+            "r2",
+            "r4"
+          ],
+          "within": null
+        },
+        {
+          "id": "r7",
+          "kind": "and",
+          "args": [
+            "r5",
+            "r6"
+          ],
+          "within": null
+        }
+      ],
+      "warnings": [],
+      "prefixes": {
+        "s1": "",
+        "s2": "Then "
+      },
+      "source": "Let X be a vector field on M. Then the following are equivalent: (a) X is C^\\infty (b) If (U, x1, ..., X_d) is a coordinate system on M, and if {a_i} is the collection of functions on U defined by X|U=\\sum_{i=1}^{d} a_i \\partial/\\partial x_i, then a_i\\in C^\\infty(U) (c) Whenever V is open in M and f\\in C^\\infty(V), then X(f)\\in C^\\infty(V).",
+      "issues": []
+    },
+    "views": {
+      "original": {
+        "view": "original",
+        "formula": "A",
+        "roots": [
+          "A"
+        ],
+        "catalog": {
+          "parameter.0": {
+            "kind": "outer",
+            "role": "declaration",
+            "text": "M : SmoothManifold",
+            "expression": "SmoothManifold",
+            "units": [
+              "parameter.0"
+            ],
+            "paths": [
+              "parameter.0"
+            ],
+            "scope": [],
+            "refs": [],
+            "binders": [
+              "parameter.0"
+            ],
+            "within": null,
+            "predicate": "ReferenceDataset15.SmoothManifold",
+            "children": [],
+            "mode": "type_or_context",
+            "features": {
+              "symbols": [
+                "M"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "manifold",
+                "smooth"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": []
+            },
+            "names": [
+              "M"
+            ]
+          },
+          "parameter.1": {
+            "kind": "outer",
+            "role": "declaration",
+            "text": "X : Field M",
+            "expression": "Field M",
+            "units": [
+              "parameter.1"
+            ],
+            "paths": [
+              "parameter.1"
+            ],
+            "scope": [],
+            "refs": [
+              "parameter.0"
+            ],
+            "binders": [
+              "parameter.1"
+            ],
+            "within": null,
+            "predicate": "ReferenceDataset15.Field",
+            "children": [],
+            "mode": "type_or_context",
+            "features": {
+              "symbols": [
+                "M",
+                "X"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "field"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": []
+            },
+            "names": [
+              "M",
+              "X"
+            ]
+          },
+          "B": {
+            "kind": "atom",
+            "role": "conclusion",
+            "within": "A",
+            "refs": [
+              "parameter.0",
+              "parameter.1"
+            ],
+            "scope": [
+              "parameter.0",
+              "parameter.1",
+              "goal.binder"
+            ],
+            "binders": [],
+            "paths": [
+              "goal.body.0.0"
+            ],
+            "predicate": "ReferenceDataset15.SmoothField",
+            "children": [],
+            "body": null,
+            "value": null,
+            "text": "SmoothField M X",
+            "units": [
+              "B"
+            ],
+            "mode": "whole_subtree",
+            "features": {
+              "symbols": [
+                "M",
+                "X"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "field",
+                "smooth"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": []
+            },
+            "names": [
+              "M",
+              "X"
+            ]
+          },
+          "C": {
+            "kind": "atom",
+            "role": "conclusion",
+            "within": "A",
+            "refs": [
+              "goal.binder"
+            ],
+            "scope": [
+              "parameter.0",
+              "parameter.1",
+              "goal.binder"
+            ],
+            "binders": [],
+            "paths": [
+              "goal.body.0.1",
+              "goal.body.1.0"
+            ],
+            "predicate": null,
+            "children": [],
+            "body": null,
+            "value": null,
+            "text": "coefficientsSmooth",
+            "units": [
+              "C"
+            ],
+            "mode": "whole_subtree",
+            "features": {
+              "symbols": [],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "coefficients",
+                "smooth"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": []
+            },
+            "names": [
+              "coefficientsSmooth"
+            ]
+          },
+          "D": {
+            "kind": "atom",
+            "role": "conclusion",
+            "within": "A",
+            "refs": [
+              "parameter.0",
+              "parameter.1"
+            ],
+            "scope": [
+              "parameter.0",
+              "parameter.1",
+              "goal.binder"
+            ],
+            "binders": [],
+            "paths": [
+              "goal.body.1.1"
+            ],
+            "predicate": "ReferenceDataset15.ActsSmoothlyOnFunctions",
+            "children": [],
+            "body": null,
+            "value": null,
+            "text": "ActsSmoothlyOnFunctions M X",
+            "units": [
+              "D"
+            ],
+            "mode": "whole_subtree",
+            "features": {
+              "symbols": [
+                "M",
+                "X"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "acts",
+                "functions",
+                "smoothly"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": []
+            },
+            "names": [
+              "M",
+              "X"
+            ]
+          },
+          "^A": {
+            "kind": "let",
+            "role": "conclusion",
+            "within": null,
+            "refs": [],
+            "scope": [
+              "parameter.0",
+              "parameter.1"
+            ],
+            "binders": [
+              "goal.binder"
+            ],
+            "paths": [
+              "goal"
+            ],
+            "predicate": null,
+            "children": [],
+            "body": null,
+            "value": "∀ (c : SmoothChart M) (i : Fin M.dim), SmoothScalarOn M (fun x => (chartVector M c x (X x)).ofLp i) c.chart.source",
+            "text": "let coefficientsSmooth : Prop := ∀ (c : SmoothChart M) (i : Fin M.dim), SmoothScalarOn M (fun x => (chartVector M c x (X x)).ofLp i) c.chart.source",
+            "units": [
+              "^A"
+            ],
+            "mode": "head_only",
+            "features": {
+              "symbols": [
+                "M",
+                "X",
+                "c",
+                "i",
+                "x"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "chart",
+                "coefficients",
+                "dim",
+                "fin",
+                "fun",
+                "lp",
+                "prop",
+                "scalar",
+                "smooth",
+                "source",
+                "vector"
+              ],
+              "operators": [
+                "=",
+                ">"
+              ],
+              "formulas": [
+                "let coefficientsSmooth : Prop := ∀ (c : SmoothChart M) (i : Fin M.dim)",
+                "SmoothScalarOn M (fun x => (chartVector M c x (X x)).ofLp i) c.chart.source"
+              ],
+              "cues": [
+                "forall"
+              ]
+            },
+            "names": [
+              "coefficientsSmooth"
+            ]
+          },
+          "A": {
+            "kind": "let",
+            "role": "conclusion",
+            "within": null,
+            "refs": [
+              "parameter.0",
+              "parameter.1"
+            ],
+            "scope": [
+              "parameter.0",
+              "parameter.1"
+            ],
+            "binders": [
+              "goal.binder"
+            ],
+            "paths": [
+              "goal"
+            ],
+            "predicate": null,
+            "children": [
+              "B",
+              "C",
+              "C",
+              "D"
+            ],
+            "body": "and(iff(B, C), iff(C, D))",
+            "value": "∀ (c : SmoothChart M) (i : Fin M.dim), SmoothScalarOn M (fun x => (chartVector M c x (X x)).ofLp i) c.chart.source",
+            "text": "let coefficientsSmooth : Prop := ∀ (c : SmoothChart M) (i : Fin M.dim), SmoothScalarOn M (fun x => (chartVector M c x (X x)).ofLp i) c.chart.source · and(iff(B, C), iff(C, D))",
+            "units": [
+              "^A",
+              "B",
+              "C",
+              "D"
+            ],
+            "mode": "whole_subtree",
+            "features": {
+              "symbols": [
+                "M",
+                "X",
+                "c",
+                "i",
+                "x"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "chart",
+                "coefficients",
+                "dim",
+                "fin",
+                "fun",
+                "lp",
+                "prop",
+                "scalar",
+                "smooth",
+                "source",
+                "vector"
+              ],
+              "operators": [
+                "=",
+                ">"
+              ],
+              "formulas": [
+                "let coefficientsSmooth : Prop := ∀ (c : SmoothChart M) (i : Fin M.dim)",
+                "SmoothScalarOn M (fun x => (chartVector M c x (X x)).ofLp i) c.chart.source"
+              ],
+              "cues": [
+                "forall"
+              ]
+            },
+            "names": [
+              "M",
+              "X",
+              "coefficientsSmooth"
+            ]
+          }
+        },
+        "relations": [
+          {
+            "id": "r1",
+            "kind": "iff",
+            "args": [
+              "B",
+              "C"
+            ],
+            "within": "A",
+            "source_node_ids": [
+              "goal.body.0"
+            ]
+          },
+          {
+            "id": "r2",
+            "kind": "iff",
+            "args": [
+              "C",
+              "D"
+            ],
+            "within": "A",
+            "source_node_ids": [
+              "goal.body.1"
+            ]
+          },
+          {
+            "id": "r3",
+            "kind": "and",
+            "args": [
+              "r1",
+              "r2"
+            ],
+            "within": "A",
+            "source_node_ids": [
+              "goal.body"
+            ],
+            "transformation": "associative_flatten"
+          }
+        ],
+        "bindings": {
+          "parameter.0": {
+            "binder_info": "Lean.BinderInfo.default",
+            "id": "parameter.0",
+            "is_proposition": false,
+            "name": "M",
+            "role": "declaration",
+            "type": "SmoothManifold",
+            "display_name": "M"
+          },
+          "parameter.1": {
+            "binder_info": "Lean.BinderInfo.default",
+            "id": "parameter.1",
+            "is_proposition": false,
+            "name": "X",
+            "role": "declaration",
+            "type": "Field M",
+            "display_name": "X"
+          },
+          "goal.binder": {
+            "binder_info": "Lean.BinderInfo.default",
+            "id": "goal.binder",
+            "is_proposition": false,
+            "name": "coefficientsSmooth",
+            "role": "declaration",
+            "type": "Prop"
+          }
+        }
+      }
+    },
+    "active": "original",
+    "input_hashes": {
+      "../nl-logic-tree-cleanup-archive-2026-12-08/逻辑块规则测试_v0.8.5-r3_2026-12-08/agent_a/p03.json": "a23055856d0605907606909891d5b7da5de7d65d79dde1373115b9212bb9a4f6",
+      "../形式化侧方法复核_2026-12-08/formal_pipeline/runs/20261209-135849-5ede89/p03/structure.json": "093ece6be4915a476b97b098214569c4dcb200074a2be3b6177444cdc326ea2a",
+      "../形式化侧方法复核_2026-12-08/formal_pipeline/runs/20261209-135849-5ede89/p03/conclusion/conclusion.json": "10e470ef390fc2817ca4d31f6d0e68deed280be9f808b843329ec7ddd74dfd35"
+    }
+  },
+  "candidates": {
+    "b1": {
+      "ranked": [
+        {
+          "key": "A",
+          "score": 9.4926,
+          "shared": {
+            "terms": [
+              "field",
+              "vector"
+            ],
+            "symbols": [
+              "M",
+              "X"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.1",
+          "score": 7.2926,
+          "shared": {
+            "terms": [
+              "field"
+            ],
+            "symbols": [
+              "M",
+              "X"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "B",
+          "score": 6.1926,
+          "shared": {
+            "terms": [
+              "field"
+            ],
+            "symbols": [
+              "M",
+              "X"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "C",
+          "score": 6.1926,
+          "shared": {
+            "terms": [
+              "vector"
+            ],
+            "symbols": [
+              "M",
+              "X"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "^A",
+          "score": 6.1926,
+          "shared": {
+            "terms": [
+              "vector"
+            ],
+            "symbols": [
+              "M",
+              "X"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "D",
+          "score": 2.1926,
+          "shared": {
+            "symbols": [
+              "M",
+              "X"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.0",
+          "score": 2.1,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        }
+      ],
+      "combinations": [
+        {
+          "targets": [
+            "^A",
+            "B"
+          ],
+          "reason": "绑定头与单个完整性质分支"
+        },
+        {
+          "targets": [
+            "^A",
+            "C"
+          ],
+          "reason": "绑定头与单个完整性质分支"
+        },
+        {
+          "targets": [
+            "^A",
+            "D"
+          ],
+          "reason": "绑定头与单个完整性质分支"
+        },
+        {
+          "targets": [
+            "A",
+            "parameter.1"
+          ],
+          "reason": "内容与显式声明或外层限制"
+        },
+        {
+          "targets": [
+            "B",
+            "parameter.1"
+          ],
+          "reason": "内容与显式声明或外层限制"
+        },
+        {
+          "targets": [
+            "D",
+            "parameter.1"
+          ],
+          "reason": "内容与显式声明或外层限制"
+        }
+      ],
+      "attached": []
+    },
+    "b2": {
+      "ranked": [
+        {
+          "key": "B",
+          "score": 1.6926,
+          "shared": {
+            "symbols": [
+              "X"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "C",
+          "score": 1.6926,
+          "shared": {
+            "symbols": [
+              "X"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "D",
+          "score": 1.6926,
+          "shared": {
+            "symbols": [
+              "X"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "^A",
+          "score": 1.1926,
+          "shared": {
+            "symbols": [
+              "X"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "parameter.1",
+          "score": 1.1926,
+          "shared": {
+            "symbols": [
+              "X"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "A",
+          "score": 0.9926,
+          "shared": {
+            "symbols": [
+              "X"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "parameter.0",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        }
+      ],
+      "combinations": [
+        {
+          "targets": [
+            "^A",
+            "B"
+          ],
+          "reason": "量词头或别名与单个分支"
+        },
+        {
+          "targets": [
+            "^A",
+            "C"
+          ],
+          "reason": "量词头或别名与单个分支"
+        },
+        {
+          "targets": [
+            "^A",
+            "D"
+          ],
+          "reason": "量词头或别名与单个分支"
+        }
+      ],
+      "attached": []
+    },
+    "b3": {
+      "ranked": [
+        {
+          "key": "B",
+          "score": 1.4771,
+          "shared": {
+            "symbols": [
+              "M"
+            ],
+            "index_bases": [
+              "X"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "C",
+          "score": 1.4771,
+          "shared": {
+            "symbols": [
+              "M"
+            ],
+            "index_bases": [
+              "X"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "D",
+          "score": 1.4771,
+          "shared": {
+            "symbols": [
+              "M"
+            ],
+            "index_bases": [
+              "X"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "^A",
+          "score": 1.4771,
+          "shared": {
+            "symbols": [
+              "M"
+            ],
+            "index_bases": [
+              "X"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.1",
+          "score": 1.4771,
+          "shared": {
+            "symbols": [
+              "M"
+            ],
+            "index_bases": [
+              "X"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.0",
+          "score": 1,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "A",
+          "score": 0.7771,
+          "shared": {
+            "symbols": [
+              "M"
+            ],
+            "index_bases": [
+              "X"
+            ]
+          },
+          "reasons": []
+        }
+      ],
+      "combinations": [
+        {
+          "targets": [
+            "^A",
+            "B"
+          ],
+          "reason": "绑定头与单个完整性质分支"
+        },
+        {
+          "targets": [
+            "^A",
+            "C"
+          ],
+          "reason": "绑定头与单个完整性质分支"
+        },
+        {
+          "targets": [
+            "^A",
+            "D"
+          ],
+          "reason": "绑定头与单个完整性质分支"
+        },
+        {
+          "targets": [
+            "B",
+            "parameter.0",
+            "parameter.1"
+          ],
+          "reason": "内容与显式声明或外层限制"
+        },
+        {
+          "targets": [
+            "D",
+            "parameter.0",
+            "parameter.1"
+          ],
+          "reason": "内容与显式声明或外层限制"
+        }
+      ],
+      "attached": []
+    },
+    "b4": {
+      "ranked": [
+        {
+          "key": "A",
+          "score": 9.5227,
+          "shared": {
+            "terms": [
+              "functions"
+            ],
+            "symbols": [
+              "X",
+              "i"
+            ],
+            "operators": [
+              "="
+            ],
+            "index_bases": [
+              "x"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "D",
+          "score": 6.0227,
+          "shared": {
+            "terms": [
+              "functions"
+            ],
+            "symbols": [
+              "X"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "C",
+          "score": 5.3926,
+          "shared": {
+            "symbols": [
+              "X",
+              "i"
+            ],
+            "operators": [
+              "="
+            ],
+            "index_bases": [
+              "x"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "^A",
+          "score": 5.3926,
+          "shared": {
+            "symbols": [
+              "X",
+              "i"
+            ],
+            "operators": [
+              "="
+            ],
+            "index_bases": [
+              "x"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "B",
+          "score": 1.1926,
+          "shared": {
+            "symbols": [
+              "X"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.1",
+          "score": 1.1926,
+          "shared": {
+            "symbols": [
+              "X"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.0",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        }
+      ],
+      "combinations": [
+        {
+          "targets": [
+            "^A",
+            "B"
+          ],
+          "reason": "绑定头与单个完整性质分支"
+        },
+        {
+          "targets": [
+            "^A",
+            "C"
+          ],
+          "reason": "绑定头与单个完整性质分支"
+        },
+        {
+          "targets": [
+            "^A",
+            "D"
+          ],
+          "reason": "绑定头与单个完整性质分支"
+        },
+        {
+          "targets": [
+            "A",
+            "parameter.1"
+          ],
+          "reason": "内容与显式声明或外层限制"
+        },
+        {
+          "targets": [
+            "D",
+            "parameter.1"
+          ],
+          "reason": "内容与显式声明或外层限制"
+        },
+        {
+          "targets": [
+            "B",
+            "parameter.1"
+          ],
+          "reason": "内容与显式声明或外层限制"
+        }
+      ],
+      "attached": []
+    },
+    "b5": {
+      "ranked": [
+        {
+          "key": "B",
+          "score": 0.5,
+          "shared": {},
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "C",
+          "score": 0.5,
+          "shared": {},
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "D",
+          "score": 0.5,
+          "shared": {},
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "^A",
+          "score": 0,
+          "shared": {},
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "parameter.0",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "parameter.1",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "A",
+          "score": -0.2,
+          "shared": {},
+          "reasons": [
+            "角色相同"
+          ]
+        }
+      ],
+      "combinations": [],
+      "attached": []
+    },
+    "b6": {
+      "ranked": [
+        {
+          "key": "B",
+          "score": 1,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "C",
+          "score": 1,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "D",
+          "score": 1,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "^A",
+          "score": 1,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.0",
+          "score": 1,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.1",
+          "score": 1,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "A",
+          "score": 0.3,
+          "shared": {
+            "symbols": [
+              "M"
+            ]
+          },
+          "reasons": []
+        }
+      ],
+      "combinations": [
+        {
+          "targets": [
+            "^A",
+            "B"
+          ],
+          "reason": "绑定头与单个完整性质分支"
+        },
+        {
+          "targets": [
+            "^A",
+            "C"
+          ],
+          "reason": "绑定头与单个完整性质分支"
+        },
+        {
+          "targets": [
+            "^A",
+            "D"
+          ],
+          "reason": "绑定头与单个完整性质分支"
+        },
+        {
+          "targets": [
+            "B",
+            "parameter.0",
+            "parameter.1"
+          ],
+          "reason": "内容与显式声明或外层限制"
+        },
+        {
+          "targets": [
+            "D",
+            "parameter.0",
+            "parameter.1"
+          ],
+          "reason": "内容与显式声明或外层限制"
+        }
+      ],
+      "attached": []
+    },
+    "b7": {
+      "ranked": [
+        {
+          "key": "B",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "C",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "D",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "^A",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "parameter.0",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "parameter.1",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "A",
+          "score": -0.7,
+          "shared": {},
+          "reasons": []
+        }
+      ],
+      "combinations": [],
+      "attached": []
+    },
+    "b8": {
+      "ranked": [
+        {
+          "key": "B",
+          "score": 1.6926,
+          "shared": {
+            "symbols": [
+              "X"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "C",
+          "score": 1.6926,
+          "shared": {
+            "symbols": [
+              "X"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "D",
+          "score": 1.6926,
+          "shared": {
+            "symbols": [
+              "X"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "^A",
+          "score": 1.1926,
+          "shared": {
+            "symbols": [
+              "X"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "parameter.1",
+          "score": 1.1926,
+          "shared": {
+            "symbols": [
+              "X"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "A",
+          "score": 0.9926,
+          "shared": {
+            "symbols": [
+              "X"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "parameter.0",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        }
+      ],
+      "combinations": [
+        {
+          "targets": [
+            "^A",
+            "B"
+          ],
+          "reason": "量词头或别名与单个分支"
+        },
+        {
+          "targets": [
+            "^A",
+            "C"
+          ],
+          "reason": "量词头或别名与单个分支"
+        },
+        {
+          "targets": [
+            "^A",
+            "D"
+          ],
+          "reason": "量词头或别名与单个分支"
+        }
+      ],
+      "attached": []
+    }
+  },
+  "matches": [
+    {
+      "blocks": [
+        "b1"
+      ],
+      "targets": [
+        "parameter.1"
+      ],
+      "status": "matched",
+      "by": "model",
+      "reason": "原文“Let X be a vector field on M”中的 X 对应参数声明 X : Field M，Field M 即 M 上向量场的类型。",
+      "remaining": "",
+      "locations": [
+        {
+          "key": "parameter.1",
+          "mode": "type_or_context",
+          "view": "original",
+          "paths": [
+            "parameter.1"
+          ],
+          "within": null,
+          "scope": [],
+          "binders": [
+            "parameter.1"
+          ],
+          "units": [
+            "parameter.1"
+          ],
+          "shared": false
+        }
+      ]
+    },
+    {
+      "blocks": [
+        "b2"
+      ],
+      "targets": [
+        "B"
+      ],
+      "status": "matched",
+      "by": "model",
+      "reason": "分支“(a) X is C^∞”对应 B 的 SmoothField M X；“the following are equivalent”是列举引导语，等价关系由 A 中的关系结构聚合。",
+      "remaining": "",
+      "locations": [
+        {
+          "key": "B",
+          "mode": "whole_subtree",
+          "view": "original",
+          "paths": [
+            "goal.body.0.0"
+          ],
+          "within": "A",
+          "scope": [
+            "parameter.0",
+            "parameter.1",
+            "goal.binder"
+          ],
+          "binders": [],
+          "units": [
+            "B"
+          ],
+          "shared": false
+        }
+      ]
+    },
+    {
+      "blocks": [
+        "b3",
+        "b4",
+        "b5"
+      ],
+      "targets": [
+        "^A"
+      ],
+      "status": "matched",
+      "by": "model",
+      "reason": "^A 的定义值为 ∀ (c : SmoothChart M) (i : Fin M.dim), SmoothScalarOn M (fun x => (chartVector M c x (X x)).ofLp i) c.chart.source；其中坐标卡 c 对应 (U, x_i)，指标 i 对应系数 a_i，chartVector 的坐标分量对应由 X|U = Σ a_i ∂/∂x_i 定义的函数 a_i，SmoothScalarOn … c.chart.source 对应 a_i ∈ C^∞(U)。三块合起来正是该 coefficientsSmooth 定义。",
+      "remaining": "",
+      "locations": [
+        {
+          "key": "^A",
+          "mode": "head_only",
+          "view": "original",
+          "paths": [
+            "goal"
+          ],
+          "within": null,
+          "scope": [
+            "parameter.0",
+            "parameter.1"
+          ],
+          "binders": [
+            "goal.binder"
+          ],
+          "units": [
+            "^A"
+          ],
+          "shared": false
+        }
+      ]
+    },
+    {
+      "blocks": [
+        "b6",
+        "b7",
+        "b8"
+      ],
+      "targets": [
+        "D"
+      ],
+      "status": "partial",
+      "by": "model",
+      "reason": "三块合起来给出 (c) 的“V 为 M 中开集、f ∈ C^∞(V)，则 X(f) ∈ C^∞(V)”，整体聚合对应 D 的 ActsSmoothlyOnFunctions M X。",
+      "remaining": "目录中的 D 未展开其内部定义，因而 V 为开集、f 的光滑性以及 X(f) 光滑这三个子条件不能逐项定位。",
+      "locations": [
+        {
+          "key": "D",
+          "mode": "whole_subtree",
+          "view": "original",
+          "paths": [
+            "goal.body.1.1"
+          ],
+          "within": "A",
+          "scope": [
+            "parameter.0",
+            "parameter.1",
+            "goal.binder"
+          ],
+          "binders": [],
+          "units": [
+            "D"
+          ],
+          "shared": false
+        }
+      ]
+    }
+  ],
+  "model": {
+    "mode": "replay",
+    "request_sha256": "ec5f09ffdc8417a2ddaa61872d9d990e563572456c2def9e4dd495e7f9eff8a0",
+    "replayed_from": "runs/20261214-190933-04e6dfaa/A/p03",
+    "nonce": "GXES-G5K",
+    "usage": "deepseek-flash | 2346 in / 8455 out",
+    "repairs": 0
+  },
+  "unreferenced": [
+    "C",
+    "parameter.0"
+  ],
+  "errors": []
+}

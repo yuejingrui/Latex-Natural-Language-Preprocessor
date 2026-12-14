@@ -1,0 +1,765 @@
+{
+  "case": {
+    "id": "p14",
+    "round": "B",
+    "title": "Riemann 可积的 Lebesgue 判别准则",
+    "baseline": "v0.8.5-r3",
+    "nl": {
+      "blocks": [
+        {
+          "id": "b1",
+          "role": "conclusion",
+          "text": "A bounded function f: [a,b]\\to \\mathbb{R} is Riemann integrable",
+          "subject_from": null,
+          "explanations": [],
+          "introduces_variable": true,
+          "declaration_spans": [
+            "f"
+          ],
+          "sentence": "s1",
+          "span": [
+            0,
+            55
+          ],
+          "source_span": [
+            0,
+            63
+          ],
+          "features": {
+            "symbols": [
+              "b",
+              "f",
+              "ℝ"
+            ],
+            "index_bases": [],
+            "declared": [
+              "f"
+            ],
+            "terms": [
+              "bounded",
+              "function",
+              "integrable",
+              "riemann"
+            ],
+            "operators": [
+              "→"
+            ],
+            "formulas": [
+              "A bounded function f: [a,b]\\to \\mathbb{R} is Riemann integrable"
+            ],
+            "cues": []
+          }
+        },
+        {
+          "id": "b2",
+          "role": "conclusion",
+          "text": "if and only if its set of discountinuities has Lebesgue measure zero.",
+          "subject_from": null,
+          "explanations": [],
+          "introduces_variable": false,
+          "declaration_spans": [],
+          "sentence": "s1",
+          "span": [
+            55,
+            113
+          ],
+          "source_span": [
+            64,
+            133
+          ],
+          "features": {
+            "symbols": [],
+            "index_bases": [],
+            "declared": [],
+            "terms": [
+              "discountinuities",
+              "lebesgue",
+              "measure",
+              "set",
+              "zero"
+            ],
+            "operators": [],
+            "formulas": [],
+            "cues": []
+          }
+        }
+      ],
+      "relations": [
+        {
+          "id": "r1",
+          "kind": "iff",
+          "args": [
+            "b1",
+            "b2"
+          ],
+          "within": null
+        }
+      ],
+      "warnings": [],
+      "prefixes": {
+        "s1": ""
+      },
+      "source": "A bounded function f: [a,b]\\to \\mathbb{R} is Riemann integrable if and only if its set of discountinuities has Lebesgue measure zero.",
+      "issues": []
+    },
+    "views": {
+      "original": {
+        "view": "original",
+        "formula": "iff(A, B)",
+        "roots": [
+          "A",
+          "B"
+        ],
+        "catalog": {
+          "parameter.0": {
+            "kind": "outer",
+            "role": "declaration",
+            "text": "a : ℝ",
+            "expression": "ℝ",
+            "units": [
+              "parameter.0"
+            ],
+            "paths": [
+              "parameter.0"
+            ],
+            "scope": [],
+            "refs": [],
+            "binders": [
+              "parameter.0"
+            ],
+            "within": null,
+            "predicate": "Real",
+            "children": [],
+            "mode": "type_or_context",
+            "features": {
+              "symbols": [
+                "ℝ"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [],
+              "operators": [],
+              "formulas": [],
+              "cues": []
+            },
+            "names": [
+              "a"
+            ]
+          },
+          "parameter.1": {
+            "kind": "outer",
+            "role": "declaration",
+            "text": "b : ℝ",
+            "expression": "ℝ",
+            "units": [
+              "parameter.1"
+            ],
+            "paths": [
+              "parameter.1"
+            ],
+            "scope": [],
+            "refs": [],
+            "binders": [
+              "parameter.1"
+            ],
+            "within": null,
+            "predicate": "Real",
+            "children": [],
+            "mode": "type_or_context",
+            "features": {
+              "symbols": [
+                "b",
+                "ℝ"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [],
+              "operators": [],
+              "formulas": [],
+              "cues": []
+            },
+            "names": [
+              "b"
+            ]
+          },
+          "parameter.2": {
+            "kind": "outer",
+            "role": "declaration",
+            "text": "f : ℝ → ℝ",
+            "expression": "ℝ → ℝ",
+            "units": [
+              "parameter.2"
+            ],
+            "paths": [
+              "parameter.2"
+            ],
+            "scope": [],
+            "refs": [],
+            "binders": [
+              "parameter.2"
+            ],
+            "within": null,
+            "predicate": null,
+            "children": [],
+            "mode": "type_or_context",
+            "features": {
+              "symbols": [
+                "f",
+                "ℝ"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [],
+              "operators": [
+                "→"
+              ],
+              "formulas": [
+                "f : ℝ → ℝ"
+              ],
+              "cues": []
+            },
+            "names": [
+              "f"
+            ]
+          },
+          "parameter.3": {
+            "kind": "outer",
+            "role": "condition",
+            "text": "bounded : ∃ C, ∀ x ∈ Icc a b, |f x| ≤ C",
+            "expression": "∃ C, ∀ x ∈ Icc a b, |f x| ≤ C",
+            "units": [
+              "parameter.3"
+            ],
+            "paths": [
+              "parameter.3"
+            ],
+            "scope": [],
+            "refs": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2"
+            ],
+            "binders": [
+              "parameter.3"
+            ],
+            "within": null,
+            "predicate": null,
+            "children": [],
+            "mode": "type_or_context",
+            "features": {
+              "symbols": [
+                "C",
+                "b",
+                "f",
+                "x"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "bounded",
+                "icc"
+              ],
+              "operators": [
+                "∈",
+                "≤"
+              ],
+              "formulas": [
+                "∀ x ∈ Icc a b",
+                "|f x| ≤ C"
+              ],
+              "cues": [
+                "forall",
+                "exists"
+              ]
+            },
+            "names": [
+              "a",
+              "b",
+              "f",
+              "bounded"
+            ]
+          },
+          "A": {
+            "kind": "atom",
+            "role": "conclusion",
+            "within": null,
+            "refs": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2"
+            ],
+            "scope": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "parameter.3"
+            ],
+            "binders": [],
+            "paths": [
+              "goal.0"
+            ],
+            "predicate": "ReferenceDataset15.RiemannIntegrableOn",
+            "children": [],
+            "body": null,
+            "value": null,
+            "text": "RiemannIntegrableOn f a b",
+            "units": [
+              "A"
+            ],
+            "mode": "whole_subtree",
+            "features": {
+              "symbols": [
+                "b",
+                "f"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "integrable",
+                "riemann"
+              ],
+              "operators": [],
+              "formulas": [],
+              "cues": []
+            },
+            "names": [
+              "a",
+              "b",
+              "f"
+            ]
+          },
+          "B": {
+            "kind": "atom",
+            "role": "conclusion",
+            "within": null,
+            "refs": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2"
+            ],
+            "scope": [
+              "parameter.0",
+              "parameter.1",
+              "parameter.2",
+              "parameter.3"
+            ],
+            "binders": [],
+            "paths": [
+              "goal.1"
+            ],
+            "predicate": "Eq",
+            "children": [],
+            "body": null,
+            "value": null,
+            "text": "MeasureTheory.volume {x | x ∈ Icc a b ∧ ¬ContinuousWithinAt f (Icc a b) x} = 0",
+            "units": [
+              "B"
+            ],
+            "mode": "whole_subtree",
+            "features": {
+              "symbols": [
+                "b",
+                "f",
+                "x"
+              ],
+              "index_bases": [],
+              "declared": [],
+              "terms": [
+                "continuous",
+                "icc",
+                "measure",
+                "theory",
+                "volume",
+                "within"
+              ],
+              "operators": [
+                "=",
+                "¬",
+                "∈"
+              ],
+              "formulas": [
+                "MeasureTheory.volume {x | x ∈ Icc a b ∧ ¬ContinuousWithinAt f (Icc a b) x} = 0"
+              ],
+              "cues": [
+                "negative"
+              ]
+            },
+            "names": [
+              "a",
+              "b",
+              "f"
+            ]
+          }
+        },
+        "relations": [
+          {
+            "id": "r1",
+            "kind": "iff",
+            "args": [
+              "A",
+              "B"
+            ],
+            "within": null,
+            "source_node_ids": [
+              "goal"
+            ]
+          }
+        ],
+        "bindings": {
+          "parameter.0": {
+            "binder_info": "Lean.BinderInfo.default",
+            "id": "parameter.0",
+            "is_proposition": false,
+            "name": "a",
+            "role": "declaration",
+            "type": "ℝ",
+            "display_name": "a"
+          },
+          "parameter.1": {
+            "binder_info": "Lean.BinderInfo.default",
+            "id": "parameter.1",
+            "is_proposition": false,
+            "name": "b",
+            "role": "declaration",
+            "type": "ℝ",
+            "display_name": "b"
+          },
+          "parameter.2": {
+            "binder_info": "Lean.BinderInfo.default",
+            "id": "parameter.2",
+            "is_proposition": false,
+            "name": "f",
+            "role": "declaration",
+            "type": "ℝ → ℝ",
+            "display_name": "f"
+          },
+          "parameter.3": {
+            "binder_info": "Lean.BinderInfo.default",
+            "id": "parameter.3",
+            "is_proposition": true,
+            "name": "bounded",
+            "role": "condition",
+            "type": "∃ C, ∀ x ∈ Icc a b, |f x| ≤ C",
+            "display_name": "bounded"
+          }
+        }
+      }
+    },
+    "active": "original",
+    "input_hashes": {
+      "../nl-logic-tree-cleanup-archive-2026-12-08/逻辑块规则测试_v0.8.5-r3_2026-12-08/agent_b/p14.json": "24354c94afae937614483cd6f66faea8f778b0acff5b83e12b05424c7e1c7718",
+      "../形式化侧方法复核_2026-12-08/formal_pipeline/runs/20261209-135849-5ede89/p14/structure.json": "951b12f632b912f0f8b58c7f2da48ff5ba85c492e27f12af34ce1dd26fc47414",
+      "../形式化侧方法复核_2026-12-08/formal_pipeline/runs/20261209-135849-5ede89/p14/conclusion/conclusion.json": "433397e62b59b6bc25a9ca0be85473b8f784b6e8b91e6a370bfed5c3cf632cd2"
+    }
+  },
+  "candidates": {
+    "b1": {
+      "ranked": [
+        {
+          "key": "A",
+          "score": 14.7003,
+          "shared": {
+            "terms": [
+              "integrable",
+              "riemann"
+            ],
+            "symbols": [
+              "b",
+              "f"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "parameter.3",
+          "score": 8.5856,
+          "shared": {
+            "terms": [
+              "bounded"
+            ],
+            "symbols": [
+              "b",
+              "f"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.2",
+          "score": 5.2579,
+          "shared": {
+            "symbols": [
+              "f",
+              "ℝ"
+            ],
+            "operators": [
+              "→"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "B",
+          "score": 3.4709,
+          "shared": {
+            "symbols": [
+              "b",
+              "f"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "parameter.1",
+          "score": 3.2928,
+          "shared": {
+            "symbols": [
+              "b",
+              "ℝ"
+            ]
+          },
+          "reasons": []
+        },
+        {
+          "key": "parameter.0",
+          "score": 1.8074,
+          "shared": {
+            "symbols": [
+              "ℝ"
+            ]
+          },
+          "reasons": []
+        }
+      ],
+      "combinations": [
+        {
+          "targets": [
+            "A",
+            "parameter.0",
+            "parameter.1",
+            "parameter.2",
+            "parameter.3"
+          ],
+          "reason": "内容与显式声明或外层限制"
+        },
+        {
+          "targets": [
+            "B",
+            "parameter.0",
+            "parameter.1",
+            "parameter.2",
+            "parameter.3"
+          ],
+          "reason": "内容与显式声明或外层限制"
+        }
+      ],
+      "attached": []
+    },
+    "b2": {
+      "ranked": [
+        {
+          "key": "B",
+          "score": 6.1147,
+          "shared": {
+            "terms": [
+              "measure"
+            ]
+          },
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "A",
+          "score": 0.5,
+          "shared": {},
+          "reasons": [
+            "角色相同"
+          ]
+        },
+        {
+          "key": "parameter.0",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "parameter.1",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "parameter.2",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        },
+        {
+          "key": "parameter.3",
+          "score": 0,
+          "shared": {},
+          "reasons": []
+        }
+      ],
+      "combinations": [],
+      "attached": []
+    }
+  },
+  "matches": [
+    {
+      "blocks": [
+        "b1"
+      ],
+      "targets": [
+        "A",
+        "parameter.0",
+        "parameter.1",
+        "parameter.2",
+        "parameter.3"
+      ],
+      "status": "matched",
+      "by": "model",
+      "reason": "原文首次给出函数 f: [a,b] → ℝ，对应 parameter.2、parameter.0、parameter.1；“bounded”对应 parameter.3 的界条件；“Riemann integrable”对应结论 A（RiemannIntegrableOn f a b）。",
+      "remaining": "",
+      "locations": [
+        {
+          "key": "A",
+          "mode": "whole_subtree",
+          "view": "original",
+          "paths": [
+            "goal.0"
+          ],
+          "within": null,
+          "scope": [
+            "parameter.0",
+            "parameter.1",
+            "parameter.2",
+            "parameter.3"
+          ],
+          "binders": [],
+          "units": [
+            "A"
+          ],
+          "shared": false
+        },
+        {
+          "key": "parameter.0",
+          "mode": "type_or_context",
+          "view": "original",
+          "paths": [
+            "parameter.0"
+          ],
+          "within": null,
+          "scope": [],
+          "binders": [
+            "parameter.0"
+          ],
+          "units": [
+            "parameter.0"
+          ],
+          "shared": false
+        },
+        {
+          "key": "parameter.1",
+          "mode": "type_or_context",
+          "view": "original",
+          "paths": [
+            "parameter.1"
+          ],
+          "within": null,
+          "scope": [],
+          "binders": [
+            "parameter.1"
+          ],
+          "units": [
+            "parameter.1"
+          ],
+          "shared": false
+        },
+        {
+          "key": "parameter.2",
+          "mode": "type_or_context",
+          "view": "original",
+          "paths": [
+            "parameter.2"
+          ],
+          "within": null,
+          "scope": [],
+          "binders": [
+            "parameter.2"
+          ],
+          "units": [
+            "parameter.2"
+          ],
+          "shared": false
+        },
+        {
+          "key": "parameter.3",
+          "mode": "type_or_context",
+          "view": "original",
+          "paths": [
+            "parameter.3"
+          ],
+          "within": null,
+          "scope": [],
+          "binders": [
+            "parameter.3"
+          ],
+          "units": [
+            "parameter.3"
+          ],
+          "shared": false
+        }
+      ]
+    },
+    {
+      "blocks": [
+        "b2"
+      ],
+      "targets": [
+        "B"
+      ],
+      "status": "matched",
+      "by": "model",
+      "reason": "“its set of discontinuities has Lebesgue measure zero”对应 B：在 Icc a b 上不连续的点集测度 volume 为 0；其中 f、a、b 是承接前块的引用。",
+      "remaining": "",
+      "locations": [
+        {
+          "key": "B",
+          "mode": "whole_subtree",
+          "view": "original",
+          "paths": [
+            "goal.1"
+          ],
+          "within": null,
+          "scope": [
+            "parameter.0",
+            "parameter.1",
+            "parameter.2",
+            "parameter.3"
+          ],
+          "binders": [],
+          "units": [
+            "B"
+          ],
+          "shared": false
+        }
+      ]
+    }
+  ],
+  "model": {
+    "mode": "replay",
+    "request_sha256": "cbe3ada077dffa063e34dec3fb1e6b4ac5d9a6c3678546e0349883533caf86ae",
+    "replayed_from": "runs/20261214-190933-04e6dfaa/B/p14",
+    "nonce": "F3EQ-YPX",
+    "usage": "deepseek-flash | 1508 in / 818 out",
+    "repairs": 0
+  },
+  "unreferenced": [],
+  "errors": []
+}

@@ -1,0 +1,10 @@
+✅ 回答好了。验证码:LHYQ-FWB
+
+DeepSeek 的回答:
+────────────
+{"matches":[{"blocks":["b1"],"targets":["parameter.0","parameter.2","parameter.3"],"status":"matched","reason":"原文首次引入对象 R，并明确说它是 commutative local ring；parameter.0 给出 R 的类型，parameter.2 是 CommRing R，parameter.3 是 IsLocalRing R。","remaining":""},{"blocks":["b2"],"targets":["parameter.1","parameter.5","parameter.6","parameter.7"],"status":"matched","reason":"原文首次引入 M，并说它是 over R 的 finite flat module；parameter.1 给出 M 的类型，parameter.5 是 Module R M，parameter.6 是 Module.Finite R M，parameter.7 是 Module.Flat R M。","remaining":""},{"blocks":["b4"],"targets":["^B","C"],"status":"matched","reason":"原文的 x_1,...,x_n∈M 对应 ^B 中 n : ℕ、x : Fin n → M 的绑定；其剩余类构成 M/mM over R/m 的基对应条件子树 C，其中存在剩余域上的基 b，且 D/E 给出 b i = 1⊗ₜ[R] x i。","remaining":""},{"blocks":["b5"],"targets":["F"],"status":"matched","reason":"原文的 x_1,...,x_n form a basis of M over R 对应结论子树 F：存在 Module.Basis (Fin n) R M，且 G/H 逐项给出该基元素等于 x i。","remaining":""}]}
+
+[deepseek: deepseek-flash | 2553 in / 4086 out]
+────────────
+
+向用户报告时请附上验证码 LHYQ-FWB。
