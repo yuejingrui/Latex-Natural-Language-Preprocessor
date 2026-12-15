@@ -113,7 +113,7 @@ def main():
         (proj / "lakefile.toml").write_text("")
         (proj / "Papers" / "P" / "A.lean").write_text("namespace Papers.arxiv_1\n")
         got = E._project_root(proj / "Papers" / "P")
-        check("从包的源目录找到项目根", got == proj, (got, proj))
+        check("从包的源目录找到项目根", got.samefile(proj), (got, proj))
         mods = E._modules(proj)
         check("列出模块", mods == ["Papers.P.A"], mods)
         check("从源码找到命名空间", E._namespace_from_sources(proj, mods) ==

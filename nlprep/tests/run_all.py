@@ -5,7 +5,7 @@ import subprocess
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-SUITES = ["probe_align", "probe_anchor", "probe_bindings", "probe_candidates", "probe_flow", "probe_judge_embed", "probe_lean_env", "probe_pipeline", "probe_reverse"]
+SUITES = ["probe_align", "probe_anchor", "probe_bindings", "probe_candidates", "probe_extraction", "probe_flow", "probe_judge_embed", "probe_lean_env", "probe_pipeline", "probe_reverse"]
 
 
 

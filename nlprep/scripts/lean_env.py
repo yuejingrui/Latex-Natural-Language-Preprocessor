@@ -23,6 +23,8 @@ import subprocess
 import sys
 import tempfile
 
+from lean_project import add_scope_arguments, in_namespace, module_sources, project_root
+
 HERE = Path(__file__).resolve().parent
 TEMPLATE = HERE / "lean_env_extract.lean"
 # Lean constructor kinds that can be source-level declarations.  Constructors and
@@ -49,6 +51,8 @@ KIND_MAP = {
 
 def _strip_name(full, prefix):
     """Remove the paper namespace from a public name; find a private short name."""
+    if not prefix:
+        return full
     if full.startswith(prefix + "."):
         return full[len(prefix) + 1:]
     # Private declarations are named
@@ -72,15 +76,27 @@ def normalize_declarations(raw_doc, prefix=None):
         full = r["full_name"]
         kind = _kind(r.get("kind", ""))
         private = full.startswith("_private.")
-        name = _strip_name(full, prefix)
+        user = r.get("user_name") or full
+        name = _strip_name(user, prefix)
         generated = (kind in ("ctor", "rec", "quot") or
                      bool(_GENERATED.search(name)))
         raw_internal = bool(r.get("internal"))
-        private_source = (private and not generated and kind in TARGET_KINDS)
-        public_source = (not private and not raw_internal and not generated
-                         and full.startswith(prefix + ".") and kind in TARGET_KINDS)
-        target = private_source or public_source
+        if "module" in r:
+            # A public-looking compiler helper (e.g. S.mk.inj) may have no
+            # declaration site. Projections have a site but belong to a field.
+            target = (kind in TARGET_KINDS and in_namespace(user, prefix)
+                      and bool(r.get("line")) and not r.get("projection")
+                      and not r.get("auxiliary"))
+        else:
+            # Older exports lack module and source-range metadata.
+            target = (kind in TARGET_KINDS and not generated
+                      and (private or (not raw_internal and in_namespace(full, prefix))))
+        private_source = private and target
+        public_source = not private and target
         rows.append({
+            "file": r.get("file", ""),
+            "line": r.get("line") or 0,
+            "column": r.get("column"),
             "full_name": full,
             "name": name,
             "kind": kind,
@@ -90,6 +106,7 @@ def normalize_declarations(raw_doc, prefix=None):
             "value_shape": r.get("value_shape") or "",
             "value_available": bool(r.get("value_available")),
             "type_deps": sorted(set(r.get("type_deps") or [])),
+            "constructors": sorted(set(r.get("constructors") or [])),
             "value_deps": sorted(set(r.get("value_deps") or [])),
             "private": private,
             "internal": not target,
@@ -116,8 +133,9 @@ def public_statements(rows):
             "type_shape": r.get("type_shape") or "",
             "value_shape": r.get("value_shape") or "",
             "private": r.get("private", False),
-            "file": "",
-            "line": 0,
+            "file": r["file"],
+            "line": r["line"],
+            "column": r["column"],
         })
     out.sort(key=lambda x: (x["name"], x["full_name"]))
     return out
@@ -126,17 +144,23 @@ def public_statements(rows):
 def definition_bodies(rows):
     """Definition entries in the old `lean-defs.json` shape, keyed by full name."""
     out = {}
+    by_name = {r["full_name"]: r for r in rows}
     for r in rows:
         if r["kind"] not in DEF_KINDS or r.get("aux"):
             continue
         body = "%s : %s" % (r["name"], r["type"])
         if r.get("value"):
             body += " := " + r["value"]
+        elif r.get("constructors"):
+            body += " where" + "".join(
+                f"\n  | {name} : {by_name[name]['type']}"
+                for name in r["constructors"] if name in by_name)
         out[r["full_name"]] = {
             "name": r["name"],
             "kind": r["kind"],
-            "file": "",
-            "line": 0,
+            "file": r["file"],
+            "line": r["line"],
+            "column": r["column"],
             "body": body,
         }
     return out
@@ -150,6 +174,8 @@ def _direct_neighbors(entry):
     """
     out = []
     for dep in entry.get("type_deps") or []:
+        out.append((dep, "type"))
+    for dep in entry.get("constructors") or []:
         out.append((dep, "type"))
     proof_kind = "definition" if entry["kind"] in DEF_KINDS else "proof"
     for dep in entry.get("value_deps") or []:
@@ -212,96 +238,83 @@ def build_outputs(raw_doc, prefix=None):
     }
 
 
-def _project_root(path):
-    path = Path(path).resolve()
-    cur = path if path.is_dir() else path.parent
-    for p in (cur, *cur.parents):
-        if (p / "lakefile.toml").is_file() or (p / "lakefile.lean").is_file():
-            return p
-    # a built project may still have lean-toolchain; use its parent
-    for p in (cur, *cur.parents):
-        if (p / "lean-toolchain").is_file():
-            return p
-    raise ValueError("no lakefile or lean-toolchain above %s" % path)
+_project_root = project_root
 
 
 def _modules(project, modules_dir=None):
-    root = Path(modules_dir) if modules_dir else (project / "Papers")
-    if not root.is_dir():
-        root = project
-    out = []
-    for p in sorted(root.rglob("*.lean")):
-        rel = p.relative_to(project)
-        if ".lake" in rel.parts or p.name == "lakefile.lean" or p.name.startswith("."):
-            continue
-        parts = list(rel.with_suffix("").parts)
-        if not parts:
-            continue
-        out.append(".".join(parts))
-    # de-dup in case modules_dir overlaps
-    return sorted(set(out))
+    return sorted(module_sources(project, modules_dir)[1])
 
 
 def _namespace_from_sources(project, modules):
-    counts = {}
-    for mod in modules:
-        p = project / (mod.replace(".", os.sep) + ".lean")
-        try:
-            text = p.read_text(encoding="utf-8")
-        except OSError:
-            continue
-        for m in re.finditer(r"(?m)^\s*namespace\s+([A-Za-z0-9_.']+)", text):
-            name = m.group(1)
-            if name.startswith("Papers"):
-                counts[name] = counts.get(name, 0) + 1
-    if counts:
-        # A paper normally has one namespace; if several, take the most common,
-        # preferring the shortest one (inner namespaces extend it).
-        return max(counts, key=lambda n: (counts[n], -len(n)))
-    if modules and all(m.split(".")[0] == "Papers" for m in modules):
-        # common prefix of module names, leaving the final module component out
-        parts = [m.split(".")[:-1] for m in modules]
-        common = []
-        for col in zip(*parts):
-            if len(set(col)) == 1:
-                common.append(col[0])
-            else:
-                break
-        return ".".join(common) or "Papers"
-    return ""
+    """Common namespace for display; heterogeneous projects can have no prefix."""
+    from lean_source import mask
+    paths = modules if isinstance(modules, dict) else {
+        mod: project / (mod.replace(".", os.sep) + ".lean") for mod in modules
+    }
+    parts = []
+    for path in paths.values():
+        text = mask(path.read_text(encoding="utf-8-sig"))
+        parts.extend(n.split(".") for n in re.findall(r"(?m)^\s*namespace\s+([\w.']+)", text))
+    common = []
+    for col in zip(*parts):
+        if len(set(col)) != 1:
+            break
+        common.append(col[0])
+    return ".".join(common)
+
+
+def _source_locations(raw, project, paths):
+    """Use only unique exact names when the imported module lacks source ranges."""
+    from lean_source import parse_file
+    fallback = {}
+    for row in raw["declarations"]:
+        mod = row["module"]
+        path = paths[mod]
+        rel = path.relative_to(project).as_posix()
+        row["file"] = rel
+        if row.get("line"):
+            row["location_source"] = "lean"
+        elif _kind(row["kind"]) in TARGET_KINDS:
+            if mod not in fallback:
+                try:
+                    fallback[mod] = parse_file(path, rel)
+                except ValueError:
+                    fallback[mod] = {}
+            match = fallback[mod].get(row["user_name"])
+            if match and match["private"] == row["full_name"].startswith("_private."):
+                row["line"] = match["line"]
+                row["location_source"] = "source"
 
 
 def extract(lean, out_dir, namespace=None, modules_dir=None, timeout=1800,
             build=False, keep_generated=False):
     """Run the Lean extractor and write both raw and derived artifacts."""
-    project = _project_root(lean)
-    out_dir = Path(out_dir)
+    project, paths = module_sources(lean, modules_dir)
+    out_dir = Path(out_dir).resolve()
     out_dir.mkdir(parents=True, exist_ok=True)
     logs = out_dir / "logs"
     logs.mkdir(exist_ok=True)
-    modules = _modules(project, modules_dir)
-    if not modules:
-        raise ValueError("no Lean modules found under %s" % project)
-    prefix = namespace or _namespace_from_sources(project, modules)
-    if not prefix:
-        raise ValueError("cannot determine Lean namespace; pass --namespace")
+    modules = sorted(paths)
+    prefix = namespace or ""
     if build:
         b = subprocess.run(["lake", "build"], cwd=project,
-                           capture_output=True, text=True, timeout=timeout)
+                           capture_output=True, text=True, encoding="utf-8", timeout=timeout)
         (logs / "lean-build.log").write_text(b.stdout + b.stderr, encoding="utf-8")
         if b.returncode:
             raise RuntimeError("lake build failed; see logs/lean-build.log")
     template = TEMPLATE.read_text(encoding="utf-8")
     imports = "\n".join("import " + m for m in modules)
     generated = template.replace("@@IMPORTS@@", imports)
-    generated = generated.replace("@@PREFIX_LIT@@", json.dumps(prefix))
+    generated = generated.replace("@@PREFIX_LIT@@", json.dumps(prefix, ensure_ascii=False))
+    generated = generated.replace("@@MODULES@@", "#" + json.dumps(modules, ensure_ascii=False))
     raw_path = logs / "lean-env-raw.json"
-    generated = generated.replace("@@OUT_LIT@@", json.dumps(str(raw_path)))
+    raw_path.unlink(missing_ok=True)
+    generated = generated.replace("@@OUT_LIT@@", json.dumps(str(raw_path), ensure_ascii=False))
     script = logs / "lean-env-extract.lean"
     script.write_text(generated + "\n", encoding="utf-8")
     cmd = ["lake", "env", "lean", str(script)]
     try:
-        r = subprocess.run(cmd, cwd=project, capture_output=True, text=True,
+        r = subprocess.run(cmd, cwd=project, capture_output=True, text=True, encoding="utf-8",
                            timeout=timeout)
     except FileNotFoundError as exc:
         raise RuntimeError("lake is not available in PATH") from exc
@@ -315,7 +328,16 @@ def extract(lean, out_dir, namespace=None, modules_dir=None, timeout=1800,
     raw["project"] = str(project)
     raw["modules"] = modules
     raw["prefix"] = prefix
+    _source_locations(raw, project, paths)
+    if not namespace:
+        # Infer only from actual targets, so top-level and sibling declarations survive.
+        targets = [r["user_name"] for r in raw["declarations"] if r.get("line")]
+        candidate = _namespace_from_sources(project, paths)
+        if candidate and all(in_namespace(n, candidate) for n in targets):
+            raw["prefix"] = prefix = candidate
     outputs = build_outputs(raw, prefix)
+    if not outputs["lean-statements.json"]:
+        raise ValueError(f"no located Lean declarations in selected modules and namespace {prefix!r}")
     for name, data in outputs.items():
         _write(os.path.join(out_dir, name), data)
     if not keep_generated:
@@ -354,10 +376,7 @@ def main(argv=None):
                     help="Lean project directory (or any path inside it)")
     ap.add_argument("--out", required=True,
                     help="work directory receiving lean-env/lean-statements/lean-defs/lean-deps")
-    ap.add_argument("--namespace", default=None,
-                    help="paper namespace, e.g. Papers.arxiv_2106_08119")
-    ap.add_argument("--modules-dir", default=None,
-                    help="directory of modules to import (default: project/Papers)")
+    add_scope_arguments(ap)
     ap.add_argument("--timeout", type=int, default=1800)
     ap.add_argument("--build", action="store_true",
                     help="run lake build before reading the environment")

@@ -22,6 +22,7 @@ import judge_embed as J
 import pending_names
 import pipeline_status
 import report
+from lean_project import add_scope_arguments
 from flow_io import STAGES, Progress, dump, lines, read, request
 from flow_match import Matching, residual
 
@@ -39,7 +40,7 @@ def tool(root, script, *args, allowed=(0,)):
     return result.returncode
 
 
-def prepare(root, run, lean, tex, lean_backend='env'):
+def prepare(root, run, lean, tex, lean_backend='env', namespace=None, modules_dir=None):
     raw = root / 'nl-input'
     raw.mkdir(exist_ok=True)
     if tex:
@@ -84,10 +85,15 @@ def prepare(root, run, lean, tex, lean_backend='env'):
     if lean:
         if not lean.is_dir():
             raise ValueError('missing Lean directory')
+        scope = []
+        if namespace:
+            scope.extend(['--namespace', namespace])
+        if modules_dir:
+            scope.extend(['--modules-dir', str(modules_dir)])
         used_source = False
         if lean_backend in ('env', 'auto'):
             try:
-                tool(root, 'lean_env', '--lean', str(lean), '--out', str(root))
+                tool(root, 'lean_env', '--lean', str(lean), '--out', str(root), *scope)
             except Exception:
                 if lean_backend == 'env':
                     raise
@@ -101,12 +107,13 @@ def prepare(root, run, lean, tex, lean_backend='env'):
                 q = root / stale
                 if q.exists():
                     q.unlink()
-            for script, name in [('lean_statements', 'lean-statements'),
-                                 ('lean_defs', 'lean-defs')]:
-                tool(root, script, '--lean', lean, '--out', root / (name + '.json'))
+            for script in ('lean_statements', 'lean_defs', 'lean_deps'):
+                target = root / (script.replace('_', '-') + '.json')
+                tool(root, script, '--lean', lean, '--out', target, *scope)
         write_backend = 'source' if used_source else 'env'
         (root / 'lean-backend.json').write_text(
-            json.dumps({'backend': write_backend, 'lean': str(lean)},
+            json.dumps({'backend': write_backend, 'lean': str(lean.resolve()),
+                        'namespace': namespace, 'modules_dir': str(modules_dir) if modules_dir else None},
                        ensure_ascii=False) + '\n', encoding='utf-8')
     decls = read(root / 'lean-statements.json')
     read(root / 'lean-defs.json')
@@ -131,16 +138,7 @@ def graphs(root, lean, graph, lean_backend='env'):
         raw = root / 'nl-input'
         tool(root, 'selection', '--run', raw)
         tool(root, 'doc_graph', '--run', raw, '--out', dest)
-    chosen = None
-    bp = root / 'lean-backend.json'
-    if bp.exists():
-        try:
-            chosen = read(bp).get('backend')
-        except (OSError, ValueError):
-            chosen = None
-    if lean and chosen != 'env':
-        # Source backend, or auto fallback after lean_env failed.
-        tool(root, 'lean_deps', '--lean', lean, '--out', root / 'lean-deps.json')
+    # prepare builds all formal artifacts using a single scope for either backend.
     nl_graph = C.load_jsonl(dest)
     fl_graph = read(root / 'lean-deps.json')
     if not fl_graph['nodes'] or not any(r['type'] == 'node' for r in nl_graph):
@@ -179,7 +177,8 @@ def execute(a, cfg, invoke=request, judge_call=None):
         try:
             details = {}
             if stage == 'prepare':
-                nodes, groups = prepare(root, run, a.lean, a.tex, a.lean_backend)
+                nodes, groups = prepare(root, run, a.lean, a.tex, a.lean_backend,
+                                        getattr(a, 'namespace', None), getattr(a, 'modules_dir', None))
                 details = {'nl': len(nodes), 'fl': len(groups)}
             elif stage == 'graphs':
                 details = graphs(root, a.lean, a.graph, a.lean_backend)
@@ -243,6 +242,7 @@ def main(argv=None, *, cfg=None, invoke=request, judge_call=None):
     src.add_argument('--tex', type=Path, help='raw LaTeX entry point')
     p.add_argument('--lean', type=Path, help='Lean project/source directory; omit only with prepared FL inputs')
     p.add_argument('--lean-backend', choices=('env', 'source', 'auto'), default='env')
+    add_scope_arguments(p)
     p.add_argument('--full-scan', action='store_true',
                    help='use the full NL x FL scan instead of lexical seed candidates')
     p.add_argument('--graph', type=Path)
@@ -254,12 +254,19 @@ def main(argv=None, *, cfg=None, invoke=request, judge_call=None):
         return pipeline_status.show(a.root, plan=a.cmd == 'plan')
     if a.jobs < 1 or a.rounds < 1:
         parser.error('jobs and rounds must be positive')
+    if (a.namespace or a.modules_dir) and not a.lean:
+        parser.error('--namespace and --modules-dir require --lean')
     if (a.root / 'candidates.jsonl').exists() and not (a.root / 'status.json').exists():
         parser.error('legacy experiment directory: choose a fresh --root to preserve its results')
     a.root.mkdir(parents=True, exist_ok=True)
-    import fcntl
-    with (a.root / '.pipeline.lock').open('a') as lock:
-        fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+    with (a.root / '.pipeline.lock').open('a+b') as lock:
+        if os.name == 'nt':
+            import msvcrt
+            lock.seek(0)
+            msvcrt.locking(lock.fileno(), msvcrt.LK_NBLCK, 1)
+        else:
+            import fcntl
+            fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
         return execute(a, cfg or pending_names.backend_config(), invoke, judge_call)
 
 

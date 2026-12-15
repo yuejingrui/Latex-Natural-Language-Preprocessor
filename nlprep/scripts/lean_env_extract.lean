@@ -34,52 +34,69 @@ run_cmd do
   let env ← getEnv
   let prefixStr := @@PREFIX_LIT@@
   let outPath := @@OUT_LIT@@
-  -- All environment constants whose name mentions the paper namespace:
-  -- public declarations, private declarations (`_private...`) and compiler
-  -- auxiliaries.  The Python side separates target/private/aux and uses
-  -- internal entries only to follow dependency paths.
-  let xs := env.constants.toList.filter (fun (n, _) => n.toString.contains prefixStr)
+  -- Scope by the defining module. Imported packages can share the namespace.
+  -- Keep internal constants for dependency traversal, including private names.
+  let modules : Array String := @@MODULES@@
   let mut rows : Array Json := #[]
-  for (n, c) in xs do
-    let kind := match c with
-      | .axiomInfo _ => "axiom"
-      | .defnInfo _ => "defn"
-      | .thmInfo _ => "theorem"
-      | .opaqueInfo _ => "opaque"
-      | .quotInfo _ => "quot"
-      | .inductInfo _ => "inductive"
-      | .ctorInfo _ => "ctor"
-      | .recInfo _ => "rec"
-    let fmt ← Lean.Elab.Command.liftTermElabM (Lean.Meta.ppExpr c.type)
-    let typeStr := fmt.pretty
-    let typeShape := exprKey c.type
-    let vopt := ConstantInfo.value? c true
-    let valStr ← match vopt with
-      | some e =>
-          if kind == "theorem" || kind == "axiom" then
-            pure ""
-          else
-            let fmtv ← Lean.Elab.Command.liftTermElabM (Lean.Meta.ppExpr e)
-            pure fmtv.pretty
-      | none => pure ""
-    let valueShape := match vopt with
-      | some e => if kind == "theorem" || kind == "axiom" then "" else exprKey e
-      | none => ""
-    let td := c.type.getUsedConstants.map (fun x => Json.str x.toString)
-    let vd := match vopt with
-      | some e => e.getUsedConstants.map (fun x => Json.str x.toString)
-      | none => #[]
-    rows := rows.push (Json.mkObj [
-      ("full_name", Json.str n.toString),
-      ("internal", Json.bool n.isInternal),
-      ("kind", Json.str kind),
-      ("type", Json.str typeStr),
-      ("type_shape", Json.str typeShape),
-      ("value", Json.str valStr),
-      ("value_shape", Json.str valueShape),
-      ("value_available", Json.bool vopt.isSome),
-      ("type_deps", Json.arr td),
-      ("value_deps", Json.arr vd)])
+  for idx in [:env.header.moduleNames.size] do
+    let mod := env.header.moduleNames[idx]!.toString
+    unless modules.contains mod do continue
+    for c in env.header.moduleData[idx]!.constants do
+      let n := c.name
+      let userName := privateToUserName n
+      let ranges ← findDeclarationRangesCore? n
+      let pos := ranges.map (·.selectionRange.pos)
+      let kind := match c with
+        | .axiomInfo _ => "axiom"
+        | .defnInfo _ => "defn"
+        | .thmInfo _ => "theorem"
+        | .opaqueInfo _ => "opaque"
+        | .quotInfo _ => "quot"
+        | .inductInfo _ => "inductive"
+        | .ctorInfo _ => "ctor"
+        | .recInfo _ => "rec"
+      let fmt ← Lean.Elab.Command.liftTermElabM (Lean.Meta.ppExpr c.type)
+      let typeStr := fmt.pretty
+      let typeShape := exprKey c.type
+      let vopt := ConstantInfo.value? c true
+      let valStr ← match vopt with
+        | some e =>
+            if kind == "theorem" || kind == "axiom" then
+              pure ""
+            else
+              let fmtv ← Lean.Elab.Command.liftTermElabM (Lean.Meta.ppExpr e)
+              pure fmtv.pretty
+        | none => pure ""
+      let valueShape := match vopt with
+        | some e => if kind == "theorem" || kind == "axiom" then "" else exprKey e
+        | none => ""
+      let td := c.type.getUsedConstants.map (fun x => Json.str x.toString)
+      -- The type of an inductive does not contain its field/constructor types.
+      -- Keep the constructor links so graph traversal sees those references.
+      let ctors := match c with
+        | .inductInfo info => info.ctors.toArray.map (fun x => Json.str x.toString)
+        | _ => #[]
+      let vd := match vopt with
+        | some e => e.getUsedConstants.map (fun x => Json.str x.toString)
+        | none => #[]
+      rows := rows.push (Json.mkObj [
+        ("full_name", Json.str n.toString),
+        ("user_name", Json.str userName.toString),
+        ("module", Json.str mod),
+        ("line", toJson (pos.map (·.line))),
+        ("column", toJson (pos.map (·.column))),
+        ("projection", Json.bool (env.isProjectionFn n)),
+        ("auxiliary", Json.bool (isAuxRecursor env n || isNoConfusion env n)),
+        ("internal", Json.bool n.isInternal),
+        ("kind", Json.str kind),
+        ("type", Json.str typeStr),
+        ("type_shape", Json.str typeShape),
+        ("value", Json.str valStr),
+        ("value_shape", Json.str valueShape),
+        ("value_available", Json.bool vopt.isSome),
+        ("type_deps", Json.arr td),
+        ("constructors", Json.arr ctors),
+        ("value_deps", Json.arr vd)])
   let out := Json.compress (Json.mkObj [
     ("backend", Json.str "lean-env"),
     ("prefix", Json.str prefixStr),
